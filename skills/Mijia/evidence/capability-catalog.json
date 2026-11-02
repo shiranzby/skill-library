@@ -9,7 +9,7 @@
       "domain": "account",
       "requiredProvider": "cloud",
       "operation": "read-and-session-write",
-      "reference": "references/device-control.md",
+      "reference": "references/api-and-providers.md",
       "officialSupport": "documented-conditional",
       "projectImplementation": "not-asserted-by-generic-skill",
       "runtimeVerification": "not-performed-in-this-research",

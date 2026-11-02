@@ -230,3 +230,5 @@ status默认default：fillQuaternary/contentTertiary；emphasis用所选accent S
 | 字体缩放 | 多处默认true，常仍限行/限高 | 本文新组件文字多处false，应单独增强 |
 
 升级时逐组件替换prop与事件契约；不要仅改import后把旧value/onValueChange继续传入新Switch。
+
+完整family公开导出与接口覆盖深度见[component-catalog.md](component-catalog.md)；这里是主要控件的参数/交互专题，不据此声称所有组件都完成了运行验收。

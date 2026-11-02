@@ -87,6 +87,11 @@ def verify(root, apk=None):
             check(not item.get('errors') and not item.get('network'),'实验有错误或外网请求')
             for boundary in item.get('boundaries',[]):
                 check(boundary['docOverflow']==0 and boundary['lastBottom']<=boundary['footerTop']+1,'内容被页脚遮住或溢出')
+    catalog_path=root/'evidence/hyperos-component-catalog.json'
+    if catalog_path.exists():
+        catalog=read_json(catalog_path)
+        check(catalog['source']['bundleSha256']==bundle['bundleSha256'],'组件目录来源不同')
+        check(len(catalog['entries'])==catalog['counts']['rootExports'],'公开导出数量与目录不符')
     if errors:
         raise SystemExit('\n'.join(errors))
     print(json.dumps({'passed':True,'tokenGroups':{k:len(v['tokens']) for k,v in tokens['groups'].items()},'androidRecords':len(rows),'xmlFiles':len(paths),'relativeLinks':links,'originalApkChecked':bool(apk)},ensure_ascii=False))

@@ -19,6 +19,7 @@ description: Design, implement, or review HyperOS informed interfaces, cards, co
 | 理解整体风格、页面层级、品类面板 | [设计语言](references/design-language.md)、[官方规范](references/official-guidelines.md) |
 | 取颜色、圆角、字号、间距、Rust/CSS变量 | [设计令牌](references/design-tokens.md)、[令牌JSON](tokens/mijia-hyperos.tokens.json) |
 | 首页原生卡片、产品图、卡内直调 | [原生首页证据](references/native-home-cards.md)、[组件](references/components.md) |
+| 全部插件公开组件/布局/上下文导出 | [组件目录](references/component-catalog.md)、[机器导出表](evidence/hyperos-component-catalog.json) |
 | 插件导航、开关、滑块、弹窗、禁用状态 | [组件](references/components.md) |
 | MIoT属性、RPC、事件、异步状态与多语言 | [API与状态](references/api-and-state.md) |
 | Rust桌面/Web、窗口化、自定义网格与媒体 | [跨端适配](references/platform-adaptation.md) |

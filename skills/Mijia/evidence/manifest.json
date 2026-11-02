@@ -3,8 +3,8 @@
   "date": "2026-11-02",
   "files": {
     "capability-catalog.json": {
-      "bytes": 21598,
-      "sha256": "35fb207a8b7f2e5cb75412077442b10d05ced465cb26fdd65a2280b503328faa"
+      "bytes": 21601,
+      "sha256": "a4db49b4ddd7194fca61f5292ec8203c1dae2e1a2d5fc274f412ccfb96bd6cd0"
     },
     "lifecycle-static-evidence.json": {
       "bytes": 9683,

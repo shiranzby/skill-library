@@ -35,6 +35,10 @@
       "bytes": 20820,
       "sha256": "2a8e70a89ada6cdd77207f192532f7c3152f8e93c5cda0d8e7ce99392879c4a9"
     },
+    "hyperos-component-catalog.json": {
+      "bytes": 237609,
+      "sha256": "07386f9907fd6eb5af6af802fb02b5d13988509c8194585e7e49bd619dd9538a"
+    },
     "motion-lab-report.json": {
       "bytes": 8119,
       "sha256": "062b8a4eb4ca695fdec5f27842fcec40cc1d8cef8bd2f4870d1b2443b4dbd3ea"
