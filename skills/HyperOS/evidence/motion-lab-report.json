@@ -1,0 +1,303 @@
+{
+  "passed": true,
+  "browser": "Chromium1248 headless",
+  "results": [
+    {
+      "viewport": 1440,
+      "half": {
+        "phase": "paused",
+        "generation": 4,
+        "currentDirection": "enter",
+        "lastDuration": 220,
+        "activeAnimations": 0,
+        "overlayVisible": true,
+        "reduced": false,
+        "previewWidth": 600,
+        "layoutSize": "medium",
+        "backdropOpacity": 0.707107,
+        "dialogOpacity": 1,
+        "dialogTransform": "matrix(1, 0, 0, 1, 0, 3.5)"
+      },
+      "reverse": {
+        "phase": "exiting",
+        "generation": 6,
+        "currentDirection": "exit",
+        "lastDuration": 200,
+        "activeAnimations": 0,
+        "overlayVisible": true,
+        "reduced": false,
+        "previewWidth": 600,
+        "layoutSize": "medium",
+        "backdropOpacity": 0.675185,
+        "dialogOpacity": 1,
+        "dialogTransform": "matrix(1, 0, 0, 1, 0, 67.7238)"
+      },
+      "reentry": {
+        "phase": "open",
+        "generation": 9,
+        "currentDirection": "enter",
+        "lastDuration": 220,
+        "activeAnimations": 0,
+        "overlayVisible": true,
+        "reduced": false,
+        "previewWidth": 600,
+        "layoutSize": "medium",
+        "backdropOpacity": 1,
+        "dialogOpacity": 1,
+        "dialogTransform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      "focusRestoredTo": "half",
+      "reduced": {
+        "phase": "open",
+        "generation": 11,
+        "currentDirection": "enter",
+        "lastDuration": 220,
+        "activeAnimations": 0,
+        "overlayVisible": true,
+        "reduced": true,
+        "previewWidth": 600,
+        "layoutSize": "medium",
+        "backdropOpacity": 1,
+        "dialogOpacity": 1,
+        "dialogTransform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      "boundaries": [
+        {
+          "width": 320,
+          "lastBottom": 638.78125,
+          "footerTop": 660.28125,
+          "docOverflow": 0,
+          "mode": "compact"
+        },
+        {
+          "width": 599,
+          "lastBottom": 638.78125,
+          "footerTop": 660.28125,
+          "docOverflow": 0,
+          "mode": "compact"
+        },
+        {
+          "width": 600,
+          "lastBottom": 639.28125,
+          "footerTop": 660.28125,
+          "docOverflow": 0,
+          "mode": "medium"
+        },
+        {
+          "width": 839,
+          "lastBottom": 638.78125,
+          "footerTop": 660.28125,
+          "docOverflow": 0,
+          "mode": "medium"
+        },
+        {
+          "width": 840,
+          "lastBottom": 639.28125,
+          "footerTop": 660.28125,
+          "docOverflow": 0,
+          "mode": "expanded"
+        }
+      ],
+      "errors": [],
+      "network": []
+    },
+    {
+      "viewport": 380,
+      "half": {
+        "phase": "paused",
+        "generation": 4,
+        "currentDirection": "enter",
+        "lastDuration": 220,
+        "activeAnimations": 0,
+        "overlayVisible": true,
+        "reduced": false,
+        "previewWidth": 600,
+        "layoutSize": "medium",
+        "backdropOpacity": 0.707107,
+        "dialogOpacity": 1,
+        "dialogTransform": "matrix(1, 0, 0, 1, 0, 3.5)"
+      },
+      "reverse": {
+        "phase": "exiting",
+        "generation": 6,
+        "currentDirection": "exit",
+        "lastDuration": 200,
+        "activeAnimations": 0,
+        "overlayVisible": true,
+        "reduced": false,
+        "previewWidth": 600,
+        "layoutSize": "medium",
+        "backdropOpacity": 0.675185,
+        "dialogOpacity": 1,
+        "dialogTransform": "matrix(1, 0, 0, 1, 0, 65.4501)"
+      },
+      "reentry": {
+        "phase": "open",
+        "generation": 9,
+        "currentDirection": "enter",
+        "lastDuration": 220,
+        "activeAnimations": 0,
+        "overlayVisible": true,
+        "reduced": false,
+        "previewWidth": 600,
+        "layoutSize": "medium",
+        "backdropOpacity": 1,
+        "dialogOpacity": 1,
+        "dialogTransform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      "focusRestoredTo": "half",
+      "reduced": {
+        "phase": "open",
+        "generation": 11,
+        "currentDirection": "enter",
+        "lastDuration": 220,
+        "activeAnimations": 0,
+        "overlayVisible": true,
+        "reduced": true,
+        "previewWidth": 600,
+        "layoutSize": "medium",
+        "backdropOpacity": 1,
+        "dialogOpacity": 1,
+        "dialogTransform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      "boundaries": [
+        {
+          "width": 320,
+          "lastBottom": 578.40625,
+          "footerTop": 599.90625,
+          "docOverflow": 0,
+          "mode": "compact"
+        },
+        {
+          "width": 599,
+          "lastBottom": 468.1015625,
+          "footerTop": 479.73095703125,
+          "docOverflow": 0,
+          "mode": "compact"
+        },
+        {
+          "width": 600,
+          "lastBottom": 469.08624267578125,
+          "footerTop": 480.42626953125,
+          "docOverflow": 0,
+          "mode": "medium"
+        },
+        {
+          "width": 839,
+          "lastBottom": 484.13031005859375,
+          "footerTop": 492.4330749511719,
+          "docOverflow": 0,
+          "mode": "medium"
+        },
+        {
+          "width": 840,
+          "lastBottom": 508.17767333984375,
+          "footerTop": 516.2777099609375,
+          "docOverflow": 0,
+          "mode": "expanded"
+        }
+      ],
+      "errors": [],
+      "network": []
+    },
+    {
+      "viewport": 320,
+      "half": {
+        "phase": "paused",
+        "generation": 4,
+        "currentDirection": "enter",
+        "lastDuration": 220,
+        "activeAnimations": 0,
+        "overlayVisible": true,
+        "reduced": false,
+        "previewWidth": 600,
+        "layoutSize": "medium",
+        "backdropOpacity": 0.707107,
+        "dialogOpacity": 1,
+        "dialogTransform": "matrix(1, 0, 0, 1, 0, 3.5)"
+      },
+      "reverse": {
+        "phase": "exiting",
+        "generation": 6,
+        "currentDirection": "exit",
+        "lastDuration": 200,
+        "activeAnimations": 0,
+        "overlayVisible": true,
+        "reduced": false,
+        "previewWidth": 600,
+        "layoutSize": "medium",
+        "backdropOpacity": 0.675185,
+        "dialogOpacity": 1,
+        "dialogTransform": "matrix(1, 0, 0, 1, 0, 65.4501)"
+      },
+      "reentry": {
+        "phase": "open",
+        "generation": 9,
+        "currentDirection": "enter",
+        "lastDuration": 220,
+        "activeAnimations": 0,
+        "overlayVisible": true,
+        "reduced": false,
+        "previewWidth": 600,
+        "layoutSize": "medium",
+        "backdropOpacity": 1,
+        "dialogOpacity": 1,
+        "dialogTransform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      "focusRestoredTo": "half",
+      "reduced": {
+        "phase": "open",
+        "generation": 11,
+        "currentDirection": "enter",
+        "lastDuration": 220,
+        "activeAnimations": 0,
+        "overlayVisible": true,
+        "reduced": true,
+        "previewWidth": 600,
+        "layoutSize": "medium",
+        "backdropOpacity": 1,
+        "dialogOpacity": 1,
+        "dialogTransform": "matrix(1, 0, 0, 1, 0, 0)"
+      },
+      "boundaries": [
+        {
+          "width": 320,
+          "lastBottom": 564.8624877929688,
+          "footerTop": 582.5999755859375,
+          "docOverflow": 0,
+          "mode": "compact"
+        },
+        {
+          "width": 599,
+          "lastBottom": 443.24249267578125,
+          "footerTop": 452.71826171875,
+          "docOverflow": 0,
+          "mode": "compact"
+        },
+        {
+          "width": 600,
+          "lastBottom": 443.22998046875,
+          "footerTop": 452.4700012207031,
+          "docOverflow": 0,
+          "mode": "medium"
+        },
+        {
+          "width": 839,
+          "lastBottom": 447.3399963378906,
+          "footerTop": 454.1051940917969,
+          "docOverflow": 0,
+          "mode": "medium"
+        },
+        {
+          "width": 840,
+          "lastBottom": 447.3785705566406,
+          "footerTop": 453.97857666015625,
+          "docOverflow": 0,
+          "mode": "expanded"
+        }
+      ],
+      "errors": [],
+      "network": []
+    }
+  ]
+}

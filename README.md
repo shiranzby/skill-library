@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | 设计 | [Apple HIG](skills/apple-hig-engineering/SKILL.md) | iPhone、iPad、Mac；另含电视、手表、空间设备分流。173页文本快照及逐页原创提炼 |
 | 设计 | [WinUI 3 / Fluent](skills/winui3-product-engineering/SKILL.md) | Windows桌面系统工具、平板触控、窗口化与分屏；区分真实XAML与其它栈仿Fluent |
-| 设计与工程 | [HyperOS](skills/HyperOS/SKILL.md) | 米家设备控制、原生首页与HyperOS插件设计；完整令牌、Rust/CSS及API静态证据 |
+| 设计与工程 | [HyperOS](skills/HyperOS/SKILL.md) | 系统公开规范、页面/动效/屏幕适配、米家159项令牌及离线实验；保留系统全量资料缺口 |
 | 设计与工程 | [Swiss](skills/swiss-product-engineering/SKILL.md) | 用户选择瑞士国际主义时使用；工程验收方法可按需复用 |
 | Rust实现 | [windows-rs](skills/windows-rs-desktop-engineering/SKILL.md) | 轻量Win32窗口、COM、设备、托盘、热键和原生资源 |
 | Rust实现 | [ZSUI](skills/zsui-rust-ui/SKILL.md) | 共享状态/消息/声明式组件和平台宿主；预发布能力逐平台验收 |
@@ -45,6 +45,6 @@
 - 各目录可运行 Codex `skill-creator` 的 `scripts/quick_validate.py <skill-dir>` 检查命名、frontmatter和占位符。
 - 检查 Markdown 内部相对链接、YAML元数据以及引用文件；新代码在目标工具链/系统重新编译和测试。
 - Apple覆盖是2026-11-01的173页**文本快照**，含平台分支、表格和图像替代说明；原始媒体、外链SDK和设备运行不在这个声明内。早期不完整阅读声明已撤回并补齐，见技能来源记录。
-- 米家研究针对用户提供的11.8.707 APK：159项有名称HyperOS令牌、原生首页定向方法/布局证据、官方规范与静态API调用索引；原App未运行，令牌浏览器为原创合成预览。
+- 米家研究针对用户提供的11.8.707 APK：159项米家插件命名令牌、23条分层动效、页面与屏幕适配、系统规范覆盖/缺口、原生调用链；原App未运行，令牌浏览器为原创合成预览。
 - Rust三个仓库为固定提交的定向文档/源码核查，未宣称通读全部代码或替所有应用完成性能测量。
 - 上游版本、预发布状态、平台能力和许可在实施前复核。真实性、交互、截图、持久化、硬件与内存分别取证。

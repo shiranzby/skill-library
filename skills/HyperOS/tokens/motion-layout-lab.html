@@ -1,0 +1,1452 @@
+<!doctype html>
+<html lang="zh-CN" data-mijia-theme="light">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'self' 'unsafe-inline';script-src 'unsafe-inline';connect-src 'none';img-src 'none';font-src 'none';object-src 'none';base-uri 'none';form-action 'none'"><title>HyperOS 动效与布局实验 · 离线研究示意</title><link rel="stylesheet" href="mijia-hyperos.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:var(--mj-surface-page-low);color:var(--mj-content-primary-normal);font:17px/1.5 system-ui,"Microsoft YaHei UI","Microsoft YaHei",sans-serif}main{max-width:1380px;margin:auto;padding:32px 28px 56px}h1,h2,h3,p{margin:0}h1{font-size:32px;font-weight:500;line-height:1.3}h2{font-size:24px;font-weight:500}h3{font-size:18px;font-weight:500}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button{min-height:44px;border:0;padding:10px 16px;border-radius:16px;background:var(--mj-fill-secondary)}button:active{background:var(--mj-other-button-pressed)}button.primary{background:var(--mj-accent-blue-fill);color:var(--mj-static-white)}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--mj-accent-blue-fill);outline-offset:3px}select,input[type=number]{min-height:48px;padding:8px 12px;border:1px solid var(--mj-divider-primary);border-radius:16px;background:var(--mj-surface-card-primary);max-width:100%}input[type=checkbox]{width:20px;height:20px;accent-color:var(--mj-accent-blue-fill)}input[type=range]{min-height:44px;accent-color:var(--mj-accent-blue-fill);width:100%;margin:0}code{font:14px/1.45 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}.eyebrow,.muted{color:var(--mj-content-tertiary-normal)}.eyebrow{font-size:15px;margin-bottom:8px}.intro{max-width:940px;margin-top:12px;color:var(--mj-content-tertiary-normal)}.notice{margin:20px 0;padding:14px 18px;background:var(--mj-accent-blue-subtle);color:var(--mj-accent-blue-content);border-radius:16px;font-size:16px}.section{margin-top:32px}.section-header{display:flex;gap:12px;flex-wrap:wrap;align-items:baseline;margin-bottom:14px}.section-header .muted{font-size:15px}.motion-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px}.controls{background:var(--mj-surface-card-primary);padding:20px;border-radius:20px;min-width:0}.field-label{display:block;font-size:16px;margin-bottom:8px}.controls select{width:100%}.button-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.check-row{min-height:44px;display:flex;align-items:center;gap:10px;margin-top:12px}.status{padding:12px 0;font-size:16px;min-height:50px}.stage{height:400px;border:1px solid var(--mj-divider-primary);border-radius:20px;overflow:hidden;position:relative;background:var(--mj-surface-page-low)}.stage-base{padding:24px}.stage-base h3{margin-bottom:8px}.stage-bars{margin-top:24px;display:grid;gap:12px}.stage-bar{height:44px;background:var(--mj-surface-card-primary);border-radius:16px}.overlay{position:absolute;inset:0}.backdrop{position:absolute;inset:0;background:var(--mj-mask);opacity:0}.motion-shell{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);width:min(370px,calc(100% - 24px))}.demo-dialog{position:relative;border-radius:32px;background:var(--mj-surface-modal-base);padding:24px;color:var(--mj-content-primary-normal);max-height:360px;overflow:auto}.demo-dialog h3{padding-right:24px}.demo-dialog p{font-size:16px;color:var(--mj-content-tertiary-normal);margin-top:8px}.demo-close{position:absolute;right:10px;top:8px;width:44px;height:44px;min-height:44px;padding:0;border-radius:22px;background:transparent;font-size:24px}.demo-done{margin-top:20px;width:100%;background:var(--mj-accent-blue-fill);color:var(--mj-static-white)}.scenario-tablet .motion-shell{top:50%;bottom:auto;transform:translate(-50%,-50%)}.scenario-menu .motion-shell{top:60px;bottom:auto;left:auto;right:16px;transform:none;width:min(240px,calc(100% - 32px))}.scenario-menu .demo-dialog{border-radius:20px}.scenario-drawer .motion-shell{bottom:0}.scenario-drawer .demo-dialog{border-bottom-left-radius:0;border-bottom-right-radius:0}.spring-note{font-size:15px;padding-top:12px;color:var(--mj-content-tertiary-normal)}.track-list{margin:14px 0 0;padding:0;list-style:none}.track-list li{padding:10px 0;border-bottom:1px solid var(--mj-divider-secondary);font-size:15px}.track-list strong{font-weight:500}.track-list code{display:block;margin-top:3px}.source{padding-top:16px;font-size:15px;color:var(--mj-content-tertiary-normal);overflow-wrap:anywhere}.source code{display:block;margin-top:6px}.conditions{font-size:15px;color:var(--mj-content-tertiary-normal);margin-top:12px}.layout-controls{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:16px;align-items:center;padding:18px 20px;background:var(--mj-surface-card-primary);border-radius:20px;margin-bottom:16px}.layout-controls label{display:block}.layout-meta{font-size:16px;grid-column:1/-1;color:var(--mj-accent-blue-content)}.layout-host{position:relative;background:var(--mj-fill-secondary);border-radius:20px;padding:12px;overflow:hidden}.layout-sim{height:420px;transform-origin:top left;background:var(--mj-surface-page-low);border:1px solid var(--mj-divider-primary);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}.sim-nav{height:56px;flex-shrink:0;background:var(--mj-surface-card-primary);display:flex;align-items:center;padding:0 20px;gap:12px}.sim-nav strong{font-weight:500}.sim-mode{margin-left:auto;font-size:14px;color:var(--mj-content-tertiary-normal)}.sim-content{flex:1;min-height:0;display:flex;gap:12px;padding:12px;overflow:hidden}.sim-list{width:100%;overflow:auto;min-width:0}.sim-list h3{font-size:16px;padding:4px 8px 12px}.sim-device{padding:12px 16px;min-height:56px;border-radius:16px;background:var(--mj-surface-card-primary);display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;font-size:16px;gap:8px}.sim-device span:last-child{font-size:14px;color:var(--mj-content-tertiary-normal)}.sim-detail{display:none;min-width:0;position:relative;flex:1;background:var(--mj-surface-card-primary);border-radius:20px;overflow:hidden}.detail-scroll{height:100%;overflow:auto;padding:20px 20px 90px}.detail-scroll h3{margin-bottom:8px}.detail-scroll p{font-size:15px;color:var(--mj-content-tertiary-normal);margin-bottom:16px}.detail-row{padding:14px 0;border-bottom:1px solid var(--mj-divider-secondary);font-size:16px}.sim-footer{position:absolute;left:0;right:0;bottom:0;background:var(--mj-surface-card-primary);border-top:1px solid var(--mj-divider-primary);padding:10px 20px}.sim-footer button{width:100%;background:var(--mj-accent-blue-subtle);color:var(--mj-accent-blue-content);min-height:48px}.sim-context{display:none;width:180px;flex-shrink:0;padding:16px;border-radius:20px;background:var(--mj-surface-card-primary);font-size:15px;color:var(--mj-content-tertiary-normal)}.sim-context strong{display:block;color:var(--mj-content-primary-normal);font-weight:500;margin-bottom:8px}.layout-sim[data-size=medium] .sim-list{width:220px;flex-shrink:0}.layout-sim[data-size=expanded] .sim-list{width:240px;flex-shrink:0}.layout-sim[data-size=medium] .sim-detail,.layout-sim[data-size=expanded] .sim-detail{display:block}.layout-sim[data-size=expanded] .sim-context{display:block}.layout-sim[data-size=compact][data-view=detail] .sim-list{display:none}.layout-sim[data-size=compact][data-view=detail] .sim-detail{display:block}.small-back{padding:4px 10px;min-height:36px;font-size:14px}.layout-sim:not([data-size=compact]) .small-back{display:none}.layout-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.layout-note{font-size:15px;color:var(--mj-content-tertiary-normal);margin-top:12px}.footer{margin-top:32px;padding-top:20px;border-top:1px solid var(--mj-divider-primary);font-size:15px;color:var(--mj-content-tertiary-normal)}[hidden]{display:none!important}@media(max-width:850px){.motion-grid{grid-template-columns:1fr}.stage{height:380px}}@media(max-width:500px){main{padding:24px 16px 40px}h1{font-size:28px}.controls{padding:16px}.button-row button{flex:1 0 auto}.layout-controls{padding:16px;gap:12px;grid-template-columns:minmax(0,1fr) 96px}.stage-base{padding:20px}.demo-dialog{padding:22px}.demo-dialog p{font-size:15px}.source code{font-size:13px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style></head>
+<body><main><header><p class="eyebrow">HYPEROS · 动效 / 页面布局 · 离线研究</p><h1>观察过程，也检查返回与取消</h1><p class="intro">按组件核对timing轨道、进入与退出、中间状态和窗口布局。所有数据来自内嵌研究JSON；不请求网络，不调用任何原生接口。</p></header><p class="notice"><strong>原创离线示意，非官方App运行、录屏或系统动画。</strong> 弹簧只列参数，未复刻；timing曲线在Web采样近似展示。600 / 840为本实验的工程映射，不是从米家插件提取的断点。</p>
+<section class="section" aria-labelledby="motion-title"><div class="section-header"><h2 id="motion-title">动效轨道</h2><span class="muted">手机 / 平板 / 键盘 / 菜单 / 抽屉</span></div><div class="motion-grid"><div><div class="stage scenario-phone" id="motion-stage"><div class="stage-base"><h3>合成设备详情</h3><p class="muted">观察timing，弹簧不作替代推测。</p><div class="stage-bars"><div class="stage-bar"></div><div class="stage-bar"></div><div class="stage-bar"></div></div></div><div class="overlay" id="overlay" hidden><div class="backdrop" id="backdrop"></div><div class="motion-shell"><div class="demo-dialog" id="demo-dialog" role="dialog" aria-modal="false" aria-labelledby="dialog-title" tabindex="-1"><button class="demo-close" id="demo-close" type="button" aria-label="关闭合成弹层">×</button><h3 id="dialog-title">合成操作</h3><p>局部弹层只用于观察过渡。没有账号、网络或设备命令。</p><button class="demo-done" id="demo-done" type="button">关闭示意</button></div></div></div></div><p class="spring-note" id="spring-note">弹簧未复刻：示意不播放未知的CSS替代弹跳。</p></div><div class="controls"><label class="field-label" for="scenario">组件与条件</label><select id="scenario"><option value="phone">手机普通弹窗</option><option value="androidKeyboard">Android键盘协调短位移</option><option value="iosKeyboard">iOS键盘协调淡入</option><option value="tablet">平板居中弹窗</option><option value="menu">锚点菜单 · 仅透明度</option><option value="drawer">抽屉 · 仅透明度</option></select><div class="button-row"><button type="button" class="primary" id="enter">进入</button><button type="button" id="exit">退出</button><button type="button" id="half">进入50%暂停</button><button type="button" id="rapid">快速开→关→开</button></div><label class="check-row"><input type="checkbox" id="reduced">减少动效（工程适配）</label><p class="status" id="motion-status" aria-live="polite">已关闭</p><p class="conditions" id="conditions"></p><ul class="track-list" id="tracks"></ul><p class="source" id="source"></p></div></div></section>
+<section class="section" aria-labelledby="layout-title"><div class="section-header"><h2 id="layout-title">不同宽度的工程映射</h2><span class="muted">尺寸输入只改变本页合成画布</span></div><div class="layout-controls"><label for="width-range">预览逻辑宽度<input id="width-range" type="range" min="320" max="1100" step="1" value="600"></label><label for="width-number">宽度<input id="width-number" type="number" min="320" max="1100" value="600" inputmode="numeric"></label><p class="layout-meta" id="layout-meta" aria-live="polite"></p></div><div class="layout-host" id="layout-host"><div class="layout-sim" id="layout-sim" data-size="medium" data-view="list"><div class="sim-nav"><button type="button" class="small-back" id="layout-back">返回列表</button><strong>合成家控</strong><span class="sim-mode" id="sim-mode">双栏</span></div><div class="sim-content"><div class="sim-list"><h3>设备列表</h3><div class="sim-device"><span>客厅灯</span><span>合成</span></div><div class="sim-device"><span>净化器</span><span>合成</span></div><div class="sim-device"><span>温度传感器</span><span>合成</span></div><div class="sim-device"><span>窗帘</span><span>合成</span></div><div class="sim-device"><span>插座</span><span>合成</span></div></div><div class="sim-detail" id="sim-detail"><div class="detail-scroll" id="detail-scroll"><h3>客厅灯 · 详情</h3><p>正文底部预留90，页脚高以本示意按钮和边框计算；真实项目应测量页脚高度。</p><div class="detail-row">电源 · 开启</div><div class="detail-row">亮度 · 60%</div><div class="detail-row">色温 · 4000K</div><div class="detail-row">定时 · 未设置</div><div class="detail-row">设备信息</div><div class="detail-row" id="last-detail-row">末行可滚动到页脚上方</div></div><div class="sim-footer" id="sim-footer"><button type="button" id="synthetic-save">合成按钮 · 不保存</button></div></div><aside class="sim-context"><strong>宽屏说明区</strong>仅在本实验≥840时显示。原插件PageLayout没有这套自动三栏行为。</aside></div></div></div><div class="layout-actions"><button type="button" data-width="320">320</button><button type="button" data-width="599">599</button><button type="button" data-width="600">600</button><button type="button" data-width="839">839</button><button type="button" data-width="840">840</button><button type="button" id="layout-detail">窄屏显示详情</button></div><p class="layout-note">&lt;600为单页列表/详情切换；600–839为列表与详情两栏；≥840增加说明区。画布过宽时等比缩小以便总览，不代表实机字号或可触达性验收。列表身份和详情状态不因切换宽度重建。</p></section>
+<footer class="footer"><p>数据：APK 11.8.707 / 插件API 10118。弹窗、菜单、抽屉使用不同参数；不得把本实验推广成HyperOS系统所有页面的转场标准。系统级设计和真实设备动态仍须对应文档与运行证据。</p><code>bundle SHA256: 2e210a8c0bb35039be8f01192d45b1059455fd3c352ffacf8e02a278714c6c72</code></footer></main>
+<script type="application/json" id="motion-data">{
+  "schemaVersion": 1,
+  "source": {
+    "apkVersion": "11.8.707",
+    "sdkApiLevel": 10118,
+    "bundleEntry": "assets/plugin_rn_sdk/sdk.bundle",
+    "bundleSha256": "2e210a8c0bb35039be8f01192d45b1059455fd3c352ffacf8e02a278714c6c72",
+    "inspection": "static AST and targeted source reading; no APK execution"
+  },
+  "units": {
+    "duration": "milliseconds",
+    "dimensions": "React Native logical layout units",
+    "spring": "Preserve parameterization; tension/friction are Origami inputs, not physical stiffness/damping",
+    "fromValue": "Initial or conditional value; runtimeExpression is not a literal token"
+  },
+  "coverage": {
+    "scannedHyperOSAndHookModules": 150,
+    "rawAnimationCallRecords": 51,
+    "rawCountIncludes": "parallel/loop wrappers and loop-stop calls, not51 independent animations",
+    "reducedMotionCallsInScannedScope": 0,
+    "systemPageTransitions": "unverified; no universal system-page timing inferred"
+  },
+  "runtimeDefaults": {
+    "rnTimingEasing": {
+      "classification": "bundled-react-native-runtime-default",
+      "sourceModule": "node_modules/react-native/Libraries/Animated/src/animations/TimingAnimation.js",
+      "sourceLines": [
+        37353,
+        37377
+      ],
+      "expression": "Easing.inOut(Easing.ease)",
+      "delayMs": 0,
+      "implementation": {
+        "sourceModule": "node_modules/react-native/Libraries/Animated/src/Easing.js",
+        "sourceLines": [
+          37521,
+          37527,
+          37620,
+          37628
+        ],
+        "baseCurve": {
+          "kind": "cubic-bezier",
+          "controlPoints": [
+            0.42,
+            0,
+            1,
+            1
+          ]
+        },
+        "composition": "t<0.5 ? base(2t)/2 : 1-base(2(1-t))/2",
+        "warning": "Not CSS ease or a direct CSS ease-in-out keyword substitution"
+      }
+    },
+    "rnSpringParameterization": {
+      "classification": "bundled-react-native-runtime-default",
+      "sourceModule": "node_modules/react-native/Libraries/Animated/src/animations/SpringAnimation.js",
+      "sourceLines": [
+        37030,
+        37063
+      ],
+      "massWhenOmitted": 1,
+      "overshootClamping": false,
+      "restDisplacementThreshold": 0.001,
+      "restSpeedThreshold": 0.001,
+      "delayMs": 0
+    },
+    "origamiConversion": {
+      "classification": "bundled-react-native-runtime-default",
+      "sourceModule": "node_modules/react-native/Libraries/Animated/src/SpringConfig.js",
+      "sourceLines": [
+        37247,
+        37308
+      ],
+      "tensionToStiffness": "(tension - 30) * 3.62 + 194",
+      "frictionToDamping": "(friction - 8) * 3 + 25",
+      "bouncinessAndSpeed": "Uses separate normalized nonlinear conversion; do not substitute tension=speed"
+    }
+  },
+  "presets": [
+    {
+      "id": "dialog-phone-enter",
+      "label": "手机弹窗进入",
+      "classification": "apk-hyperos-plugin-implementation",
+      "scope": "component",
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/components/dialog/useDialogAnimation.js",
+      "sourceLines": [
+        328387,
+        328439
+      ],
+      "tracks": [
+        {
+          "property": "backdrop.opacity",
+          "fromValue": 0,
+          "toValue": 1,
+          "animation": {
+            "kind": "timing",
+            "durationMs": 100,
+            "easing": {
+              "kind": "runtime-default",
+              "reference": "rnTimingEasing"
+            }
+          }
+        },
+        {
+          "property": "dialog.translateY",
+          "fromValue": {
+            "runtimeExpression": "measuredContentHeight"
+          },
+          "toValue": 0,
+          "animation": {
+            "kind": "spring",
+            "parameterization": "stiffness-damping-mass",
+            "stiffness": 438.649,
+            "damping": 31,
+            "mass": {
+              "runtimeDefault": 1
+            },
+            "useNativeDriver": true
+          }
+        }
+      ],
+      "conditions": [
+        "media.screenType != tablet",
+        "deferEnterAnimation is false"
+      ],
+      "completion": "Animations run in parallel; no fixed duration exists for the spring track.",
+      "cancellation": "No generation token or finished-result check in hide completion; rapid re-entry requires product-level verification."
+    },
+    {
+      "id": "dialog-phone-exit",
+      "label": "手机弹窗退出",
+      "classification": "apk-hyperos-plugin-implementation",
+      "scope": "component",
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/components/dialog/useDialogAnimation.js",
+      "sourceLines": [
+        328327,
+        328361
+      ],
+      "tracks": [
+        {
+          "property": "backdrop.opacity",
+          "fromValue": {
+            "runtimeExpression": "current"
+          },
+          "toValue": 0,
+          "animation": {
+            "kind": "timing",
+            "durationMs": 200,
+            "easing": {
+              "kind": "cubic-bezier",
+              "controlPoints": [
+                0.4,
+                0,
+                1,
+                1
+              ]
+            }
+          }
+        },
+        {
+          "property": "dialog.translateY",
+          "fromValue": {
+            "runtimeExpression": "current"
+          },
+          "toValue": {
+            "runtimeExpression": "measuredContentHeight + 12"
+          },
+          "animation": {
+            "kind": "timing",
+            "durationMs": 200,
+            "easing": {
+              "kind": "cubic-bezier",
+              "controlPoints": [
+                0.4,
+                0,
+                1,
+                1
+              ]
+            }
+          }
+        }
+      ],
+      "completion": "After parallel completion: visible=false, hasEntered=false, onDismiss().",
+      "cancellation": "Completion does not check finished or a reopen generation token."
+    },
+    {
+      "id": "dialog-tablet-enter",
+      "label": "平板居中弹窗进入",
+      "classification": "apk-hyperos-plugin-implementation",
+      "scope": "tablet-overlay",
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/components/dialog/useDialogAnimation.js",
+      "sourceLines": [
+        328195,
+        328415
+      ],
+      "tracks": [
+        {
+          "property": "backdrop.opacity",
+          "fromValue": 0,
+          "toValue": 1,
+          "animation": {
+            "kind": "timing",
+            "durationMs": 150,
+            "easing": {
+              "kind": "out-sine"
+            }
+          }
+        },
+        {
+          "property": "dialog.scale",
+          "fromValue": {
+            "runtimeExpression": "initial 0.3; after previous hide 0.8"
+          },
+          "toValue": 1,
+          "animation": {
+            "kind": "spring",
+            "parameterization": "stiffness-damping-mass",
+            "stiffness": 438.649,
+            "damping": 31,
+            "mass": {
+              "runtimeDefault": 1
+            },
+            "useNativeDriver": true
+          }
+        },
+        {
+          "property": "dialog.opacity",
+          "fromValue": 0,
+          "toValue": 1,
+          "animation": {
+            "kind": "timing",
+            "durationMs": 200,
+            "easing": {
+              "kind": "out-sine"
+            }
+          }
+        }
+      ],
+      "conditions": [
+        "media.screenType == tablet"
+      ],
+      "sourceLineRanges": [
+        [
+          328195,
+          328198
+        ],
+        [
+          328394,
+          328415
+        ]
+      ]
+    },
+    {
+      "id": "dialog-tablet-exit",
+      "label": "平板居中弹窗退出",
+      "classification": "apk-hyperos-plugin-implementation",
+      "scope": "tablet-overlay",
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/components/dialog/useDialogAnimation.js",
+      "sourceLines": [
+        328330,
+        328344
+      ],
+      "tracks": [
+        {
+          "property": "backdrop.opacity",
+          "fromValue": {
+            "runtimeExpression": "current"
+          },
+          "toValue": 0,
+          "animation": {
+            "kind": "timing",
+            "durationMs": 150,
+            "easing": {
+              "kind": "out-sine"
+            }
+          }
+        },
+        {
+          "property": "dialog.scale",
+          "fromValue": {
+            "runtimeExpression": "current"
+          },
+          "toValue": 0.8,
+          "animation": {
+            "kind": "spring",
+            "parameterization": "stiffness-damping-mass",
+            "stiffness": 438.649,
+            "damping": 31,
+            "mass": {
+              "runtimeDefault": 1
+            },
+            "useNativeDriver": true
+          }
+        },
+        {
+          "property": "dialog.opacity",
+          "fromValue": {
+            "runtimeExpression": "current"
+          },
+          "toValue": 0,
+          "animation": {
+            "kind": "timing",
+            "durationMs": 200,
+            "easing": {
+              "kind": "out-sine"
+            }
+          }
+        }
+      ],
+      "completion": "visible=false and onDismiss only after parallel completion."
+    },
+    {
+      "id": "dialog-ios-keyboard-enter",
+      "label": "iOS键盘协调弹窗进入",
+      "classification": "apk-hyperos-plugin-implementation",
+      "scope": "component",
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/components/dialog/useDialogAnimation.js",
+      "sourceLines": [
+        328246,
+        328453
+      ],
+      "tracks": [
+        {
+          "property": "backdrop.opacity",
+          "fromValue": 0,
+          "toValue": 1,
+          "animation": {
+            "kind": "timing",
+            "durationMs": 200,
+            "easing": {
+              "kind": "runtime-default",
+              "reference": "rnTimingEasing"
+            }
+          }
+        }
+      ],
+      "conditions": [
+        "deferEnterAnimation == true",
+        "platform == ios",
+        "media.screenType != tablet"
+      ],
+      "gating": {
+        "event": "keyboardWillShow or keyboardDidShow according to useKeyboardDidShow",
+        "fallbackDelayMs": 80,
+        "translation": "none"
+      },
+      "cancellation": "Pending timer cleared on cleanup; callback checks mountedRef. No explicit stop of already-running transition.",
+      "sourceLineRanges": [
+        [
+          328246,
+          328269
+        ],
+        [
+          328395,
+          328419
+        ],
+        [
+          328445,
+          328453
+        ]
+      ]
+    },
+    {
+      "id": "dialog-android-keyboard-enter",
+      "label": "Android键盘协调短位移",
+      "classification": "apk-hyperos-plugin-implementation",
+      "scope": "component",
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/components/dialog/useDialogAnimation.js",
+      "sourceLines": [
+        328395,
+        328453
+      ],
+      "tracks": [
+        {
+          "property": "backdrop.opacity",
+          "fromValue": 0,
+          "toValue": 1,
+          "animation": {
+            "kind": "timing",
+            "durationMs": 220,
+            "easing": {
+              "kind": "out-sine"
+            }
+          }
+        },
+        {
+          "property": "dialog.translateY",
+          "fromValue": 28,
+          "toValue": 0,
+          "animation": {
+            "kind": "timing",
+            "durationMs": 220,
+            "easing": {
+              "kind": "out-cubic"
+            }
+          }
+        }
+      ],
+      "conditions": [
+        "deferEnterAnimation == true",
+        "platform == android",
+        "media.screenType != tablet"
+      ],
+      "gating": {
+        "event": "keyboardDidShow",
+        "fallbackDelayMs": 80
+      },
+      "cancellation": "Pending timer cleared on cleanup; callback checks mountedRef."
+    },
+    {
+      "id": "popup-menu-enter",
+      "label": "锚点菜单展开",
+      "classification": "apk-hyperos-plugin-implementation",
+      "scope": "anchored-popup",
+      "sourceModule": "node_modules/mhui-rn/dist/hooks/usePopupMenu.js",
+      "sourceLines": [
+        329911,
+        330202
+      ],
+      "tracks": [
+        {
+          "property": "menu.opacity",
+          "fromValue": 0,
+          "toValue": 1,
+          "animation": {
+            "kind": "timing",
+            "durationMs": 150,
+            "easing": {
+              "kind": "runtime-default",
+              "reference": "rnTimingEasing"
+            }
+          }
+        },
+        {
+          "property": "menu.scaleX",
+          "fromValue": 0.15,
+          "toValue": 1,
+          "animation": {
+            "kind": "spring",
+            "parameterization": "stiffness-damping-mass",
+            "stiffness": 362.52,
+            "damping": 31.226,
+            "mass": {
+              "runtimeDefault": 1
+            },
+            "useNativeDriver": true
+          }
+        },
+        {
+          "property": "menu.scaleY",
+          "fromValue": 0.03,
+          "toValue": 1,
+          "animation": {
+            "kind": "spring",
+            "parameterization": "stiffness-damping-mass",
+            "stiffness": 362.52,
+            "damping": 31.226,
+            "mass": {
+              "runtimeDefault": 1
+            },
+            "useNativeDriver": true
+          }
+        },
+        {
+          "property": "menu.radius",
+          "fromValue": 4,
+          "toValue": 16,
+          "animation": {
+            "kind": "spring",
+            "parameterization": "stiffness-damping-mass",
+            "stiffness": 362.52,
+            "damping": 31.226,
+            "mass": {
+              "runtimeDefault": 1
+            }
+          }
+        }
+      ],
+      "conditions": [
+        "visible && animReady",
+        "trigger rect, modal root and content measured"
+      ],
+      "gating": {
+        "nextAnimationFrame": true
+      },
+      "geometry": {
+        "anchorTranslateX": "contentWidth / 2 * (align == left ? -1 : 1) to 0",
+        "anchorTranslateY": "contentHeight / 2 * (position == bottom ? -1 : 1) to 0"
+      },
+      "completion": "onShow after parallel completion.",
+      "cancellation": "showFrom increments showToken and resets animation values. Dismiss completion rejects stale showToken. Overlay guard used by PopMenus; Menus invokes dismiss directly.",
+      "sourceLineRanges": [
+        [
+          329911,
+          329914
+        ],
+        [
+          330034,
+          330084
+        ],
+        [
+          330149,
+          330202
+        ]
+      ]
+    },
+    {
+      "id": "popup-menu-exit",
+      "label": "锚点菜单收起",
+      "classification": "apk-hyperos-plugin-implementation",
+      "scope": "anchored-popup",
+      "sourceModule": "node_modules/mhui-rn/dist/hooks/usePopupMenu.js",
+      "sourceLines": [
+        330007,
+        330032
+      ],
+      "tracks": [
+        {
+          "property": "menu.opacity",
+          "fromValue": {
+            "runtimeExpression": "current"
+          },
+          "toValue": 0,
+          "animation": {
+            "kind": "timing",
+            "durationMs": 150,
+            "easing": {
+              "kind": "runtime-default",
+              "reference": "rnTimingEasing"
+            }
+          }
+        },
+        {
+          "property": "menu.scaleX",
+          "fromValue": {
+            "runtimeExpression": "current"
+          },
+          "toValue": 0.5,
+          "animation": {
+            "kind": "spring",
+            "parameterization": "stiffness-damping-mass",
+            "stiffness": 362.52,
+            "damping": 31.226,
+            "mass": {
+              "runtimeDefault": 1
+            },
+            "useNativeDriver": true
+          }
+        },
+        {
+          "property": "menu.scaleY",
+          "fromValue": {
+            "runtimeExpression": "current"
+          },
+          "toValue": 0.1,
+          "animation": {
+            "kind": "spring",
+            "parameterization": "stiffness-damping-mass",
+            "stiffness": 362.52,
+            "damping": 31.226,
+            "mass": {
+              "runtimeDefault": 1
+            },
+            "useNativeDriver": true
+          }
+        },
+        {
+          "property": "menu.radius",
+          "fromValue": {
+            "runtimeExpression": "current"
+          },
+          "toValue": 20,
+          "animation": {
+            "kind": "spring",
+            "parameterization": "stiffness-damping-mass",
+            "stiffness": 362.52,
+            "damping": 31.226,
+            "mass": {
+              "runtimeDefault": 1
+            }
+          }
+        }
+      ],
+      "completion": "Only if current showToken matches captured token: visible=false, onDismiss().",
+      "cancellation": "Dimension changes clear size caches, refresh window mode and dismiss visible menu."
+    },
+    {
+      "id": "drawer-enter",
+      "label": "抽屉进入或内容高度调整",
+      "classification": "apk-hyperos-plugin-implementation",
+      "scope": "bottom-drawer",
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/components/drawer/Drawer.js",
+      "sourceLines": [
+        333897,
+        334105
+      ],
+      "tracks": [
+        {
+          "property": "backdrop.opacity",
+          "fromValue": 0,
+          "toValue": 1,
+          "animation": {
+            "kind": "timing",
+            "durationMs": 100,
+            "easing": {
+              "kind": "runtime-default",
+              "reference": "rnTimingEasing"
+            }
+          }
+        },
+        {
+          "property": "drawer.translateY",
+          "fromValue": {
+            "runtimeExpression": "current or effectiveScreenHeight"
+          },
+          "toValue": {
+            "runtimeExpression": "elastic content target or fixed snap point"
+          },
+          "animation": {
+            "kind": "spring",
+            "parameterization": "origami-tension-friction",
+            "tension": 273,
+            "friction": 30,
+            "useNativeDriver": true
+          }
+        }
+      ],
+      "geometry": {
+        "high": "safeTop + 12",
+        "medium": "effectiveScreenHeight * 0.3",
+        "hidden": "effectiveScreenHeight",
+        "elastic": "screenHeight - (80 + measuredContentHeight), adjusted for platform safe bottom and clamped to high"
+      },
+      "gating": {
+        "elastic": "wait until measured content height > 0"
+      },
+      "completion": "Translation spring completion records lastOffset.",
+      "cancellation": "No generation token or finished guard in transition completion.",
+      "sourceLineRanges": [
+        [
+          333897,
+          333928
+        ],
+        [
+          334018,
+          334105
+        ]
+      ]
+    },
+    {
+      "id": "drawer-exit",
+      "label": "抽屉退出",
+      "classification": "apk-hyperos-plugin-implementation",
+      "scope": "bottom-drawer",
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/components/drawer/Drawer.js",
+      "sourceLines": [
+        334108,
+        334134
+      ],
+      "tracks": [
+        {
+          "property": "backdrop.opacity",
+          "fromValue": {
+            "runtimeExpression": "current"
+          },
+          "toValue": 0,
+          "animation": {
+            "kind": "timing",
+            "durationMs": 100,
+            "easing": {
+              "kind": "runtime-default",
+              "reference": "rnTimingEasing"
+            }
+          }
+        },
+        {
+          "property": "drawer.opacity",
+          "fromValue": 1,
+          "toValue": 0,
+          "animation": {
+            "kind": "timing",
+            "durationMs": 100,
+            "easing": {
+              "kind": "runtime-default",
+              "reference": "rnTimingEasing"
+            }
+          }
+        },
+        {
+          "property": "drawer.translateY",
+          "fromValue": {
+            "runtimeExpression": "current"
+          },
+          "toValue": {
+            "runtimeExpression": "snapHidden"
+          },
+          "animation": {
+            "kind": "spring",
+            "parameterization": "origami-tension-friction",
+            "tension": 273,
+            "friction": 30,
+            "useNativeDriver": true
+          }
+        }
+      ],
+      "completion": "onClose is called by drawer-opacity timing completion, potentially before translation spring settles.",
+      "cancellation": "visible=false triggers close(false) to avoid notification; transition completion has no finished guard."
+    },
+    {
+      "id": "drawer-gesture-snap",
+      "label": "抽屉拖动吸附",
+      "classification": "apk-hyperos-plugin-implementation",
+      "scope": "gesture",
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/components/drawer/Drawer.js",
+      "sourceLines": [
+        334137,
+        334227
+      ],
+      "tracks": [
+        {
+          "property": "drawer.translateY",
+          "fromValue": {
+            "runtimeExpression": "dragged current position"
+          },
+          "toValue": {
+            "runtimeExpression": "chosen snap point"
+          },
+          "animation": {
+            "kind": "spring",
+            "parameterization": "origami-tension-friction",
+            "tension": 273,
+            "friction": 30,
+            "useNativeDriver": true,
+            "velocity": {
+              "runtimeExpression": "gesture.vy"
+            }
+          }
+        }
+      ],
+      "thresholds": {
+        "moveDy": 5,
+        "progressToChangeSnap": 0.3,
+        "absoluteVelocityToChangeSnap": 0.1
+      },
+      "cancellation": "onPanResponderTerminate only flattenOffset; no snap or close is called there. Resize recalculates targets. Elastic height measurement has max30 frames, stops after3 stable frames and cancels RAF on cleanup."
+    },
+    {
+      "id": "switch-toggle",
+      "label": "开关状态位移",
+      "classification": "apk-hyperos-plugin-implementation",
+      "scope": "interaction",
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/components/switch/Switch.js",
+      "sourceLines": [
+        321255,
+        321321
+      ],
+      "tracks": [
+        {
+          "property": "switch.thumb.translateX",
+          "fromValue": {
+            "runtimeExpression": "checked ? 0 : ±22"
+          },
+          "toValue": {
+            "runtimeExpression": "checked ? ±22 : 0"
+          },
+          "animation": {
+            "kind": "spring",
+            "parameterization": "bounciness-speed",
+            "bounciness": 9,
+            "speed": 9,
+            "useNativeDriver": true
+          }
+        }
+      ],
+      "geometry": {
+        "width": 50,
+        "height": 28,
+        "thumbSize": 20,
+        "innerMargin": 4,
+        "offset": 22,
+        "rtlOffset": -22
+      },
+      "cancellation": "Controlled checked prop drives animation; disabled returns before callback. Toggle does not itself confirm a hardware write."
+    },
+    {
+      "id": "slider-interaction-enter",
+      "label": "滑块按下扩张",
+      "classification": "apk-hyperos-plugin-implementation",
+      "scope": "interaction",
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/IotComponents/slider/Slider.js",
+      "sourceLines": [
+        334587,
+        334918
+      ],
+      "tracks": [
+        {
+          "property": "interactionProgress",
+          "fromValue": 0,
+          "toValue": 1,
+          "animation": {
+            "kind": "spring",
+            "parameterization": "origami-tension-friction",
+            "tension": 200,
+            "friction": 15,
+            "useNativeDriver": false
+          }
+        }
+      ],
+      "geometry": {
+        "baseTrackHeight": 28,
+        "expandedTrackHeight": 32,
+        "baseThumbSize": 20,
+        "expandedThumbSize": 24,
+        "baseThumbTop": 6,
+        "expandedThumbTop": 4,
+        "trackTopWithLabel": [
+          2,
+          0
+        ]
+      },
+      "events": {
+        "moveThrottleMs": 16,
+        "changeThrottleMs": 50
+      },
+      "sourceLineRanges": [
+        [
+          334587,
+          334592
+        ],
+        [
+          334709,
+          334724
+        ],
+        [
+          334880,
+          334918
+        ]
+      ]
+    },
+    {
+      "id": "slider-interaction-exit",
+      "label": "滑块松开或取消回弹",
+      "classification": "apk-hyperos-plugin-implementation",
+      "scope": "interaction",
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/IotComponents/slider/Slider.js",
+      "sourceLines": [
+        334718,
+        334878
+      ],
+      "tracks": [
+        {
+          "property": "interactionProgress",
+          "fromValue": {
+            "runtimeExpression": "current"
+          },
+          "toValue": 0,
+          "animation": {
+            "kind": "spring",
+            "parameterization": "origami-tension-friction",
+            "tension": 200,
+            "friction": 15,
+            "useNativeDriver": false
+          }
+        }
+      ],
+      "completion": "Release calls both onChange(snapped) and onAfterChange(snapped).",
+      "cancellation": "Terminate resets drag state and snaps internal value, without onAfterChange.",
+      "sourceLineRanges": [
+        [
+          334718,
+          334724
+        ],
+        [
+          334819,
+          334878
+        ]
+      ]
+    },
+    {
+      "id": "selection-fade",
+      "label": "复选或单选的选中填充",
+      "classification": "apk-hyperos-plugin-implementation",
+      "scope": "interaction",
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/components/checkbox/Checkbox.js",
+      "sourceLines": [
+        328647,
+        328675
+      ],
+      "tracks": [
+        {
+          "property": "checkedFill.opacity",
+          "fromValue": {
+            "runtimeExpression": "current"
+          },
+          "toValue": {
+            "runtimeExpression": "checked ? 1 : 0"
+          },
+          "animation": {
+            "kind": "timing",
+            "durationMs": 200,
+            "easing": {
+              "kind": "runtime-default",
+              "reference": "rnTimingEasing"
+            },
+            "useNativeDriver": false
+          }
+        }
+      ],
+      "additionalSources": [
+        {
+          "sourceModule": "node_modules/mhui-rn/dist/hyperOS/components/radio/Radio.js",
+          "sourceLines": [
+            333398,
+            333426
+          ]
+        }
+      ],
+      "cancellation": "Controlled checked prop; disabled blocks change callback. No explicit transition completion handler."
+    },
+    {
+      "id": "press-overlay",
+      "label": "列表和按钮按压反馈",
+      "classification": "apk-hyperos-plugin-implementation",
+      "scope": "interaction",
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/components/touchableView/TouchableView.js",
+      "sourceLines": [
+        321134,
+        321201
+      ],
+      "tracks": [
+        {
+          "property": "pressedOverlay.color",
+          "fromValue": {
+            "runtimeExpression": "normal"
+          },
+          "toValue": {
+            "runtimeExpression": "otherButtonPressed or otherListPressed"
+          },
+          "animation": {
+            "kind": "state-change",
+            "durationMs": 0
+          }
+        }
+      ],
+      "eventDelays": {
+        "pressInMs": 100,
+        "pressOutMs": 100,
+        "longPressMs": 100
+      },
+      "cancellation": "Press-out clears inPress and calls optional onPressOut; disabled blocks touchable. Delays are event delays, not animation durations."
+    },
+    {
+      "id": "loading-spin",
+      "label": "加载旋转",
+      "classification": "apk-hyperos-plugin-implementation",
+      "scope": "loading",
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/components/spin/Spin.js",
+      "sourceLines": [
+        338107,
+        338136
+      ],
+      "tracks": [
+        {
+          "property": "indicator.rotationDeg",
+          "fromValue": 0,
+          "toValue": 360,
+          "animation": {
+            "kind": "timing",
+            "durationMs": 1000,
+            "easing": {
+              "kind": "linear"
+            },
+            "iterations": "infinite",
+            "useNativeDriver": true
+          }
+        }
+      ],
+      "cancellation": "Spin stops loop on spinning=false and in effect cleanup. LoadingToast variant stops on visible=false; its effect does not return an equivalent loop-stop cleanup.",
+      "additionalSources": [
+        {
+          "sourceModule": "node_modules/mhui-rn/dist/hyperOS/components/loadingToast/LoadingToast.js",
+          "sourceLines": [
+            330832,
+            330851
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pull-refresh-settle",
+      "label": "下拉刷新停靠与恢复",
+      "classification": "apk-hyperos-plugin-implementation",
+      "scope": "gesture",
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/components/pullRefresh/PullRefresh.js",
+      "sourceLines": [
+        336516,
+        336623
+      ],
+      "tracks": [
+        {
+          "property": "content.translateY",
+          "fromValue": {
+            "runtimeExpression": "damped drag/current"
+          },
+          "toValue": {
+            "runtimeExpression": "refreshing or threshold reached ? 80 : 0"
+          },
+          "animation": {
+            "kind": "spring",
+            "parameterization": "origami-tension-friction",
+            "tension": 273,
+            "friction": 30,
+            "useNativeDriver": true
+          }
+        }
+      ],
+      "geometry": {
+        "defaultThreshold": 80,
+        "refreshHeight": 80,
+        "maxPullDistance": 150,
+        "dragDampingMultiplier": 0.5
+      },
+      "cancellation": "Terminate springs to0 without onRefresh; gesture grant requires dy>5 and not disabled/refreshing.",
+      "additionalMotion": {
+        "lottie": "7 light + 7 dark assets, random per gesture, autoplay and loop; media not redistributed"
+      },
+      "completion": "Refresh callback is triggered at damped distance >= threshold; refreshing prop controls settling."
+    },
+    {
+      "id": "scroll-title-collapse",
+      "label": "大标题与导航标题交叉淡变",
+      "classification": "apk-hyperos-plugin-implementation",
+      "scope": "scroll",
+      "sourceModule": "node_modules/mhui-rn/dist/hooks/useCollapsibleTitle.js",
+      "sourceLines": [
+        338300,
+        338388
+      ],
+      "tracks": [
+        {
+          "property": "navigationTitle.opacity",
+          "fromValue": 0,
+          "toValue": 1,
+          "animation": {
+            "kind": "scroll-driven",
+            "inputRange": [
+              0,
+              {
+                "runtimeExpression": "explicit threshold or measured title height"
+              }
+            ],
+            "clamp": true
+          }
+        },
+        {
+          "property": "largeTitle.opacity",
+          "fromValue": 1,
+          "toValue": 0,
+          "animation": {
+            "kind": "scroll-driven",
+            "inputRange": [
+              0,
+              {
+                "runtimeExpression": "effectiveThreshold"
+              }
+            ],
+            "clamp": true
+          }
+        }
+      ],
+      "geometry": {
+        "initialThresholdFallback": 50,
+        "shortScrollableContent": "normalize offsetY/maxScrollY to effectiveThreshold",
+        "negativeOverscroll": "clamp to0"
+      },
+      "conditions": [
+        "media.screenType != tablet"
+      ],
+      "cancellation": "No timer; reverse scrolling reverses the interpolation. Tablet has no large title, scrollHandler or opacity interpolation."
+    },
+    {
+      "id": "bundled-rn-navigation-android-enter",
+      "label": "包内第三方导航默认进入",
+      "classification": "bundled-third-party-navigation-default",
+      "scope": "plugin-navigation-default",
+      "sourceModule": "node_modules/react-navigation-stack/dist/views/StackView/StackViewTransitionConfigs.js",
+      "sourceLines": [
+        114585,
+        114615
+      ],
+      "tracks": [
+        {
+          "property": "page.opacity",
+          "fromValue": 0,
+          "toValue": 1,
+          "animation": {
+            "kind": "timing",
+            "durationMs": 350,
+            "easing": {
+              "kind": "out-poly",
+              "exponent": 5
+            }
+          }
+        },
+        {
+          "property": "page.translateY",
+          "fromValue": 50,
+          "toValue": 0,
+          "animation": {
+            "kind": "timing",
+            "durationMs": 350,
+            "easing": {
+              "kind": "out-poly",
+              "exponent": 5
+            }
+          }
+        }
+      ],
+      "conditions": [
+        "platform == android",
+        "no overriding transitionConfigurer"
+      ],
+      "additionalSources": [
+        {
+          "sourceModule": "node_modules/react-navigation-stack/dist/views/StackView/StackViewStyleInterpolator.js",
+          "sourceLines": [
+            115160,
+            115195
+          ]
+        },
+        {
+          "sourceModule": "miot-sdk/Package.js",
+          "sourceLines": [
+            9565,
+            9578
+          ]
+        }
+      ],
+      "limitations": [
+        "Not a HyperOS system navigation specification",
+        "Plugins may supply their own navigator/configuration",
+        "Not a capture of APK main-home transition"
+      ]
+    },
+    {
+      "id": "bundled-rn-navigation-android-return",
+      "label": "包内第三方导航默认返回",
+      "classification": "bundled-third-party-navigation-default",
+      "scope": "plugin-navigation-default",
+      "sourceModule": "node_modules/react-navigation-stack/dist/views/StackView/StackViewTransitionConfigs.js",
+      "sourceLines": [
+        114593,
+        114615
+      ],
+      "tracks": [
+        {
+          "property": "page.opacity",
+          "fromValue": {
+            "runtimeExpression": "current route interpolation"
+          },
+          "toValue": {
+            "runtimeExpression": "previous route interpolation"
+          },
+          "animation": {
+            "kind": "timing",
+            "durationMs": 230,
+            "easing": {
+              "kind": "in-poly",
+              "exponent": 4
+            }
+          }
+        },
+        {
+          "property": "page.translateY",
+          "fromValue": {
+            "runtimeExpression": "interpolated route position"
+          },
+          "toValue": {
+            "runtimeExpression": "interpolated route position"
+          },
+          "animation": {
+            "kind": "timing",
+            "durationMs": 230,
+            "easing": {
+              "kind": "in-poly",
+              "exponent": 4
+            }
+          }
+        }
+      ],
+      "conditions": [
+        "platform == android",
+        "next route index < previous route index",
+        "no overriding transitionConfigurer"
+      ],
+      "limitations": [
+        "Uses same interpolator as enter; do not invent a universally fixed outgoing50px without scene indices"
+      ]
+    },
+    {
+      "id": "bundled-rn-navigation-ios",
+      "label": "包内第三方iOS导航默认弹簧",
+      "classification": "bundled-third-party-navigation-default",
+      "scope": "plugin-navigation-default",
+      "sourceModule": "node_modules/react-navigation-stack/dist/views/StackView/StackViewTransitionConfigs.js",
+      "sourceLines": [
+        114554,
+        114583
+      ],
+      "tracks": [
+        {
+          "property": "page.position",
+          "fromValue": {
+            "runtimeExpression": "current scene position"
+          },
+          "toValue": {
+            "runtimeExpression": "target scene position"
+          },
+          "animation": {
+            "kind": "spring",
+            "parameterization": "stiffness-damping-mass",
+            "stiffness": 1000,
+            "damping": 500,
+            "mass": 3
+          }
+        }
+      ],
+      "conditions": [
+        "platform == ios",
+        "supportsImprovedSpringAnimation()",
+        "no overriding transitionConfigurer"
+      ],
+      "fallback": {
+        "durationMs": 500,
+        "easing": {
+          "kind": "cubic-bezier",
+          "controlPoints": [
+            0.2833,
+            0.99,
+            0.31833,
+            0.99
+          ]
+        }
+      },
+      "limitations": [
+        "This is bundled cross-platform source in an Android APK, not an iOS device run"
+      ]
+    },
+    {
+      "id": "adaptation-reduced-motion",
+      "label": "工程适配：减少动效",
+      "classification": "engineering-adaptation",
+      "scope": "accessibility",
+      "sourceModule": null,
+      "sourceLines": [],
+      "tracks": [
+        {
+          "property": "decorativeTransform",
+          "fromValue": {
+            "runtimeExpression": "current"
+          },
+          "toValue": {
+            "runtimeExpression": "final semantic state"
+          },
+          "animation": {
+            "kind": "state-change",
+            "durationMs": 0
+          }
+        }
+      ],
+      "conditions": [
+        "User or OS prefers reduced motion"
+      ],
+      "limitations": [
+        "Not an extracted HyperOS token or proven APK behavior"
+      ],
+      "recommendations": [
+        "Resolve animation to final state while preserving callback order and focus",
+        "Replace persistent decorative rotation with static waiting state or text",
+        "Keep gesture semantic state, cancellation and confirmed/failed device feedback"
+      ]
+    }
+  ],
+  "layoutRules": [
+    {
+      "id": "page-layout",
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/layoutComponents/pageLayout/PageLayout.js",
+      "sourceLines": [
+        337952,
+        338043
+      ],
+      "classification": "apk-hyperos-plugin-implementation",
+      "slots": [
+        "Background",
+        "Navigation",
+        "Header",
+        "AlertContainer",
+        "Content",
+        "Footer"
+      ],
+      "navigation": "outside ScrollView",
+      "footer": "inside ScrollView",
+      "content": {
+        "outerMargin": 12,
+        "gap": 8
+      },
+      "alert": {
+        "outerMargin": 12,
+        "gap": 12,
+        "paddingTop": 4,
+        "paddingBottom": 8
+      },
+      "scrollEventThrottleMs": 16
+    },
+    {
+      "id": "subpage-layout",
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/layoutComponents/subpageLayout/SubpageLayout.js",
+      "sourceLines": [
+        337758,
+        337851
+      ],
+      "classification": "apk-hyperos-plugin-implementation",
+      "slots": [
+        "Background",
+        "Navigation",
+        "Header",
+        "Content",
+        "Footer"
+      ],
+      "navigation": "outside ScrollView",
+      "footer": "absolute bottom; measure footerHeight and reserve same content bottom padding",
+      "content": {
+        "paddingTop": 12,
+        "outerMargin": 12,
+        "gap": 8
+      },
+      "scrollEventThrottleMs": 16
+    },
+    {
+      "id": "layout-safe-bottom",
+      "sourceModule": "node_modules/mhui-rn/dist/constants/layout.js",
+      "sourceLines": [
+        354387,
+        354392
+      ],
+      "classification": "apk-hyperos-plugin-implementation",
+      "androidOffset": 28,
+      "iosFallback": 34,
+      "otherPlatformFallback": 0
+    },
+    {
+      "id": "dialog-bounds",
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/components/dialog/useDialogAnimation.js",
+      "sourceLines": [
+        328271,
+        328318
+      ],
+      "classification": "apk-hyperos-plugin-implementation",
+      "phone": {
+        "baseMargin": "width > 360 ? 12 : 8",
+        "maxWidth": 370
+      },
+      "tablet": {
+        "initialWidth": "width > 400 ? 370 : width - 24",
+        "afterDimensionsChangeWidth": 370,
+        "maxHeightFraction": 0.7
+      },
+      "limitations": [
+        "No universal600/840dp breakpoint in this plugin code; tablet is a host context value"
+      ]
+    },
+    {
+      "id": "popup-bounds",
+      "sourceModule": "node_modules/mhui-rn/dist/hooks/usePopupMenu.js",
+      "sourceLines": [
+        329949,
+        330006
+      ],
+      "classification": "apk-hyperos-plugin-implementation",
+      "minWidth": 200,
+      "maxWidth": 288,
+      "edgeGap": 16,
+      "alignSwitchFraction": 0.34,
+      "verticalSwitchFraction": 0.6,
+      "windowed": "uses tablet-like positioning; window dimensions for effective height"
+    },
+    {
+      "id": "small-grid",
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/IotComponents/smallGridContainer/smallGridContainer.js",
+      "sourceLines": [
+        325697,
+        325775
+      ],
+      "classification": "apk-hyperos-plugin-implementation",
+      "maxColumnsDefault": 5,
+      "maxColumnsClamped": [
+        2,
+        5
+      ],
+      "actualColumns": "min(childCount,clampedMax)",
+      "paddingHorizontal": 8,
+      "paddingVertical": 16,
+      "rowGap": 16,
+      "layoutWidthChangeThreshold": 10
+    },
+    {
+      "id": "container-gap",
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/IotComponents/containerWithGap/ContainerWithGap.js",
+      "sourceLines": [
+        333548,
+        333660
+      ],
+      "classification": "apk-hyperos-plugin-implementation",
+      "spanClamped": [
+        1,
+        2
+      ],
+      "horizontalRows": "children chunked by span; each column flex1; gaps inserted",
+      "limitations": [
+        "Not an automatic desktop multi-pane system"
+      ]
+    }
+  ]
+}
+</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('motion-data').textContent);const presetMap=new Map(data.presets.map(p=>[p.id,p]));
+const scenarios={phone:{enter:'dialog-phone-enter',exit:'dialog-phone-exit',className:'phone'},androidKeyboard:{enter:'dialog-android-keyboard-enter',exit:'dialog-phone-exit',className:'phone'},iosKeyboard:{enter:'dialog-ios-keyboard-enter',exit:'dialog-phone-exit',className:'phone'},tablet:{enter:'dialog-tablet-enter',exit:'dialog-tablet-exit',className:'tablet'},menu:{enter:'popup-menu-enter',exit:'popup-menu-exit',className:'menu'},drawer:{enter:'drawer-enter',exit:'drawer-exit',className:'drawer'}};
+const stage=document.getElementById('motion-stage'),overlay=document.getElementById('overlay'),backdrop=document.getElementById('backdrop'),dialog=document.getElementById('demo-dialog'),status=document.getElementById('motion-status');let generation=0,animations=[],sequenceTimers=[],lastTrigger=null,phase='closed',currentDirection='enter',lastDuration=0;const motionQuery=matchMedia('(prefers-reduced-motion: reduce)');document.getElementById('reduced').checked=motionQuery.matches;
+function cubicBezier(x1,y1,x2,y2,t){let lo=0,hi=1,u=t;for(let i=0;i<25;i++){u=(lo+hi)/2;const v=3*(1-u)*(1-u)*u*x1+3*(1-u)*u*u*x2+u*u*u;if(v<t)lo=u;else hi=u;}return 3*(1-u)*(1-u)*u*y1+3*(1-u)*u*u*y2+u*u*u;}
+function easing(e,t){switch(e.kind){case'linear':return t;case'cubic-bezier':return cubicBezier(...e.controlPoints,t);case'out-sine':return Math.sin(t*Math.PI/2);case'out-cubic':return 1-(1-t)**3;case'out-poly':return 1-(1-t)**e.exponent;case'in-poly':return t**e.exponent;case'runtime-default':{const base=x=>cubicBezier(.42,0,1,1,x);return t<.5?base(2*t)/2:1-base(2*(1-t))/2;}default:throw new Error('Unsupported timing curve '+e.kind);}}
+function clearSequence(){for(const id of sequenceTimers)clearTimeout(id);sequenceTimers=[];}
+function cancelAnimations(){for(const a of animations)a.cancel();animations=[];}
+function renderInfo(direction){const cfg=scenarios[document.getElementById('scenario').value];const p=presetMap.get(cfg[direction]);const tracks=document.getElementById('tracks');tracks.replaceChildren();for(const t of p.tracks){const li=document.createElement('li');const title=document.createElement('strong');title.textContent=t.property;const info=document.createElement('code');const a=t.animation;info.textContent=a.kind==='timing'?a.durationMs+'ms · '+(a.easing.kind==='runtime-default'?'RN默认曲线':a.easing.kind)+(a.easing.controlPoints?' '+a.easing.controlPoints.join(','):''):a.kind==='spring'?'弹簧未复刻 · '+JSON.stringify(a):a.kind;li.append(title,info);tracks.append(li);}document.getElementById('conditions').textContent=(p.conditions||[]).join('；')+(p.gating?'。键盘/测量等待在本页不模拟；按钮直接播放timing。':'');const source=document.getElementById('source');source.textContent=(direction==='enter'?'进入':'退出')+' · '+p.classification;const code=document.createElement('code');code.textContent=p.sourceModule+' : '+p.sourceLines.join('–');source.append(code);const skipped=p.tracks.filter(t=>t.animation.kind==='spring').length;document.getElementById('spring-note').textContent=skipped?'本场景有'+skipped+'条弹簧轨道未复刻；仅演示明确的timing轨道，弹簧位置保持静态。':'本场景timing曲线以121个节点采样近似；未模拟宿主键盘事件等待。';return p;}
+function sampleFrames(property,from,to,curve){const frames=[];for(let i=0;i<=120;i++){const t=i/120;const v=from+(to-from)*easing(curve,t);frames.push({offset:t,[property]:property==='transform'?'translateY('+v+'px)':String(v)});}return frames;}
+function finish(direction,token){if(token!==generation)return;phase=direction==='enter'?'open':'closed';status.textContent=direction==='enter'?'已显示 · timing完成；弹簧未复刻':'已关闭 · 焦点已恢复';if(direction==='exit'){overlay.hidden=true;if(lastTrigger?.isConnected)lastTrigger.focus();}}
+function run(direction,{half=false,sequence=false}={}){if(!sequence)clearSequence();const cfg=scenarios[document.getElementById('scenario').value];const wasHidden=overlay.hidden;const before={backdrop:Number(getComputedStyle(backdrop).opacity),dialog:Number(getComputedStyle(dialog).opacity),transform:getComputedStyle(dialog).transform};generation++;const token=generation;cancelAnimations();backdrop.style.opacity=String(before.backdrop);dialog.style.opacity=String(before.dialog);dialog.style.transform=before.transform;stage.className='stage scenario-'+cfg.className;const p=renderInfo(direction);currentDirection=direction;if(direction==='enter'){if(wasHidden)lastTrigger=document.activeElement;overlay.hidden=false;dialog.style.opacity='1';backdrop.style.opacity=wasHidden?'0':String(before.backdrop);dialog.style.transform=wasHidden?'translateY(0px)':before.transform;dialog.focus({preventScroll:true});}else if(wasHidden){phase='closed';status.textContent='已关闭';return;}phase=direction==='enter'?'entering':'exiting';const reduced=document.getElementById('reduced').checked;const tracks=p.tracks.filter(t=>t.animation.kind==='timing');lastDuration=Math.max(...tracks.map(t=>t.animation.durationMs),0);for(const t of tracks){let el=t.property.startsWith('backdrop')?backdrop:dialog;let prop=t.property.endsWith('translateY')?'transform':'opacity';let from,to;if(prop==='opacity'){from=direction==='enter'&&wasHidden?0:Number(getComputedStyle(el).opacity);to=typeof t.toValue==='number'?t.toValue:direction==='enter'?1:0;}else{const old=before.transform!=='none'?new DOMMatrixReadOnly(before.transform).m42:0;from=direction==='enter'&&wasHidden?28:old;to=typeof t.toValue==='number'?t.toValue:dialog.getBoundingClientRect().height+12;}const target=prop==='transform'?'translateY('+to+'px)':String(to);if(reduced){el.style[prop]=target;continue;}const a=el.animate(sampleFrames(prop,from,to,t.animation.easing),{duration:t.animation.durationMs,fill:'both',easing:'linear'});animations.push(a);if(half){a.pause();a.currentTime=lastDuration/2;}}if(reduced){status.textContent=direction==='enter'?'减少动效 · 直接显示终态':'减少动效 · 直接关闭';finish(direction,token);return;}status.textContent=half?'已暂停 · 总timing时长的50%（'+lastDuration/2+'ms）':(direction==='enter'?'正在进入':'正在退出')+' · '+lastDuration+'ms timing';if(half){phase='paused';return;}Promise.all(animations.map(a=>a.finished)).then(()=>finish(direction,token)).catch(()=>{});}
+function closeDemo(){run('exit');}document.getElementById('enter').addEventListener('click',()=>run('enter'));document.getElementById('exit').addEventListener('click',closeDemo);document.getElementById('half').addEventListener('click',()=>{run('exit');generation++;cancelAnimations();overlay.hidden=true;run('enter',{half:true});});document.getElementById('demo-close').addEventListener('click',closeDemo);document.getElementById('demo-done').addEventListener('click',closeDemo);backdrop.addEventListener('click',closeDemo);document.getElementById('rapid').addEventListener('click',()=>{clearSequence();run('enter',{sequence:true});sequenceTimers.push(setTimeout(()=>run('exit',{sequence:true}),40),setTimeout(()=>run('enter',{sequence:true}),80));});document.getElementById('scenario').addEventListener('change',()=>{clearSequence();generation++;cancelAnimations();overlay.hidden=true;phase='closed';dialog.style.opacity='1';dialog.style.transform='none';backdrop.style.opacity='0';status.textContent='已关闭 · 已切换组件';renderInfo('enter');});document.getElementById('reduced').addEventListener('change',()=>{if(!overlay.hidden)run(currentDirection);});dialog.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();closeDemo();}if(e.key==='Tab'){const controls=[document.getElementById('demo-close'),document.getElementById('demo-done')];if(e.shiftKey&&document.activeElement===controls[0]){e.preventDefault();controls.at(-1).focus();}else if(!e.shiftKey&&(document.activeElement===controls.at(-1)||document.activeElement===dialog)){e.preventDefault();controls[0].focus();}}});motionQuery.addEventListener('change',e=>{document.getElementById('reduced').checked=e.matches;if(!overlay.hidden)run(currentDirection);});
+let previewWidth=600;const sim=document.getElementById('layout-sim'),host=document.getElementById('layout-host');function fitCanvas(){const ratio=Math.min(1,(host.clientWidth-24)/previewWidth);sim.style.width=previewWidth+'px';sim.style.transform='scale('+ratio+')';host.style.height=(420*ratio+24)+'px';document.getElementById('layout-meta').textContent=previewWidth+'逻辑单位 · '+(previewWidth<600?'紧凑：单页':previewWidth<840?'中等：双栏':'展开：双栏 + 说明')+' · 总览比例'+Math.round(ratio*100)+'%';}function setWidth(value){const n=Math.round(Number(value));if(!Number.isFinite(n))return;previewWidth=Math.max(320,Math.min(1100,n));document.getElementById('width-range').value=previewWidth;document.getElementById('width-number').value=previewWidth;sim.dataset.size=previewWidth<600?'compact':previewWidth<840?'medium':'expanded';document.getElementById('sim-mode').textContent=previewWidth<600?'单页':previewWidth<840?'双栏':'双栏 + 说明';fitCanvas();}document.getElementById('width-range').addEventListener('input',e=>setWidth(e.target.value));document.getElementById('width-number').addEventListener('change',e=>setWidth(e.target.value));for(const button of document.querySelectorAll('[data-width]'))button.addEventListener('click',()=>setWidth(button.dataset.width));document.getElementById('layout-detail').addEventListener('click',()=>{sim.dataset.view='detail';});document.getElementById('layout-back').addEventListener('click',()=>{sim.dataset.view='list';document.getElementById('layout-detail').focus();});document.getElementById('synthetic-save').addEventListener('click',e=>{e.target.textContent='合成反馈 · 没有写入';});new ResizeObserver(fitCanvas).observe(host);setWidth(600);renderInfo('enter');
+window.motionLabState=()=>({phase,generation,currentDirection,lastDuration,activeAnimations:animations.filter(a=>a.playState==='running').length,overlayVisible:!overlay.hidden,reduced:document.getElementById('reduced').checked,previewWidth,layoutSize:sim.dataset.size,backdropOpacity:Number(getComputedStyle(backdrop).opacity),dialogOpacity:Number(getComputedStyle(dialog).opacity),dialogTransform:getComputedStyle(dialog).transform});
+</script></body></html>

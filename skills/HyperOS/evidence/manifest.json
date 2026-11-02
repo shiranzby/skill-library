@@ -35,6 +35,14 @@
       "bytes": 20820,
       "sha256": "2a8e70a89ada6cdd77207f192532f7c3152f8e93c5cda0d8e7ce99392879c4a9"
     },
+    "motion-lab-report.json": {
+      "bytes": 8119,
+      "sha256": "062b8a4eb4ca695fdec5f27842fcec40cc1d8cef8bd2f4870d1b2443b4dbd3ea"
+    },
+    "motion-values-validation.json": {
+      "bytes": 571,
+      "sha256": "d262e5301a31dc809ec3e2a32edc04d644c0085fb29bdb071ac021f5706239c5"
+    },
     "rea-static-summary.json": {
       "bytes": 9331,
       "sha256": "ec2c61fc46bc329da1b3c2e10c18a4aa3bfef776f45e2a34798701f7c8f89356"
@@ -42,6 +50,10 @@
     "sdk-api-inventory.json": {
       "bytes": 103452,
       "sha256": "1f5485ae46e8e2420ad374fd825a0b2f45ba0cdf6221d63d8339d9bb0ddf9f8f"
+    },
+    "system-design-coverage.json": {
+      "bytes": 44479,
+      "sha256": "caef89e3ca1d4cf87fdb08beccba9c6ca59910fb0494f6b1e5953ef9ba35e80e"
     },
     "token-preview-report.json": {
       "bytes": 2224,

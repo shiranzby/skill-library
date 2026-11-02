@@ -67,6 +67,26 @@ def verify(root, apk=None):
         with zipfile.ZipFile(apk) as z:
             raw=z.read('assets/plugin_rn_sdk/sdk.bundle')
             check(hashlib.sha256(raw).hexdigest()==bundle['bundleSha256'],'原bundle换行/字节摘要不同')
+    motion_path=root/'tokens/mijia-hyperos.motion.json'
+    if motion_path.exists():
+        motion=read_json(motion_path)
+        check(motion['source']['bundleSha256']==bundle['bundleSha256'],'动效来源bundle摘要不同')
+        ids=[p['id'] for p in motion['presets']]
+        check(len(ids)==len(set(ids)),'动效preset身份重复')
+        for preset in motion['presets']:
+            check(preset['classification'] in {'apk-hyperos-plugin-implementation','bundled-third-party-navigation-default','engineering-adaptation'},'动效来源层缺失')
+            for track in preset.get('tracks',[]):
+                config=track.get('animation',{})
+                if config.get('kind')=='timing':
+                    check(isinstance(config.get('durationMs'),(int,float)) and config['durationMs']>=0,'无效timing时长')
+        layout=read_json(root/'tokens/layout-rules.json')
+        check(layout['officialAndroidReference']['units'].startswith('dp'),'系统断点单位丢失')
+        report=read_json(root/'evidence/motion-lab-report.json')
+        check(report.get('passed') is True,'动效布局实验未通过')
+        for item in report.get('results',[]):
+            check(not item.get('errors') and not item.get('network'),'实验有错误或外网请求')
+            for boundary in item.get('boundaries',[]):
+                check(boundary['docOverflow']==0 and boundary['lastBottom']<=boundary['footerTop']+1,'内容被页脚遮住或溢出')
     if errors:
         raise SystemExit('\n'.join(errors))
     print(json.dumps({'passed':True,'tokenGroups':{k:len(v['tokens']) for k,v in tokens['groups'].items()},'androidRecords':len(rows),'xmlFiles':len(paths),'relativeLinks':links,'originalApkChecked':bool(apk)},ensure_ascii=False))

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-02",
+  "officialAndroidReference": {
+    "classification": "official-current",
+    "source": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2041",
+    "sourceUpdated": "2026-02-04 15:23:00",
+    "units": "dp; text design uses sp; not physical px",
+    "width": { "compactMaxExclusive": 600, "expandedMinInclusive": 840 },
+    "height": { "compactMaxExclusive": 480, "expandedMinInclusive": 900 },
+    "typicalGridColumns": { "compact": 4, "medium": 8, "expanded": 12 },
+    "suggestedPaneWidth": { "min": 280, "max": 600 },
+    "suggestedPanes": { "compact": [1], "medium": [1, 2], "expanded": [1, 2, 3] },
+    "invariants": ["preserve-task-state", "preserve-draft", "preserve-scroll", "preserve-media-progress", "keep-dialog-dismissal-reachable"]
+  },
+  "productAdaptation": {
+    "classification": "adaptation",
+    "units": "CSS px or Rust DIP only after host mapping and validation",
+    "rules": ["use-current-content-window", "card-content-breakpoints-are-separate", "include-gap-in-spans", "no-device-write-on-layout", "respect-system-insets", "keyboard-alternative-to-drag", "keep-media-session-across-layout"],
+    "boundaryTestWidths": [599, 600, 839, 840],
+    "exampleTestWidths": [320, 390, 600, 840, 1280, 1440],
+    "boundaryTestHeights": [479, 480, 899, 900],
+    "textZoomPercent": [100, 200],
+    "dpiScalePercent": [100, 125, 150, 200]
+  }
+}

@@ -1,0 +1,1101 @@
+{
+  "schemaVersion": 1,
+  "accessedOn": "2026-11-02",
+  "subject": "HyperOS系统级公开设计研究的范围、来源索引与缺口",
+  "overallStatus": "partial-system-coverage-with-explicit-family-boundaries",
+  "assertions": {
+    "completeHyperOSSystemTokenSet": false,
+    "apkPlugin159IsSystemGlobal": false,
+    "originalApkExecuted": false,
+    "accountLoginPerformed": false,
+    "realDeviceWritesPerformed": false,
+    "officialImagesOrPdfsRedistributed": false
+  },
+  "provenance": {
+    "dateTimeZone": "+08:00",
+    "hashAlgorithm": "SHA-256",
+    "sourceShaMeaning": "来源原始HTTP或PDF字节的本次指纹；不是规范的语义版本或未来内容保证。",
+    "portalScope": "仅保存与设计研究有关的33篇文档索引，不包含门户全量treeData。",
+    "reviewDepthVocabulary": {
+      "full-text": "读过正文，未宣称所有图片/API/链接已验证。",
+      "focused-excerpts": "已取得完整正文，但仅定向阅读相关段落。"
+    }
+  },
+  "areas": [
+    {
+      "id": "information-architecture-brand",
+      "sourceIds": [
+        "hyperos-2140",
+        "hyperos-1664"
+      ],
+      "coverage": "surface-specific",
+      "gaps": [
+        "没有取得系统全应用IA；米家家庭模型保持独立。"
+      ]
+    },
+    {
+      "id": "color-theme",
+      "sourceIds": [
+        "hyperos-1664",
+        "hyperos-1595",
+        "legacy-dark-pdf"
+      ],
+      "coverage": "family-specific-and-legacy",
+      "gaps": [
+        "未取得系统全局完整色板；APK159项属于插件family。"
+      ]
+    },
+    {
+      "id": "typography-numerals",
+      "sourceIds": [
+        "hyperos-1664",
+        "hyperos-1632"
+      ],
+      "coverage": "family-specific-and-adaptation",
+      "gaps": [
+        "未取得系统全局type ramp和全部区域字体映射；MiSans不随库分发。"
+      ]
+    },
+    {
+      "id": "spacing-shape-grid",
+      "sourceIds": [
+        "hyperos-2041",
+        "hyperos-2164",
+        "hyperos-1664",
+        "hyperos-1631"
+      ],
+      "coverage": "surface-specific",
+      "gaps": [
+        "不合并屏幕圆角、widget位图px和应用card dp。"
+      ]
+    },
+    {
+      "id": "icons-assets",
+      "sourceIds": [
+        "hyperos-1511",
+        "hyperos-2142",
+        "island-template-pdf"
+      ],
+      "coverage": "surface-specific-and-legacy",
+      "gaps": [
+        "未取得当前系统完整keyline、stroke与光学修正表。"
+      ]
+    },
+    {
+      "id": "materials-elevation",
+      "sourceIds": [
+        "hyperos-1664"
+      ],
+      "coverage": "examples-only",
+      "gaps": [
+        "未取得完整blur、饱和、alpha、合成、阴影和性能降级映射。"
+      ]
+    },
+    {
+      "id": "motion-transitions",
+      "sourceIds": [],
+      "coverage": "separate-apk-implementation-and-adaptation-reference",
+      "gaps": [
+        "系统全局精确弹簧/持续时间/跨应用中断矩阵仍有缺口；参见motion-and-transitions.md。"
+      ]
+    },
+    {
+      "id": "navigation-pages-overlays",
+      "sourceIds": [
+        "hyperos-2040",
+        "hyperos-2041"
+      ],
+      "coverage": "system-adaptation",
+      "gaps": [
+        "无系统所有页面逐像素规范；插件页面合同另列。"
+      ]
+    },
+    {
+      "id": "windows-foldables-input",
+      "sourceIds": [
+        "hyperos-2040",
+        "hyperos-2041",
+        "hyperos-2164",
+        "hyperos-2034",
+        "hyperos-2026"
+      ],
+      "coverage": "documented-not-runtime-tested",
+      "gaps": [
+        "尚未执行真实ROM、机型、输入设备验证。"
+      ]
+    },
+    {
+      "id": "widgets",
+      "sourceIds": [
+        "hyperos-1664",
+        "hyperos-1584",
+        "hyperos-1585",
+        "hyperos-1586"
+      ],
+      "coverage": "design-reviewed-technical-targeted",
+      "gaps": [
+        "Figma模板未取得；5×8/5×7正文冲突；技术接口未全部核验。"
+      ]
+    },
+    {
+      "id": "notifications-island",
+      "sourceIds": [
+        "hyperos-2140",
+        "hyperos-2141",
+        "hyperos-2142",
+        "hyperos-2143",
+        "hyperos-2131",
+        "island-template-pdf",
+        "island-character-pdf"
+      ],
+      "coverage": "design-reviewed-not-integrated",
+      "gaps": [
+        "无真实通知接入、多机型/多岛/锁屏实测。"
+      ]
+    },
+    {
+      "id": "accessibility-localization",
+      "sourceIds": [
+        "hyperos-2031",
+        "hyperos-2040",
+        "hyperos-1664",
+        "hyperos-1632"
+      ],
+      "coverage": "partial-primary-documentation",
+      "gaps": [
+        "ITGSA两份完整标准正文未取得；不声称联盟认证。"
+      ]
+    },
+    {
+      "id": "privacy-permission-controls",
+      "sourceIds": [
+        "hyperos-2249",
+        "hyperos-2221",
+        "hyperos-2226",
+        "hyperos-1617",
+        "hyperos-1616",
+        "hyperos-1627"
+      ],
+      "coverage": "current-controls-and-separated-legacy",
+      "gaps": [
+        "无真实权限接入/商店审核；发行时应再次核验。"
+      ]
+    },
+    {
+      "id": "haptics-sound",
+      "sourceIds": [
+        "hyperos-1526",
+        "hyperos-1640"
+      ],
+      "coverage": "capability-api-only",
+      "gaps": [
+        "未取得全局语义事件到触觉/系统声音的完整映射；未执行JAR。"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "hyperos-2040",
+      "title": "大屏应用UX体验标准",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2040",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2025-07-31T10:36:00.248000+08:00",
+      "family": "official-system-adaptation",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "84b40afe41d7e57cf3c4b233a8cc825d21a8fc8ba3e19660db928d5bcdc82ea0",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "window-layout",
+        "input",
+        "accessibility"
+      ],
+      "images": "no-embedded-images",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-2041",
+      "title": "大屏应用UX设计指南",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2041",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2026-02-04T15:23:00.450000+08:00",
+      "family": "official-system-adaptation",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "9ba3ad4670d9d9a7834bb2fa736c382a1ab78709b959b7f55a2d9de9a0076b64",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "window-layout",
+        "page-patterns",
+        "responsive-layout"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-2043",
+      "title": "大屏适配技术指南",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2043",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2025-12-04T19:19:00.705000+08:00",
+      "family": "official-system-adaptation",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "bfc7e33bfa198c7a032f0f84bff49bc54f8aae9cd6c9fd9839da5fd05ef41d5a",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "focused-excerpts",
+      "topics": [
+        "responsive-implementation"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-2045",
+      "title": "WebView适配指导",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2045",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2025-05-08T16:44:00.270000+08:00",
+      "family": "official-system-adaptation",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "aa70228e3dea5c30b31aeec585dee3844d06e78ccb11c78fc982728ba3a2280f",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "focused-excerpts",
+      "topics": [
+        "webview-layout"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-2047",
+      "title": "Jetpack Compose适配指导",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2047",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2025-04-21T09:41:00.467000+08:00",
+      "family": "official-system-adaptation",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "02985069af7ac57b91f8cc189880322bd3a56c3ef9d7420e6a13094e8599ac03",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "focused-excerpts",
+      "topics": [
+        "compose-layout"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-2164",
+      "title": "断点适配逻辑",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2164",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2026-02-06T20:10:00.515000+08:00",
+      "family": "official-system-adaptation",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "105a14ea6f919fa5346b9de91cdf051cd17a1724ea3773b40b05f846f18abcdd",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "window-breakpoints"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-2228",
+      "title": "行业多端适配最佳实践",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2228",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2026-01-12T11:29:00.199000+08:00",
+      "family": "official-system-adaptation",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "bd760524599b28c55327a4a1ffad55bc0f215016c15533dbe30b5d5c74ac2cf3",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "focused-excerpts",
+      "topics": [
+        "industry-multidevice-examples"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-1664",
+      "title": "Xiaomi HyperOS小部件设计规范",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=1664",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2025-03-28T12:34:00.369000+08:00",
+      "family": "official-widget",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "5511b35f868cb21edfd32611cccb58ca83a4ef2fc4ed518fd9cc9f804450e704",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text-and-selected-images",
+      "topics": [
+        "widget",
+        "typography",
+        "shape",
+        "theme",
+        "accessibility"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-1584",
+      "title": "小部件技术规范与系统能力说明",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=1584",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2024-10-17T18:16:01.215000+08:00",
+      "family": "official-widget",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "0e3a7f2a12d2455aec6a3913c95ad9804a5cc68967d8c5902b352d4258d032c3",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "focused-excerpts",
+      "topics": [
+        "widget-api"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-1585",
+      "title": "Widget适配建议及示例",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=1585",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2024-10-17T18:16:01.321000+08:00",
+      "family": "official-widget",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "993ddbda10d20fb4eef0468e30cc8c722748dcfda0b70558402caf12e642208b",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "focused-excerpts",
+      "topics": [
+        "widget-adaptation"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-1586",
+      "title": "小部件审核规范",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=1586",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2024-09-24T18:06:00.374000+08:00",
+      "family": "official-widget",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "d3b9a1fbb10bb73edeed2e4e553b7f891f0ef6957563e542ef08e493e3c3f375",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "focused-excerpts",
+      "topics": [
+        "widget-review"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-2140",
+      "title": "业务介绍",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2140",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2026-01-29T10:49:01.070000+08:00",
+      "family": "official-system-notification",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "fdf74a4a4ca08cdf68a485c4ad13db1126117b530121cd30989ef7d6bf154b4a",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "live-service-model"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-2141",
+      "title": "版本信息",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2141",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2025-10-23T14:20:02.627000+08:00",
+      "family": "official-system-notification",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "b99ebfc2866a398699d3519daba5459d8a58eb4f1ef8223f97828ea02de93a52",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "os2-os3-compatibility"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-2142",
+      "title": "展开态设计规范",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2142",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2026-01-29T10:49:01.630000+08:00",
+      "family": "official-system-notification",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "fcfc0761a28fb57d2caea0d6f3af46f16ffd3169a8440979f26952aabaf4ccc5",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "island-expanded-templates"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-2143",
+      "title": "摘要态设计规范",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2143",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2025-10-23T14:20:03.564000+08:00",
+      "family": "official-system-notification",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "f9525412d04af382de9ed81d0c54c44910dbdf2070800e11b746fe299e151bd0",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "island-summary-templates"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-2131",
+      "title": "开发指南",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2131",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2026-01-29T10:51:01.113000+08:00",
+      "family": "official-system-notification",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "7ea6cc7ca2b055e72d0ef46e4a16f3a282cdc501292ecc6048ea93c1a74b1d2e",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "focused-excerpts",
+      "topics": [
+        "island-api"
+      ],
+      "images": "no-embedded-images",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-1595",
+      "title": "深色模式适配说明",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=1595",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2024-09-24T18:16:00.047000+08:00",
+      "family": "official-legacy-miui",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "81b61867a8d8ae5a02781717d1c8dc703f3374fc7cd0726bb33cec104ba8228d",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "dark-theme-adaptation"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-1511",
+      "title": "MIUI 10桌面图标上传规范",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=1511",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2024-09-23T16:16:00.162000+08:00",
+      "family": "official-legacy-miui",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "e750b3a8010fedf36d3745b89a829f127c96ffd9073ba33c7f9d02f8b4ab7c2d",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "miui10-launcher-icon-upload"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-1631",
+      "title": "屏幕圆角显示适配说明",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=1631",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2024-09-24T17:16:00.129000+08:00",
+      "family": "official-legacy-miui",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "5242eeda06400ce8b5fae12226e90f240226630fd6b61dac268d18e9ec45007e",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "screen-corner-geometry"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-1632",
+      "title": "大字体适配说明",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=1632",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2024-09-24T17:36:00.135000+08:00",
+      "family": "official-legacy-miui",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "2db01535d5e50e97334cef4b84989a4083e7e2f19808bfe676a6819a74f085f2",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "font-scale",
+        "density-change"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-1526",
+      "title": "MiHaptic使用说明",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=1526",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2024-09-25T20:22:00.452000+08:00",
+      "family": "official-haptic-api",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "42430f92746d9a3e90f4a121d75e47438262dde2988d26db928acc526fa008a0",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "waveform-framework"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-2031",
+      "title": "ITGSA | 金标联盟信息无障碍标准发布",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2031",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2025-03-17T15:33:00.320000+08:00",
+      "family": "official-accessibility-announcement",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "90cbb260e1596f6ad11de25a27b19b023a6eee09c42286f9227e6b1bd288d242",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "itgsa-standard-links"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-1617",
+      "title": "权限用途用户告知适配说明",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=1617",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2024-09-25T20:32:00.050000+08:00",
+      "family": "official-legacy-miui",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "642476fc2012ff893285cd507b87c075d4d71702a5c2a1a706ed67227dbaae5e",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "legacy-permission-disclosure"
+      ],
+      "images": "no-embedded-images",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-1616",
+      "title": "面向隐私保护的权限使用行为管理说明",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=1616",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2024-09-25T21:26:00.043000+08:00",
+      "family": "official-legacy-miui",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "15c665c01ed2a59f6bacec5fdee3181d6c20bffce4a062533dc1babde0d3e35c",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "legacy-permission-behavior"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-1627",
+      "title": "剪切板功能及读写剪切板权限调整说明",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=1627",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2024-09-24T16:26:00.581000+08:00",
+      "family": "official-legacy-miui",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "518b8cf48c4b1640f9d37918ca601d5ced358547bcb06048c23acde6f186c9c7",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "legacy-clipboard-behavior"
+      ],
+      "images": "no-embedded-images",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-2249",
+      "title": "设备与应用通知权限使用及申请标准",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2249",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2026-01-30T16:46:00.392000+08:00",
+      "family": "official-permission-policy",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "0a5c7fbfad41417d33ebf5ac5b7396f607e8ea9813c16f8de19add46936ea273",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "notification-listener-request"
+      ],
+      "images": "no-embedded-images",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-2221",
+      "title": "照片视频选择控件",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2221",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2026-01-12T17:33:00.414000+08:00",
+      "family": "official-security-control",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "872a896e6f6791ccaa047fc14ffe44bddacd55037fb422b6a17cd9f91c15233c",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "photo-picker"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-2226",
+      "title": "粘贴控件",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2226",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2025-12-30T13:37:00.290000+08:00",
+      "family": "official-security-control",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "95cc4c99274fff4e945171c51ffd2354cae1461f0fbee73d1eca36e7218f99cb",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "paste-button"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-1640",
+      "title": "Audio接口使用规范",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=1640",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2024-09-24T18:22:00.291000+08:00",
+      "family": "official-audio-api",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "8d98b66eff05c6efd61e461eedce4f9e758363ec425304811703e53b079263ee",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "audio-focus",
+        "mute-routing"
+      ],
+      "images": "no-embedded-images",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-1630",
+      "title": "全面屏及虚拟键适配说明",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=1630",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2024-09-24T16:56:00.104000+08:00",
+      "family": "official-legacy-miui",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "55a9b28028b340575a61d4e72789b303b6888258496ed703069163baee591278",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "system-navigation-insets"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-1629",
+      "title": "全面屏手势提示线适配说明",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=1629",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2024-09-24T16:26:00.247000+08:00",
+      "family": "official-legacy-miui",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "fc8eb174fb088e84105ae65e502bf9790a58d87a1997a5e33cc0ca7b27746707",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "gesture-navigation-insets"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-2034",
+      "title": "工作台模式适配指南",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2034",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2025-03-20T17:19:00.217000+08:00",
+      "family": "official-system-adaptation",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "ac801990c2caa0ec581c34f36158761aec6da28d93feac1f348b9695c67a2459",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "full-text",
+      "topics": [
+        "pad-windowed-mode"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "hyperos-2026",
+      "title": "竖折手机（Flip）适配说明",
+      "url": "https://dev.mi.com/xiaomihyperos/documentation/detail?pId=2026",
+      "accessedOn": "2026-11-02",
+      "publisherUpdatedAt": "2025-02-28T09:31:00.243000+08:00",
+      "family": "official-system-adaptation",
+      "retrieval": "anonymous-public-http-ssr",
+      "httpStatus": 200,
+      "sha256": "cfc21c37011baeb9d911f8ac08e79ac13673c13d4e0fcc83d4ba1cb746de9f17",
+      "sha256Of": "raw-http-response-bytes-at-access",
+      "reviewDepth": "focused-excerpts",
+      "topics": [
+        "flip-outer-screen"
+      ],
+      "images": "not-all-images-reviewed",
+      "runtimeTested": false,
+      "note": "网页更新时间不等同于规范首次发布或适用系统版本。技术长文仅定向阅读；未声称全API核验。"
+    },
+    {
+      "id": "island-template-pdf",
+      "title": "小米超级岛通知模板库",
+      "url": "https://mag-admin.cnbj1.mi-fds.com/mag-admin/island/小米超级岛通知模板库.pdf",
+      "accessedOn": "2026-11-02",
+      "family": "official-system-notification",
+      "httpStatus": 200,
+      "bytes": 35728428,
+      "pageCount": 118,
+      "sha256": "0ae669002de4a4392b25713b2f6597d27e64099282bc09743c711a3d8edaf80e",
+      "sha256Of": "downloaded-pdf-bytes",
+      "reviewDepth": "design-pages-1-26-text-and-rendered-pages; remaining-api-pages-text-extracted-not-fully-reviewed",
+      "redistributed": false,
+      "runtimeTested": false
+    },
+    {
+      "id": "island-character-pdf",
+      "title": "岛字符数量规范说明",
+      "url": "https://mag-admin.cnbj1.mi-fds.com/mag-admin/island/岛字符数量规范说明.pdf",
+      "accessedOn": "2026-11-02",
+      "family": "official-system-notification",
+      "httpStatus": 200,
+      "bytes": 726101,
+      "pageCount": 3,
+      "sha256": "c7693df121837ee991422877b36aba852344012c77db951f2def93a755b4fd21",
+      "sha256Of": "downloaded-pdf-bytes",
+      "reviewDepth": "all-pages-text-and-rendered-images",
+      "redistributed": false,
+      "runtimeTested": false
+    },
+    {
+      "id": "legacy-dark-pdf",
+      "title": "MIUI Dark Mode Design Guidelines",
+      "url": "https://f3.market.xiaomi.com/download/MiPass/075b45ef4c2f46f92f87149b1150138793a417029/附件1-小米深色模式配色标准设计文档2.pdf",
+      "accessedOn": "2026-11-02",
+      "family": "official-legacy-miui",
+      "httpStatus": 200,
+      "bytes": 1278421,
+      "pageCount": 23,
+      "sha256": "2dcdd7f9fce19e5b54012208638fb1953a52a8c3bce5a7d84aa47433fd282f87",
+      "sha256Of": "downloaded-pdf-bytes",
+      "reviewDepth": "all-pages-text-and-rendered-contact-sheet; page-14-enlarged",
+      "redistributed": false,
+      "runtimeTested": false
+    }
+  ],
+  "selectedOfficialImageIndex": [
+    {
+      "sourceId": "hyperos-1664",
+      "imageIndex": 19,
+      "url": "https://cdn.cnbj1.fds.api.mi-img.com/hyperos-developer-public/website/1742991023789-%E5%AF%B9%E5%BA%94%E5%85%B3%E7%B3%BB%E6%B5%8B%E8%AF%95%E5%9B%BE.jpg",
+      "accessedOn": "2026-11-02",
+      "sha256": "6870de284656bb78d2cf51dd13250c836c9a3c86e25076ee4486d8559fa2052f",
+      "bytes": 5198809,
+      "redistributed": false,
+      "reviewDepth": "visually-reviewed-resized-original"
+    },
+    {
+      "sourceId": "hyperos-1664",
+      "imageIndex": 20,
+      "url": "https://cdn.cnbj1.fds.api.mi-img.com/hyperos-developer-public/website/1742991050372-%E4%B8%8D%E5%90%8C%E5%9C%BA%E6%99%AF%E5%B0%BA%E5%AF%B8%E6%B5%8B%E8%AF%95%E5%9B%BE.jpg",
+      "accessedOn": "2026-11-02",
+      "sha256": "c0b079306fd9a6fe1b2731246422eafea5037334e67a03b7d14ceaa4d5d00052",
+      "bytes": 9338326,
+      "redistributed": false,
+      "reviewDepth": "retrieved-not-visually-verified"
+    },
+    {
+      "sourceId": "hyperos-1664",
+      "imageIndex": 22,
+      "url": "https://cdn.cnbj1.fds.api.mi-img.com/hyperos-developer-public/website/1742991109205-%E5%9C%86%E8%A7%92%E5%B0%BA%E5%AF%B8%E6%B5%8B%E8%AF%95%E5%9B%BE.jpg",
+      "accessedOn": "2026-11-02",
+      "sha256": "0d099475d5b390f8a4e29e4132502569242cae328d20146ab919cf545b005421",
+      "bytes": 7994697,
+      "redistributed": false,
+      "reviewDepth": "visually-reviewed-resized-original"
+    },
+    {
+      "sourceId": "hyperos-1664",
+      "imageIndex": 23,
+      "url": "https://cdn.cnbj1.fds.api.mi-img.com/hyperos-developer-public/website/1742991134261-%E5%AE%89%E5%85%A8%E8%B7%9D%E7%A6%BB%E6%B5%8B%E8%AF%95%E5%9B%BE.jpg",
+      "accessedOn": "2026-11-02",
+      "sha256": "8e7a412bbf6920a9089093fc8c4c928e056a0cd4a9ec2c70a5e3b55b60c31f73",
+      "bytes": 5419025,
+      "redistributed": false,
+      "reviewDepth": "retrieved-not-visually-verified"
+    },
+    {
+      "sourceId": "hyperos-1664",
+      "imageIndex": 25,
+      "url": "https://cdn.cnbj1.fds.api.mi-img.com/hyperos-developer-public/website/1742991207112-%E5%AD%97%E9%98%B6%E6%B5%8B%E8%AF%95%E5%9B%BE.jpg",
+      "accessedOn": "2026-11-02",
+      "sha256": "50ddb319ddb04ecc2627de8e959c1063e2b970db2b584fbe9ee679cbc19ca056",
+      "bytes": 15207608,
+      "redistributed": false,
+      "reviewDepth": "visually-reviewed-resized-original"
+    },
+    {
+      "sourceId": "hyperos-1664",
+      "imageIndex": 26,
+      "url": "https://cdn.cnbj1.fds.api.mi-img.com/hyperos-developer-public/website/1742991251670-%E5%AD%97%E9%87%8D1%E6%B5%8B%E8%AF%95%E5%9B%BE.jpg",
+      "accessedOn": "2026-11-02",
+      "sha256": "0d8d25459decb5d9307a6afd1f76f0b36dcdf2bef8d26e414b9e6d0bb10dce6c",
+      "bytes": 1924216,
+      "redistributed": false,
+      "reviewDepth": "visually-reviewed-resized-original"
+    },
+    {
+      "sourceId": "hyperos-1664",
+      "imageIndex": 27,
+      "url": "https://cdn.cnbj1.fds.api.mi-img.com/hyperos-developer-public/website/1742991285102-%E5%AD%97%E9%87%8D2%E6%B5%8B%E8%AF%95%E5%9B%BE.jpg",
+      "accessedOn": "2026-11-02",
+      "sha256": "5de8ddc82e895863f5cad1163c7ff4522f8625fac1c67e1a0718b103098dd50e",
+      "bytes": 2793434,
+      "redistributed": false,
+      "reviewDepth": "visually-reviewed-resized-original"
+    },
+    {
+      "sourceId": "hyperos-1664",
+      "imageIndex": 28,
+      "url": "https://cdn.cnbj1.fds.api.mi-img.com/hyperos-developer-public/website/1742991290611-%E5%AD%97%E9%87%8D3%E6%B5%8B%E8%AF%95%E5%9B%BE.jpg",
+      "accessedOn": "2026-11-02",
+      "sha256": "53528f2d11ba995f8cb75c8457353f92de785f68c9a869fefceac45dbd413859",
+      "bytes": 9594197,
+      "redistributed": false,
+      "reviewDepth": "retrieved-not-visually-verified"
+    },
+    {
+      "sourceId": "hyperos-1664",
+      "imageIndex": 29,
+      "url": "https://cdn.cnbj1.fds.api.mi-img.com/hyperos-developer-public/website/1742991343046-%E6%96%87%E5%AD%97%E9%A2%9C%E8%89%B2%E6%B5%8B%E8%AF%95%E5%9B%BE.jpg",
+      "accessedOn": "2026-11-02",
+      "sha256": "5dc7aa63937e5d649c79d6ac642570ea86aff0a7af6d59b6900b5b3730fad43c",
+      "bytes": 16397433,
+      "redistributed": false,
+      "reviewDepth": "visually-reviewed-resized-original"
+    },
+    {
+      "sourceId": "hyperos-1664",
+      "imageIndex": 31,
+      "url": "https://cdn.cnbj1.fds.api.mi-img.com/hyperos-developer-public/website/1742991432396-%E6%97%A0%E5%86%85%E5%AE%B9%E8%A7%84%E8%8C%832%E6%B5%8B%E8%AF%95%E5%9B%BE.jpg",
+      "accessedOn": "2026-11-02",
+      "sha256": "b75b752a15b2ecd313cf0a0182694a8501d7f53b2062bf060f3896be8b0cb609",
+      "bytes": 1135171,
+      "redistributed": false,
+      "reviewDepth": "retrieved-not-visually-verified"
+    }
+  ],
+  "unavailableOrIncompleteSources": [
+    {
+      "id": "hyperos-whitepaper-v1",
+      "url": "https://cdn-file.hyperos.mi.com/hyperos-file/小米澎湃OS技术白皮书V1.0.pdf",
+      "accessedOn": "2026-11-02",
+      "httpStatus": 403,
+      "reviewDepth": "not-retrieved",
+      "note": "官方原始地址匿名403；未绕过或用第三方副本冒充官方核验。"
+    },
+    {
+      "id": "widget-figma-template",
+      "url": "https://www.figma.com/file/77WJkiBYLNys7iWpKe8pm0/MIUI%E5%B0%8F%E9%83%A8%E4%BB%B6%E8%AE%BE%E8%AE%A1%E6%A8%A1%E7%89%88%EF%BC%88%E5%AF%B9%E5%A4%96%EF%BC%89?node-id=0%3A1",
+      "accessedOn": "2026-11-02",
+      "reviewDepth": "linked-not-accessible",
+      "note": "1664提供的模板链接；未读取Figma内部内容。"
+    },
+    {
+      "id": "itgsa-6213057697367040",
+      "url": "https://www.itgsa.com/documents/6213057697367040",
+      "accessedOn": "2026-11-02",
+      "reviewDepth": "public-shell-only-empty-detail-response",
+      "httpStatus": 200,
+      "responseCode": 0,
+      "dataEmpty": true,
+      "note": "由小米2031引用。匿名公开只读queryDetail返回空对象；没有得到标准正文。"
+    },
+    {
+      "id": "itgsa-6220143604925440",
+      "url": "https://www.itgsa.com/documents/6220143604925440",
+      "accessedOn": "2026-11-02",
+      "reviewDepth": "public-shell-only-empty-detail-response",
+      "httpStatus": 200,
+      "responseCode": 0,
+      "dataEmpty": true,
+      "note": "由小米2031引用。匿名公开只读queryDetail返回空对象；没有得到标准正文。"
+    }
+  ],
+  "excludedConflations": [
+    {
+      "id": "miloco-product-design",
+      "url": "https://github.com/XiaoMi/xiaomi-miloco/tree/a48c1812562e786806647ca06abf02c0a3226485",
+      "commit": "a48c1812562e786806647ca06abf02c0a3226485",
+      "accessedOn": "2026-11-02",
+      "reason": "Mi Console/Miloco Family Web产品规范不等于HyperOS系统规范；根许可限制用途且涵盖文档，未复制令牌表或代码。",
+      "licenseUrl": "https://github.com/XiaoMi/xiaomi-miloco/blob/a48c1812562e786806647ca06abf02c0a3226485/LICENSE.md",
+      "reviewedFileFingerprints": [
+        {
+          "researchLabel": "LICENSE",
+          "sha256": "376dd562aa127c36a75f39887b1a1cd7c47859f21f097e8a8f1b7bab0ea79a27",
+          "redistributed": false
+        },
+        {
+          "researchLabel": "README",
+          "sha256": "8f77e8215ac9f8da5f68bd7285b51e119a06d5522e82a718d140c52e6b4e30ec",
+          "redistributed": false
+        },
+        {
+          "researchLabel": "design-tokens",
+          "sha256": "9e458f50788564200e390c62541aa5a9a828e3e52267b5154c2154ea58c88b96",
+          "redistributed": false
+        },
+        {
+          "researchLabel": "design-principles",
+          "sha256": "f18643ddfffdcbb006d1571183a9a5ab651f1a4a074f204150e24b7ef598bbf7",
+          "redistributed": false
+        },
+        {
+          "researchLabel": "component-patterns",
+          "sha256": "d5c98dedc0b8d6cd3c622b5c7194ecd90d2b87e3580590a24dbdbc34fff09b00",
+          "redistributed": false
+        },
+        {
+          "researchLabel": "layout-a11y-antipatterns",
+          "sha256": "1cd3c440bedd57b32c94dc38a02754f63268395452d707c7e5c4d1601c41becd",
+          "redistributed": false
+        },
+        {
+          "researchLabel": "xiaomi-brand-language",
+          "sha256": "40f1311eb608be70101c032de392bee22a31809106d35d0dec274d631d084d2f",
+          "redistributed": false
+        }
+      ],
+      "unverifiedDependency": "xiaoai-design-system/_shared/design-token.md未在该公开仓库树中取得。"
+    },
+    {
+      "id": "hiui",
+      "reason": "企业中后台产品方向，不作为HyperOS系统令牌来源。"
+    },
+    {
+      "id": "community-compose-miuix",
+      "reason": "社区项目名称不证明其为官方系统MIUIX。"
+    }
+  ],
+  "knownSourceConflicts": [
+    {
+      "sourceId": "hyperos-1664",
+      "issue": "同段桌面网格5×8/5×7不一致",
+      "resolution": "保留冲突；以目标系统实测补证。"
+    },
+    {
+      "sourceId": "hyperos-1664",
+      "issue": "Display1字重图文字与右栏不一致；次要文字40%与颜色图60%角色不能扁平合并",
+      "resolution": "按组件family与图例保留，不生成系统全局字重/alpha。"
+    },
+    {
+      "sourceId": "island-template-pdf",
+      "issue": "PDF抽取顺序将OS3新增标题提前至模板13前",
+      "resolution": "按页面表格验证：1–10相同，11–13相近，14（含变体）–22 OS3新增。"
+    },
+    {
+      "sourceId": "legacy-dark-pdf",
+      "issue": "20sp简化文字分类与W3C大字原始定义不同",
+      "resolution": "Web可访问性判断采用W3C原始定义，不照搬20sp。"
+    }
+  ],
+  "primaryAccessibilityReferences": [
+    "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+    "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html"
+  ]
+}

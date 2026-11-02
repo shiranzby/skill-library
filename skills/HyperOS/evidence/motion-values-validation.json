@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "bundleSha256": "2e210a8c0bb35039be8f01192d45b1059455fd3c352ffacf8e02a278714c6c72",
+  "presets": 23,
+  "classificationCounts": {
+    "apk-hyperos-plugin-implementation": 19,
+    "bundled-third-party-navigation-default": 3,
+    "engineering-adaptation": 1
+  },
+  "layoutRules": 7,
+  "sourceTimingAndSpringChecks": 33,
+  "scannedModules": 150,
+  "rawAnimationCalls": 51,
+  "reduceMotionCalls": 0,
+  "testBoundary": "Static JSON/schema invariants and curated plugin timing/spring values compared against independent raw AST records; no APK runtime."
+}

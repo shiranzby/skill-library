@@ -86,3 +86,7 @@ python scripts/export_tokens.py bundle-design-values.json --output tokens --apk-
 ```
 
 导出工具不会执行原bundle。重新分析新版APK时修改版本参数并复核表名/模块与动态表达式；若模块缺失应调查，不用旧值填空。桌面正文可按项目目标放大；保留原表，另建产品alias/override并记录适配理由。
+
+## 扩展表
+
+[动效JSON](../tokens/mijia-hyperos.motion.json)有23条preset，区分19条插件实现、3条随包第三方导航和1条减少动态工程适配；spring参数体系不转成假毫秒常量。[layout-rules.json](../tokens/layout-rules.json)保存官方Android断点与另列的产品测试映射。系统字体/图标/材质全局表仍有缺口，详见[系统范围](system-design-scope.md)。

@@ -104,3 +104,9 @@ O02 使用360宽示例关系，标注单位为 px；336卡宽、296内宽等只�
 [plugin-design-pdf]: https://cdn.cnbj1.fds.api.mi-img.com/iotweb-user-center/f30116dd4a1b07583ff4912f404dc68e_%E7%B1%B3%E5%AE%B6%E6%8F%92%E4%BB%B6%EF%BC%88%E6%89%A9%E5%B1%95%E7%A8%8B%E5%BA%8F%EF%BC%89%E8%AE%BE%E8%AE%A1%E8%A7%84%E8%8C%83.pdf?GalaxyAccessKeyId=AKVGLQWBOVIRQ3XLEW&Expires=9223372036854775807&Signature=levKhKpeTcIfMSDrtzCbxVVWJUc=
 [settings-pdf]: https://cdn.cnbj1.fds.api.mi-img.com/iotweb-user-center/fb37cf6009bd2bb16f1720e3d71df1a2_%E9%80%9A%E7%94%A8%E8%AE%BE%E7%BD%AE%E9%A1%B9%E8%A7%84%E8%8C%83.pdf?GalaxyAccessKeyId=AKVGLQWBOVIRQ3XLEW&Expires=9223372036854775807&Signature=r7/etmVw/ZKpsBK01CqPK4aCcww=
 [ui-manual]: https://github.com/MiEcosystem/miot-plugin-sdk/blob/a48234baf2f3e7faba09c6c7bd18efe7197841bf/%E7%B1%B3%E5%AE%B6%E6%8F%92%E4%BB%B6%E9%80%9A%E7%94%A8UI%E7%BB%84%E4%BB%B6%E6%89%8B%E5%86%8C.md
+
+## 7. 系统公开规范与第二阶段
+
+系统级官方资料、访问深度、更新日期、图示/附件与缺口在[系统覆盖表](../evidence/system-design-coverage.json)和[系统范围](system-design-scope.md)，小部件/超级岛等具体规则在[系统表面](system-surfaces-and-widgets.md)。新增动效仍基于同一原APK/bundle SHA，第三方navigation与工程适配单独分组。
+
+官方Miloco知识库不是系统HIG，且其固定版本许可不授予开发其他App/Web，本包没有复制该表或资产。当前中文/Global系统官网的主版本差异分别记录，不用宣传片代替系统精确参数。

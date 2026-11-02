@@ -42,3 +42,10 @@ rustc --edition 2021 --crate-type lib tokens/mijia-hyperos.rs --out-dir '<独立
 ```
 
 重新提取和导出见[逆向流程](reverse-engineering.md)。在新版APK上使用时先复核SHA/模块和语义差异，不覆盖此旧样本的证据。
+
+## 第二阶段：页面、动效与系统范围补充
+
+- 150个HyperOS/hooks模块静态扫描，51条相关动画记录含wrapper/stop；精炼23条preset，其中19条插件、3条第三方导航、1条工程减少动态。33项源码timing/spring值独立比对通过，见[motion-values-validation](../evidence/motion-values-validation.json)。
+- 新增页面设计规则、Android断点600/840dp及高度480/900dp、窗口/折叠/输入/缩放与状态保留矩阵；没有用插件宫格列数代替系统多窗格规范。
+- 原创离线动效布局实验已验证进入50%/退出反向/重入/减少动态/焦点恢复；320/599/600/839/840内容宽边界、1440/380/320视口，末项不被固定页脚遮挡、无溢出/脚本错误/外网请求。主线程另查看总体与50%截图。报告见[motion-lab-report](../evidence/motion-lab-report.json)。弹簧只展示原参数，没有声称Web复刻系统动画。
+- 官方系统资料按领域覆盖表登记：小部件/超级岛/触觉/权限/无障碍/暗色/大屏；缺失完整材质、系统图标/字体/弹簧和联盟全文时保留gap，不给全覆盖百分比。
