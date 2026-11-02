@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-02",
+  "scope": "static research; no APK runtime, account access, device writes, provisioning, scene execution, OTA or deployment",
+  "officialAutomationDocs": {
+    "retrieved": true,
+    "independentShaCheck": true
+  },
+  "sdkIndex": {
+    "callSites": 699,
+    "endpoints": 171,
+    "directMiotFamiliesMissingInDeclaredScope": 0,
+    "sceneV2BridgeCalls": 24,
+    "sceneV2EndpointCalls": 21,
+    "outsideScopeAliasesObserved": 66,
+    "lexicalFunctionNotPublicMethod": true
+  },
+  "independentReview": {
+    "RunScene": "confirmed static scene_id and trigger_key",
+    "Edit": "confirmed static whole scene copy and conditional owner context",
+    "SetSceneStatus": "confirmed static optional parent_scene_id",
+    "versionAxes": "official capability data1/2 vs SDK sceneV2 vs client versions kept separate",
+    "implementationRisk": "base/app concatenation does not establish appgateway host/SID/signature/response contract"
+  },
+  "forwardUse": "independent read-only Rust automation/onboarding plan found no missing reference; project must separately implement transport and role model"
+}

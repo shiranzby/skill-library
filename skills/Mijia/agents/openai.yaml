@@ -1,0 +1,7 @@
+interface:
+  display_name: "米家功能与接入"
+  short_description: "梳理设备控制、自动化、添加设备、权限与协议的真实支持和实现条件"
+  default_prompt: "使用 $mijia，按当前设备规格、官方资料和 APK 调用链整理功能支持，完成接入方案、实现与验证。"
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,230 @@
+{
+  "date": "2026-11-02",
+  "records": [
+    {
+      "localEvidenceFileName": "rea-class-ChooseDeviceActivity.json",
+      "localEvidenceFileSha256": "9e995c529656bda41afe9aa61df079dbf2f7e16bad35757d8529247909dd1d81",
+      "evidenceId": "ev_92b211f16d61189156891d071fffb2663f73a743939c1b71b2f043411e2f661f",
+      "apkSha256": "60faf083a7f1874423b77d034d2fbd11ff7f97aafeb656f35333dbd5e498ac28",
+      "operation": "inspect_android_class",
+      "provider": {
+        "id": "jadx",
+        "name": "JADX headless",
+        "version": "0.7.1"
+      },
+      "selectors": {
+        "class_name": "com.xiaomi.smarthome.device.choosedevice.ChooseDeviceActivity"
+      },
+      "representation": null,
+      "scope": "static only; returned class lists are not feature implementation proof; raw body retained locally"
+    },
+    {
+      "localEvidenceFileName": "rea-class-FirmwareUpdateInfo.json",
+      "localEvidenceFileSha256": "693af2b953956eb0ed599d3e5874731a237df1202ca5b56d8f84efdb92323a99",
+      "evidenceId": "ev_59dae0add9769da844f68834520b606ba889c7c440ea131dcd0054935dce7f6f",
+      "apkSha256": "60faf083a7f1874423b77d034d2fbd11ff7f97aafeb656f35333dbd5e498ac28",
+      "operation": "inspect_android_class",
+      "provider": {
+        "id": "jadx",
+        "name": "JADX headless",
+        "version": "0.7.1"
+      },
+      "selectors": {
+        "class_name": "com.xiaomi.smarthome.device.api.FirmwareUpdateInfo"
+      },
+      "representation": null,
+      "scope": "static only; returned class lists are not feature implementation proof; raw body retained locally"
+    },
+    {
+      "localEvidenceFileName": "rea-class-SmartConfigStep-Step.json",
+      "localEvidenceFileSha256": "9ce2bcf8cbfa4dcb1edaefeb160e1be141304c647f0a7db73fa04a8f2da7833a",
+      "evidenceId": "ev_e91ab185ff694731dab18a6fd4597d9ead17783692ee4275a65792a033c7439c",
+      "apkSha256": "60faf083a7f1874423b77d034d2fbd11ff7f97aafeb656f35333dbd5e498ac28",
+      "operation": "inspect_android_class",
+      "provider": {
+        "id": "jadx",
+        "name": "JADX headless",
+        "version": "0.7.1"
+      },
+      "selectors": {
+        "class_name": "com.xiaomi.smarthome.smartconfig.step.SmartConfigStep$Step"
+      },
+      "representation": null,
+      "scope": "static only; returned class lists are not feature implementation proof; raw body retained locally"
+    },
+    {
+      "localEvidenceFileName": "rea-classes-bind.json",
+      "localEvidenceFileSha256": "834a5134331d393a2dfa540e46d68091d96ce5db44efdc0f4aa0f4074cf2b1ff",
+      "evidenceId": "ev_f34bb46d575c505a6146d51eae64c7a7e980ae7a758cd5dce906fd5a4fe869fc",
+      "apkSha256": "60faf083a7f1874423b77d034d2fbd11ff7f97aafeb656f35333dbd5e498ac28",
+      "operation": "search_android_classes",
+      "provider": {
+        "id": "jadx",
+        "name": "JADX headless",
+        "version": "0.7.1"
+      },
+      "selectors": {
+        "query": "Bind"
+      },
+      "representation": null,
+      "scope": "static only; returned class lists are not feature implementation proof; raw body retained locally"
+    },
+    {
+      "localEvidenceFileName": "rea-classes-choosedevice.json",
+      "localEvidenceFileSha256": "8e7b1848dcfc2fc24ff908c84e8445da662b9949641c42d66ee5d8c8908ea837",
+      "evidenceId": "ev_833281d444b20293ee57b4919dc346b2363c8ddcb6d7c6ae07d51a04d693850e",
+      "apkSha256": "60faf083a7f1874423b77d034d2fbd11ff7f97aafeb656f35333dbd5e498ac28",
+      "operation": "search_android_classes",
+      "provider": {
+        "id": "jadx",
+        "name": "JADX headless",
+        "version": "0.7.1"
+      },
+      "selectors": {
+        "query": "ChooseDevice"
+      },
+      "representation": null,
+      "scope": "static only; returned class lists are not feature implementation proof; raw body retained locally"
+    },
+    {
+      "localEvidenceFileName": "rea-classes-country.json",
+      "localEvidenceFileSha256": "8be83b1f66bf6d72f97c89d0d73702f6ff5874ecf257314b27dc0518b2e15c9b",
+      "evidenceId": "ev_cbeb6fdd42f188c9474247fd6093418340144e1693ae79ead5ca7f5872008257",
+      "apkSha256": "60faf083a7f1874423b77d034d2fbd11ff7f97aafeb656f35333dbd5e498ac28",
+      "operation": "search_android_classes",
+      "provider": {
+        "id": "jadx",
+        "name": "JADX headless",
+        "version": "0.7.1"
+      },
+      "selectors": {
+        "query": "Country"
+      },
+      "representation": null,
+      "scope": "static only; returned class lists are not feature implementation proof; raw body retained locally"
+    },
+    {
+      "localEvidenceFileName": "rea-classes-devicegroup.json",
+      "localEvidenceFileSha256": "a86bd2e18a084ce9a28fb64d96169c5d409f36f305c5b0764adbacff952665f0",
+      "evidenceId": "ev_20c8d65fd9983be97bda2269a4907fd177e44cfd0e88b9ca6c815132dad7c071",
+      "apkSha256": "60faf083a7f1874423b77d034d2fbd11ff7f97aafeb656f35333dbd5e498ac28",
+      "operation": "search_android_classes",
+      "provider": {
+        "id": "jadx",
+        "name": "JADX headless",
+        "version": "0.7.1"
+      },
+      "selectors": {
+        "query": "DeviceGroup"
+      },
+      "representation": null,
+      "scope": "static only; returned class lists are not feature implementation proof; raw body retained locally"
+    },
+    {
+      "localEvidenceFileName": "rea-classes-firmware.json",
+      "localEvidenceFileSha256": "0deca4512267b96b941061f8fa107bebdd922c8d1b4ee1f38966223578171407",
+      "evidenceId": "ev_5159867f3ee405b711b655a88efea0901b6e8dbbc59881ea7b157f5804753aaa",
+      "apkSha256": "60faf083a7f1874423b77d034d2fbd11ff7f97aafeb656f35333dbd5e498ac28",
+      "operation": "search_android_classes",
+      "provider": {
+        "id": "jadx",
+        "name": "JADX headless",
+        "version": "0.7.1"
+      },
+      "selectors": {
+        "query": "Firmware"
+      },
+      "representation": null,
+      "scope": "static only; returned class lists are not feature implementation proof; raw body retained locally"
+    },
+    {
+      "localEvidenceFileName": "rea-classes-homeroom.json",
+      "localEvidenceFileSha256": "870a7c98933e0510ff0f13879e66748b654c33f0e8be097b2d670019e96feeed",
+      "evidenceId": "ev_85e51a1b54e10509b1d587947c7a7e6a1f22b0995cbdd43cc461e86e609a21a4",
+      "apkSha256": "60faf083a7f1874423b77d034d2fbd11ff7f97aafeb656f35333dbd5e498ac28",
+      "operation": "search_android_classes",
+      "provider": {
+        "id": "jadx",
+        "name": "JADX headless",
+        "version": "0.7.1"
+      },
+      "selectors": {
+        "query": "HomeRoom"
+      },
+      "representation": null,
+      "scope": "static only; returned class lists are not feature implementation proof; raw body retained locally"
+    },
+    {
+      "localEvidenceFileName": "rea-classes-sharedevice.json",
+      "localEvidenceFileSha256": "e5c607e62e8a774d160accee87ccc4be2ebb0e8bbba181b8c47ec1a0e9e66e7a",
+      "evidenceId": "ev_420013c6755296eaa92cc12380df2774555c6b1dd977d1b917a81ba62c83176d",
+      "apkSha256": "60faf083a7f1874423b77d034d2fbd11ff7f97aafeb656f35333dbd5e498ac28",
+      "operation": "search_android_classes",
+      "provider": {
+        "id": "jadx",
+        "name": "JADX headless",
+        "version": "0.7.1"
+      },
+      "selectors": {
+        "query": "ShareDevice"
+      },
+      "representation": null,
+      "scope": "static only; returned class lists are not feature implementation proof; raw body retained locally"
+    },
+    {
+      "localEvidenceFileName": "rea-classes-smartconfig.json",
+      "localEvidenceFileSha256": "49b10f89c6b5ca01eb29f64470f8de2b686aea391edda858d2ae331f17eefcd5",
+      "evidenceId": "ev_8db0e3f4d0d5626b5d64957fcf4fef57279304d91c98a0776848b7406239128f",
+      "apkSha256": "60faf083a7f1874423b77d034d2fbd11ff7f97aafeb656f35333dbd5e498ac28",
+      "operation": "search_android_classes",
+      "provider": {
+        "id": "jadx",
+        "name": "JADX headless",
+        "version": "0.7.1"
+      },
+      "selectors": {
+        "query": "SmartConfig"
+      },
+      "representation": null,
+      "scope": "static only; returned class lists are not feature implementation proof; raw body retained locally"
+    },
+    {
+      "localEvidenceFileName": "rea-classes-unbind.json",
+      "localEvidenceFileSha256": "760ed53f2e211b1240291eb99f6b3ba1b27d63988ff0966fad98cae8b68b85ac",
+      "evidenceId": "ev_f4db9e1b19fa68ea5fa481ed3c254617ac50b92bb10ffc382ea6c92bfbfac001",
+      "apkSha256": "60faf083a7f1874423b77d034d2fbd11ff7f97aafeb656f35333dbd5e498ac28",
+      "operation": "search_android_classes",
+      "provider": {
+        "id": "jadx",
+        "name": "JADX headless",
+        "version": "0.7.1"
+      },
+      "selectors": {
+        "query": "Unbind"
+      },
+      "representation": null,
+      "scope": "static only; returned class lists are not feature implementation proof; raw body retained locally"
+    },
+    {
+      "localEvidenceFileName": "rea-method-ChooseDeviceActivity-onScan.json",
+      "localEvidenceFileSha256": "bcf3bf5ab870cb63f51b5b8f22e5750aa5e507de3c634b3b7750185161fdb0ec",
+      "evidenceId": "ev_66a25bcaecc923a89db5eaff6c3c421e0041bcddade93af7862cbccf0f389713",
+      "apkSha256": "60faf083a7f1874423b77d034d2fbd11ff7f97aafeb656f35333dbd5e498ac28",
+      "operation": "inspect_android_method",
+      "provider": {
+        "id": "jadx",
+        "name": "JADX headless",
+        "version": "0.7.1"
+      },
+      "selectors": {
+        "class_name": "com.xiaomi.smarthome.device.choosedevice.ChooseDeviceActivity",
+        "method_name": "onScan",
+        "overload_index": 0
+      },
+      "representation": "java",
+      "scope": "static only; returned class lists are not feature implementation proof; raw body retained locally"
+    }
+  ],
+  "privatePathsIncluded": false,
+  "apkExecuted": false
+}

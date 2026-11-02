@@ -12,6 +12,7 @@
 | 设计 | [WinUI 3 / Fluent](skills/winui3-product-engineering/SKILL.md) | Windows桌面系统工具、平板触控、窗口化与分屏；区分真实XAML与其它栈仿Fluent |
 | 设计与工程 | [HyperOS](skills/HyperOS/SKILL.md) | 系统公开规范、页面/动效/屏幕适配、米家159项令牌及离线实验；保留系统全量资料缺口 |
 | 设计与工程 | [Swiss](skills/swiss-product-engineering/SKILL.md) | 用户选择瑞士国际主义时使用；工程验收方法可按需复用 |
+| 功能与协议 | [米家 Mijia](skills/Mijia/SKILL.md) | 设备控制、自动化、添加/配网、家庭共享/OTA；38项功能域与分层证据，不等于全部已实现 |
 | Rust实现 | [windows-rs](skills/windows-rs-desktop-engineering/SKILL.md) | 轻量Win32窗口、COM、设备、托盘、热键和原生资源 |
 | Rust实现 | [ZSUI](skills/zsui-rust-ui/SKILL.md) | 共享状态/消息/声明式组件和平台宿主；预发布能力逐平台验收 |
 | Rust实现 | [GPUI-CE](skills/gpui-ce-engineering/SKILL.md) | Entity、GPU绘制、自定义组件、复杂交互和虚拟列表 |
@@ -25,7 +26,8 @@
 
 使用 $apple-hig-engineering，为 iPhone、iPad、Mac 分别选择导航、组件、外观和输入适配。
 
-使用 $hyperos，为 Rust/Web 家控选择当前米家令牌、卡内控制和可验证的 API 状态。
+使用 $hyperos，为 Rust/Web 家控选择当前米家令牌、页面、动效与屏幕适配。
+使用 $mijia，整理设备控制、自动化、添加设备和权限的支持条件与真实接线。
 
 使用 $zsui-rust-ui，为现有 Rust 项目评估跨桌面宿主，保留产品状态与存储逻辑。
 

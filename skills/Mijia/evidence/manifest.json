@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-02",
+  "files": {
+    "capability-catalog.json": {
+      "bytes": 21598,
+      "sha256": "35fb207a8b7f2e5cb75412077442b10d05ced465cb26fdd65a2280b503328faa"
+    },
+    "lifecycle-static-evidence.json": {
+      "bytes": 9683,
+      "sha256": "6fb5b77ac2f5ecc68e082158547b209e7e91927fba286c562161cfad476e77c3"
+    },
+    "research-verification.json": {
+      "bytes": 1117,
+      "sha256": "8d50a61f7b1a7c7621cd417ea7d44535b387784419ff99c45be7aa09eb02e9a0"
+    },
+    "sdk-calls.json.gz": {
+      "bytes": 15348,
+      "sha256": "e3d5854b50714f35b72cc73a01f4e7a971efc39af3af41164c1236f6211d4d08"
+    }
+  }
+}

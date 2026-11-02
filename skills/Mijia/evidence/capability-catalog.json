@@ -1,0 +1,691 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-02",
+  "scope": "主要功能域规划目录，非全部型号/固件/地区/服务端覆盖声明；项目状态由当前项目独立盘点",
+  "capabilities": [
+    {
+      "id": "account.login",
+      "label": "账号登录/取消/过期/退出",
+      "domain": "account",
+      "requiredProvider": "cloud",
+      "operation": "read-and-session-write",
+      "reference": "references/device-control.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "account.region",
+      "label": "服务区和账号隔离",
+      "domain": "account",
+      "requiredProvider": "cloud",
+      "operation": "local-and-cloud",
+      "reference": "references/home-sharing-lifecycle.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "home.list",
+      "label": "家庭/房间清单和筛选",
+      "domain": "home",
+      "requiredProvider": "cloud",
+      "operation": "read",
+      "reference": "references/home-sharing-lifecycle.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "home.manage",
+      "label": "家庭/房间创建编辑和设备位置",
+      "domain": "home",
+      "requiredProvider": "cloud",
+      "operation": "write",
+      "reference": "references/home-sharing-lifecycle.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "home.members",
+      "label": "家庭成员邀请/角色/退出",
+      "domain": "home",
+      "requiredProvider": "cloud",
+      "operation": "write",
+      "reference": "references/home-sharing-lifecycle.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "device.catalog",
+      "label": "产品目录/型号搜索",
+      "domain": "onboarding",
+      "requiredProvider": "public-catalog",
+      "operation": "read",
+      "reference": "references/device-onboarding.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "device.discovery",
+      "label": "现场实例发现",
+      "domain": "onboarding",
+      "requiredProvider": "local-LAN-or-BLE-or-gateway",
+      "operation": "local-scan",
+      "reference": "references/device-onboarding.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "device.onboard.ap",
+      "label": "Wi-Fi AP配网",
+      "domain": "onboarding",
+      "requiredProvider": "local-wifi-and-cloud",
+      "operation": "write",
+      "reference": "references/device-onboarding.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "device.onboard.combo",
+      "label": "Wi-Fi+BLE Combo配网",
+      "domain": "onboarding",
+      "requiredProvider": "local-BLE-and-cloud",
+      "operation": "write",
+      "reference": "references/device-onboarding.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "device.onboard.ble",
+      "label": "BLE安全绑定/直连",
+      "domain": "onboarding",
+      "requiredProvider": "local-BLE",
+      "operation": "write",
+      "reference": "references/device-onboarding.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "device.onboard.gateway",
+      "label": "Mesh/Zigbee网关子设备入网",
+      "domain": "onboarding",
+      "requiredProvider": "gateway-and-cloud",
+      "operation": "write",
+      "reference": "references/device-onboarding.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "device.onboard.qr",
+      "label": "扫码/设备扫码/播报码路线",
+      "domain": "onboarding",
+      "requiredProvider": "model-specific",
+      "operation": "write",
+      "reference": "references/device-onboarding.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "device.bind",
+      "label": "账号归属核实/云绑定",
+      "domain": "onboarding",
+      "requiredProvider": "cloud-and-model-specific",
+      "operation": "write",
+      "reference": "references/device-onboarding.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "device.spec",
+      "label": "完整属性/动作/事件规格",
+      "domain": "control",
+      "requiredProvider": "cloud-or-spec-catalog",
+      "operation": "read",
+      "reference": "references/device-control.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "device.state",
+      "label": "状态读取/陈旧和部分失败",
+      "domain": "control",
+      "requiredProvider": "cloud-or-LAN-or-BLE",
+      "operation": "read",
+      "reference": "references/device-control.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "device.write",
+      "label": "属性写入/范围/回读确认",
+      "domain": "control",
+      "requiredProvider": "cloud-or-LAN-or-BLE",
+      "operation": "write",
+      "reference": "references/device-control.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "device.action",
+      "label": "有序输入动作调用",
+      "domain": "control",
+      "requiredProvider": "cloud-or-LAN-or-BLE",
+      "operation": "non-idempotent-write",
+      "reference": "references/device-control.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "device.notify",
+      "label": "真实事件/属性订阅",
+      "domain": "control",
+      "requiredProvider": "provider-specific",
+      "operation": "subscribe",
+      "reference": "references/device-control.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "device.history",
+      "label": "设备数据/日志/告警",
+      "domain": "control",
+      "requiredProvider": "cloud-or-device",
+      "operation": "read",
+      "reference": "references/home-sharing-lifecycle.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "device.batch",
+      "label": "批量/多通道操作",
+      "domain": "control",
+      "requiredProvider": "provider-specific",
+      "operation": "write",
+      "reference": "references/device-control.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "device.group",
+      "label": "设备原生组/拆分/合并",
+      "domain": "lifecycle",
+      "requiredProvider": "model-and-provider-specific",
+      "operation": "write",
+      "reference": "references/home-sharing-lifecycle.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "device.share",
+      "label": "设备可看/可控共享与撤销",
+      "domain": "permissions",
+      "requiredProvider": "cloud",
+      "operation": "write",
+      "reference": "references/home-sharing-lifecycle.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "device.unbind",
+      "label": "Owner解绑/共享解除",
+      "domain": "lifecycle",
+      "requiredProvider": "cloud-and-model-specific",
+      "operation": "destructive-write",
+      "reference": "references/home-sharing-lifecycle.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "device.ota",
+      "label": "固件检查与升级",
+      "domain": "lifecycle",
+      "requiredProvider": "model-and-provider-specific",
+      "operation": "write",
+      "reference": "references/home-sharing-lifecycle.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "device.consumables",
+      "label": "耗材与维护",
+      "domain": "lifecycle",
+      "requiredProvider": "spec-or-private-protocol",
+      "operation": "read-and-write",
+      "reference": "references/home-sharing-lifecycle.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "scene.read",
+      "label": "旧/新场景清单/详情",
+      "domain": "automation",
+      "requiredProvider": "cloud",
+      "operation": "read",
+      "reference": "references/automation-and-scenes.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "scene.run",
+      "label": "手动场景执行",
+      "domain": "automation",
+      "requiredProvider": "cloud-or-gateway",
+      "operation": "non-idempotent-write",
+      "reference": "references/automation-and-scenes.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "scene.enable",
+      "label": "规则启用/停用",
+      "domain": "automation",
+      "requiredProvider": "cloud",
+      "operation": "write",
+      "reference": "references/automation-and-scenes.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "scene.edit",
+      "label": "T/C/A与场景创建修改",
+      "domain": "automation",
+      "requiredProvider": "cloud",
+      "operation": "write",
+      "reference": "references/automation-and-scenes.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "scene.delete",
+      "label": "场景单/批删除",
+      "domain": "automation",
+      "requiredProvider": "cloud",
+      "operation": "destructive-write",
+      "reference": "references/automation-and-scenes.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "scene.timer",
+      "label": "定时/有效时段/时区",
+      "domain": "automation",
+      "requiredProvider": "cloud-or-gateway",
+      "operation": "write",
+      "reference": "references/automation-and-scenes.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "scene.execution",
+      "label": "本地/云执行及结果日志",
+      "domain": "automation",
+      "requiredProvider": "cloud-or-gateway",
+      "operation": "read-and-execute",
+      "reference": "references/automation-and-scenes.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "media.live",
+      "label": "摄像头实时解密/播放",
+      "domain": "media",
+      "requiredProvider": "model-and-vendor-specific",
+      "operation": "session-write",
+      "reference": "references/device-control.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "media.extras",
+      "label": "音频/对讲/画质/回放/隐私",
+      "domain": "media",
+      "requiredProvider": "model-and-vendor-specific",
+      "operation": "conditional-write",
+      "reference": "references/device-control.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "special.protocols",
+      "label": "门锁/地图/IR等专有能力",
+      "domain": "special",
+      "requiredProvider": "model-specific",
+      "operation": "conditional-write",
+      "reference": "references/device-control.md",
+      "officialSupport": "documented-conditional",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "client.layout",
+      "label": "收藏/排序/卡片/语言偏好",
+      "domain": "client",
+      "requiredProvider": "local-or-cloud-preference",
+      "operation": "preference-write",
+      "reference": "references/feature-map.md",
+      "officialSupport": "product-adaptation",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "client.integration",
+      "label": "系统通知/小部件/语音/快捷",
+      "domain": "client",
+      "requiredProvider": "target-platform-host",
+      "operation": "host-integration",
+      "reference": "references/feature-map.md",
+      "officialSupport": "product-adaptation",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    },
+    {
+      "id": "community.adapters",
+      "label": "profile映射/Provider扩展/适配包",
+      "domain": "ecosystem",
+      "requiredProvider": "client-and-provider",
+      "operation": "configuration-write",
+      "reference": "references/api-and-providers.md",
+      "officialSupport": "product-adaptation",
+      "projectImplementation": "not-asserted-by-generic-skill",
+      "runtimeVerification": "not-performed-in-this-research",
+      "scopeKeys": [
+        "model",
+        "firmware",
+        "region",
+        "account-role",
+        "provider-version"
+      ]
+    }
+  ]
+}
