@@ -1,0 +1,159 @@
+{
+  "source": {
+    "package": "com.xiaomi.smarthome",
+    "versionName": "11.8.707",
+    "versionCode": "110817071",
+    "minSdk": "24",
+    "targetSdk": "36",
+    "sha256": "60faf083a7f1874423b77d034d2fbd11ff7f97aafeb656f35333dbd5e498ac28",
+    "bytes": 239364085,
+    "extractor": "androguard 4.1.4"
+  },
+  "layoutAnchors": [
+    {
+      "holder": "com.xiaomi.smarthome.newui.mainpage.DeviceMainGridMediumViewHolder",
+      "method": "OooO0O0",
+      "layoutId": "0x7f030623",
+      "layoutName": "a94",
+      "path": "r/a2/a94.xml"
+    },
+    {
+      "holder": "com.xiaomi.smarthome.newui.mainpage.DeviceMainGridSmallViewHolder",
+      "method": "OooO0O0",
+      "layoutId": "0x7f03061c",
+      "layoutName": "a8y",
+      "path": "r/a2/a8y.xml"
+    }
+  ],
+  "resourceAnchors": {
+    "cardRadius": [
+      {
+        "type": "dimen",
+        "name": "agh",
+        "id": "0x7f0a1581",
+        "qualifier": "default",
+        "dataType": 5,
+        "rawData": "0x00001401",
+        "value": "20.000000dip"
+      }
+    ],
+    "shadowRadius": [
+      {
+        "type": "dimen",
+        "name": "axw",
+        "id": "0x7f0a1973",
+        "qualifier": "default",
+        "dataType": 5,
+        "rawData": "0x00000001",
+        "value": "0.000000dip"
+      }
+    ],
+    "titleSize": [
+      {
+        "type": "dimen",
+        "name": "ahr",
+        "id": "0x7f0a161d",
+        "qualifier": "default",
+        "dataType": 5,
+        "rawData": "0x00000e01",
+        "value": "14.000000dip"
+      }
+    ],
+    "subtitleSize": [
+      {
+        "type": "dimen",
+        "name": "ai7",
+        "id": "0x7f0a162d",
+        "qualifier": "default",
+        "dataType": 5,
+        "rawData": "0x00000c01",
+        "value": "12.000000dip"
+      }
+    ],
+    "cardBackground": [
+      {
+        "type": "color",
+        "name": "aw",
+        "id": "0x7f0701ee",
+        "qualifier": "default",
+        "dataType": 1,
+        "rawData": "0x7f070201",
+        "value": "@7F070201",
+        "reference": "@com.xiaomi.smarthome:color/ba"
+      },
+      {
+        "type": "color",
+        "name": "aw",
+        "id": "0x7f0701ee",
+        "qualifier": "night",
+        "dataType": 1,
+        "rawData": "0x7f0701f6",
+        "value": "@7F0701F6",
+        "reference": "@com.xiaomi.smarthome:color/b4"
+      }
+    ],
+    "cardBackgroundLightTarget": [
+      {
+        "type": "color",
+        "name": "ba",
+        "id": "0x7f070201",
+        "qualifier": "default",
+        "dataType": 28,
+        "rawData": "0xccf5f5f5",
+        "value": "#CCF5F5F5"
+      }
+    ],
+    "cardBackgroundDarkTarget": [
+      {
+        "type": "color",
+        "name": "b4",
+        "id": "0x7f0701f6",
+        "qualifier": "default",
+        "dataType": 28,
+        "rawData": "0xcc242424",
+        "value": "#CC242424"
+      }
+    ],
+    "titleColor": [
+      {
+        "type": "color",
+        "name": "a44",
+        "id": "0x7f070e21",
+        "qualifier": "default",
+        "dataType": 29,
+        "rawData": "0xff000000",
+        "value": "#FF000000"
+      },
+      {
+        "type": "color",
+        "name": "a44",
+        "id": "0x7f070e21",
+        "qualifier": "night",
+        "dataType": 28,
+        "rawData": "0xf2ffffff",
+        "value": "#F2FFFFFF"
+      }
+    ],
+    "subtitleColor": [
+      {
+        "type": "color",
+        "name": "a49",
+        "id": "0x7f070e29",
+        "qualifier": "default",
+        "dataType": 28,
+        "rawData": "0x66000000",
+        "value": "#66000000"
+      },
+      {
+        "type": "color",
+        "name": "a49",
+        "id": "0x7f070e29",
+        "qualifier": "night",
+        "dataType": 28,
+        "rawData": "0x80ffffff",
+        "value": "#80FFFFFF"
+      }
+    ]
+  },
+  "runtime": "not-observed"
+}

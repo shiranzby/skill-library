@@ -1,0 +1,792 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "apkVersion": "11.8.707",
+    "sdkApiLevel": 10118,
+    "bundleSha256": "2e210a8c0bb35039be8f01192d45b1059455fd3c352ffacf8e02a278714c6c72"
+  },
+  "units": {
+    "color": "#RRGGBBAA",
+    "dimension": "React Native logical unit; CSS px and Rust DIP are adaptation starting points",
+    "lineHeight": "absolute logical unit"
+  },
+  "groups": {
+    "color": {
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/styles/color/colorToken.js",
+      "sourceLines": [
+        320070,
+        320171
+      ],
+      "tokens": {
+        "contentPrimaryNormal": {
+          "$dynamicColor": {
+            "light": "#000000FF",
+            "dark": "#FFFFFFFF"
+          }
+        },
+        "contentPrimaryPress": {
+          "$dynamicColor": {
+            "light": "#000000B2",
+            "dark": "#FFFFFFFF"
+          }
+        },
+        "contentSecondaryNormal": {
+          "$dynamicColor": {
+            "light": "#000000CC",
+            "dark": "#FFFFFFCC"
+          }
+        },
+        "contentSecondaryPress": {
+          "$dynamicColor": {
+            "light": "#00000099",
+            "dark": "#FFFFFFFF"
+          }
+        },
+        "contentTertiaryNormal": {
+          "$dynamicColor": {
+            "light": "#00000099",
+            "dark": "#FFFFFF80"
+          }
+        },
+        "contentTertiaryPress": {
+          "$dynamicColor": {
+            "light": "#00000080",
+            "dark": "#FFFFFF99"
+          }
+        },
+        "contentQuaternaryNormal": {
+          "$dynamicColor": {
+            "light": "#00000066",
+            "dark": "#FFFFFF80"
+          }
+        },
+        "contentQuaternaryPress": {
+          "$dynamicColor": {
+            "light": "#0000004D",
+            "dark": "#FFFFFF99"
+          }
+        },
+        "contentDisabledPrimary": {
+          "$dynamicColor": {
+            "light": "#0000004D",
+            "dark": "#FFFFFF66"
+          }
+        },
+        "contentDisabledSecondary": {
+          "$dynamicColor": {
+            "light": "#00000033",
+            "dark": "#FFFFFF33"
+          }
+        },
+        "contentInverseNormal": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#FFFFFFFF"
+          }
+        },
+        "contentInverseDisabled": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#FFFFFF33"
+          }
+        },
+        "surfacePageBase": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#000000FF"
+          }
+        },
+        "surfacePageLow": {
+          "$dynamicColor": {
+            "light": "#F7F7F7FF",
+            "dark": "#000000FF"
+          }
+        },
+        "surfaceModalBase": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#242424FF"
+          }
+        },
+        "surfaceModalLow": {
+          "$dynamicColor": {
+            "light": "#F7F7F7FF",
+            "dark": "#242424FF"
+          }
+        },
+        "surfaceToast": {
+          "$dynamicColor": {
+            "light": "#FAFAFAFF",
+            "dark": "#242424FF"
+          }
+        },
+        "surfacePopover": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#2C2C2EFF"
+          }
+        },
+        "surfaceCardPrimary": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#1F1F1FFF"
+          }
+        },
+        "surfaceCardModal": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#333333FF"
+          }
+        },
+        "surfaceCardTranslucent": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#FFFFFF1F"
+          }
+        },
+        "surfaceCardSubtle": {
+          "$dynamicColor": {
+            "light": "#0000000A",
+            "dark": "#FFFFFF14"
+          }
+        },
+        "fillPrimary": {
+          "$dynamicColor": {
+            "light": "#0000001A",
+            "dark": "#FFFFFF33"
+          }
+        },
+        "fillSecondary": {
+          "$dynamicColor": {
+            "light": "#0000000F",
+            "dark": "#FFFFFF26"
+          }
+        },
+        "fillTertiary": {
+          "$dynamicColor": {
+            "light": "#0000000F",
+            "dark": "#FFFFFF1A"
+          }
+        },
+        "fillQuaternary": {
+          "$dynamicColor": {
+            "light": "#0000000A",
+            "dark": "#FFFFFF1A"
+          }
+        },
+        "fillInverse": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#FFFFFF1F"
+          }
+        },
+        "fillSwitchNormal": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#FFFFFFFF"
+          }
+        },
+        "fillSwitchDisabled": {
+          "$dynamicColor": {
+            "light": "#FFFFFFB2",
+            "dark": "#FFFFFF40"
+          }
+        },
+        "dividerPrimary": {
+          "$dynamicColor": {
+            "light": "#0000001A",
+            "dark": "#FFFFFF26"
+          }
+        },
+        "dividerSecondary": {
+          "$dynamicColor": {
+            "light": "#0000000F",
+            "dark": "#FFFFFF1A"
+          }
+        },
+        "mask": {
+          "$dynamicColor": {
+            "light": "#0000004D",
+            "dark": "#00000099"
+          }
+        },
+        "accentYellowFill": {
+          "$dynamicColor": {
+            "light": "#FFBB0FFF",
+            "dark": "#FFBF0FFF"
+          }
+        },
+        "accentYellowContent": {
+          "$dynamicColor": {
+            "light": "#CC9200FF",
+            "dark": "#FFBF0FFF"
+          }
+        },
+        "accentYellowLow": {
+          "$dynamicColor": {
+            "light": "#FFBB0F4D",
+            "dark": "#FFBF0F4D"
+          }
+        },
+        "accentYellowSubtle": {
+          "$dynamicColor": {
+            "light": "#FFBB0F1F",
+            "dark": "#FFBF0F26"
+          }
+        },
+        "accentBlueFill": {
+          "$dynamicColor": {
+            "light": "#3482FFFF",
+            "dark": "#4788FFFF"
+          }
+        },
+        "accentBlueContent": {
+          "$dynamicColor": {
+            "light": "#3482FFFF",
+            "dark": "#4788FFFF"
+          }
+        },
+        "accentBlueLow": {
+          "$dynamicColor": {
+            "light": "#3482FF4D",
+            "dark": "#4788FF4D"
+          }
+        },
+        "accentBlueSubtle": {
+          "$dynamicColor": {
+            "light": "#3482FF1A",
+            "dark": "#4788FF26"
+          }
+        },
+        "accentGreenFill": {
+          "$dynamicColor": {
+            "light": "#0CCE94FF",
+            "dark": "#00BA7CFF"
+          }
+        },
+        "accentGreenContent": {
+          "$dynamicColor": {
+            "light": "#00B884FF",
+            "dark": "#00BA7CFF"
+          }
+        },
+        "accentGreenLow": {
+          "$dynamicColor": {
+            "light": "#0CCE944D",
+            "dark": "#00BA7C4D"
+          }
+        },
+        "accentGreenSubtle": {
+          "$dynamicColor": {
+            "light": "#0CCE941A",
+            "dark": "#00BA7C26"
+          }
+        },
+        "accentOrangeFill": {
+          "$dynamicColor": {
+            "light": "#FF6A05FF",
+            "dark": "#F97A1FFF"
+          }
+        },
+        "accentOrangeContent": {
+          "$dynamicColor": {
+            "light": "#DD5900FF",
+            "dark": "#F97A1FFF"
+          }
+        },
+        "accentOrangeLow": {
+          "$dynamicColor": {
+            "light": "#FF6A054D",
+            "dark": "#F97A1F4D"
+          }
+        },
+        "accentOrangeSubtle": {
+          "$dynamicColor": {
+            "light": "#FF6A051A",
+            "dark": "#F97A1F26"
+          }
+        },
+        "accentWathetFill": {
+          "$dynamicColor": {
+            "light": "#29A9FFFF",
+            "dark": "#36ACFCFF"
+          }
+        },
+        "accentWathetContent": {
+          "$dynamicColor": {
+            "light": "#0B84D5FF",
+            "dark": "#36ACFCFF"
+          }
+        },
+        "accentWathetLow": {
+          "$dynamicColor": {
+            "light": "#29A9FF4D",
+            "dark": "#36ACFC4D"
+          }
+        },
+        "accentWathetSubtle": {
+          "$dynamicColor": {
+            "light": "#29A9FF1A",
+            "dark": "#36ACFC26"
+          }
+        },
+        "accentPurpleFill": {
+          "$dynamicColor": {
+            "light": "#7767F9FF",
+            "dark": "#8370FFFF"
+          }
+        },
+        "accentPurpleContent": {
+          "$dynamicColor": {
+            "light": "#6558D5FF",
+            "dark": "#8370FFFF"
+          }
+        },
+        "accentPurpleLow": {
+          "$dynamicColor": {
+            "light": "#7767F94D",
+            "dark": "#8370FF4D"
+          }
+        },
+        "accentPurpleSubtle": {
+          "$dynamicColor": {
+            "light": "#7767F91A",
+            "dark": "#8370FF26"
+          }
+        },
+        "accentRedFill": {
+          "$dynamicColor": {
+            "light": "#FA382EFF",
+            "dark": "#FA4238FF"
+          }
+        },
+        "accentRedContent": {
+          "$dynamicColor": {
+            "light": "#FA382EFF",
+            "dark": "#FA4238FF"
+          }
+        },
+        "accentRedLow": {
+          "$dynamicColor": {
+            "light": "#FA382E4D",
+            "dark": "#FA42384D"
+          }
+        },
+        "accentRedSubtle": {
+          "$dynamicColor": {
+            "light": "#FA382E1A",
+            "dark": "#FA423826"
+          }
+        },
+        "accentOsFill": {
+          "$dynamicColor": {
+            "light": "#8C9DB0FF",
+            "dark": "#92A1B4FF"
+          }
+        },
+        "accentOsContent": {
+          "$dynamicColor": {
+            "light": "#8C9DB0FF",
+            "dark": "#92A1B4FF"
+          }
+        },
+        "accentOsLow": {
+          "$dynamicColor": {
+            "light": "#8C9DB04D",
+            "dark": "#92A1B44D"
+          }
+        },
+        "accentOsSubtle": {
+          "$dynamicColor": {
+            "light": "#8C9DB01A",
+            "dark": "#92A1B426"
+          }
+        },
+        "accentApricotOrangeFill": {
+          "$dynamicColor": {
+            "light": "#FF9F05FF",
+            "dark": "#FFA30FFF"
+          }
+        },
+        "accentApricotOrangeContent": {
+          "$dynamicColor": {
+            "light": "#E58D00FF",
+            "dark": "#FFA30FFF"
+          }
+        },
+        "accentApricotOrangeLow": {
+          "$dynamicColor": {
+            "light": "#FF9F054D",
+            "dark": "#FFA30F4D"
+          }
+        },
+        "accentApricotOrangeSubtle": {
+          "$dynamicColor": {
+            "light": "#FF9F051A",
+            "dark": "#FFA30F26"
+          }
+        },
+        "staticBlack": {
+          "$dynamicColor": {
+            "light": "#000000FF",
+            "dark": "#000000FF"
+          }
+        },
+        "staticBlack80": {
+          "$dynamicColor": {
+            "light": "#000000CC",
+            "dark": "#000000CC"
+          }
+        },
+        "staticBlack50": {
+          "$dynamicColor": {
+            "light": "#00000080",
+            "dark": "#00000080"
+          }
+        },
+        "staticBlack40": {
+          "$dynamicColor": {
+            "light": "#00000066",
+            "dark": "#00000066"
+          }
+        },
+        "staticBlack30": {
+          "$dynamicColor": {
+            "light": "#0000004D",
+            "dark": "#0000004D"
+          }
+        },
+        "staticBlack10": {
+          "$dynamicColor": {
+            "light": "#0000001A",
+            "dark": "#0000001A"
+          }
+        },
+        "staticWhite": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#FFFFFFFF"
+          }
+        },
+        "staticWhite80": {
+          "$dynamicColor": {
+            "light": "#FFFFFFCC",
+            "dark": "#FFFFFFCC"
+          }
+        },
+        "staticWhite70": {
+          "$dynamicColor": {
+            "light": "#FFFFFFB2",
+            "dark": "#FFFFFFB2"
+          }
+        },
+        "staticWhite60": {
+          "$dynamicColor": {
+            "light": "#FFFFFF99",
+            "dark": "#FFFFFF99"
+          }
+        },
+        "staticWhite50": {
+          "$dynamicColor": {
+            "light": "#FFFFFF80",
+            "dark": "#FFFFFF80"
+          }
+        },
+        "staticWhite40": {
+          "$dynamicColor": {
+            "light": "#FFFFFF66",
+            "dark": "#FFFFFF66"
+          }
+        },
+        "staticWhite30": {
+          "$dynamicColor": {
+            "light": "#FFFFFF4D",
+            "dark": "#FFFFFF4D"
+          }
+        },
+        "staticWhite20": {
+          "$dynamicColor": {
+            "light": "#FFFFFF33",
+            "dark": "#FFFFFF33"
+          }
+        },
+        "staticWhite15": {
+          "$dynamicColor": {
+            "light": "#FFFFFF26",
+            "dark": "#FFFFFF26"
+          }
+        },
+        "staticWhite10": {
+          "$dynamicColor": {
+            "light": "#FFFFFF1A",
+            "dark": "#FFFFFF1A"
+          }
+        },
+        "otherBorder": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#FFFFFF00"
+          }
+        },
+        "otherButtonPressed": {
+          "$dynamicColor": {
+            "light": "#00000014",
+            "dark": "#FFFFFF14"
+          }
+        },
+        "otherListPressed": {
+          "$dynamicColor": {
+            "light": "#00000014",
+            "dark": "#FFFFFF14"
+          }
+        },
+        "otherAlertShadow": {
+          "$dynamicColor": {
+            "light": "#00000005",
+            "dark": "#00000026"
+          }
+        }
+      }
+    },
+    "radius": {
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/styles/radius/index.js",
+      "sourceLines": [
+        320877,
+        320907
+      ],
+      "tokens": {
+        "dialog": 32,
+        "drawer": 32,
+        "menuContainer": 20,
+        "menuItem": 14,
+        "floatingWindow": 32,
+        "cardExtraLarge": 24,
+        "cardLarge": 20,
+        "cardMedium": 16,
+        "cardSmall": 14,
+        "cardExtraSmall": 12,
+        "buttonLarge": 24,
+        "buttonMedium": 20,
+        "buttonSmall": 16,
+        "input": 20,
+        "noticeBar": 16,
+        "toast": 16,
+        "statusButton": 12,
+        "selectorContainer": 16,
+        "selectorItem": 8,
+        "segmentedContainer": 12,
+        "segmentedItem": 8,
+        "rounded": 999
+      }
+    },
+    "space": {
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/styles/space/index.js",
+      "sourceLines": [
+        335962,
+        335990
+      ],
+      "tokens": {
+        "spacing0": 0,
+        "spacing1": 1,
+        "spacing2": 2,
+        "spacing3": 3,
+        "spacing4": 4,
+        "spacing5": 5,
+        "spacing6": 6,
+        "spacing7": 7,
+        "spacing8": 8,
+        "spacing10": 10,
+        "spacing12": 12,
+        "spacing14": 14,
+        "spacing16": 16,
+        "spacing18": 18,
+        "spacing20": 20,
+        "spacing24": 24,
+        "spacing26": 26,
+        "spacing28": 28,
+        "spacing30": 30,
+        "spacing32": 32
+      }
+    },
+    "typography": {
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/styles/fonts/fonts/tokenFontDefault.js",
+      "sourceLines": [
+        320933,
+        321090
+      ],
+      "tokens": {
+        "fontSystem10Medium": {
+          "fontSize": 10,
+          "lineHeight": 13,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem10Regular": {
+          "fontSize": 10,
+          "lineHeight": 13,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem11Medium": {
+          "fontSize": 11,
+          "lineHeight": 15,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem11Regular": {
+          "fontSize": 11,
+          "lineHeight": 15,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem12Medium": {
+          "fontSize": 12,
+          "lineHeight": 16,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem12Regular": {
+          "fontSize": 12,
+          "lineHeight": 16,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem13Medium": {
+          "fontSize": 13,
+          "lineHeight": 17,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem13Regular": {
+          "fontSize": 13,
+          "lineHeight": 17,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem14Medium": {
+          "fontSize": 14,
+          "lineHeight": 19,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem14Regular": {
+          "fontSize": 14,
+          "lineHeight": 19,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem15Medium": {
+          "fontSize": 15,
+          "lineHeight": 20,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem15Regular": {
+          "fontSize": 15,
+          "lineHeight": 20,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem16Medium": {
+          "fontSize": 16,
+          "lineHeight": 21,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem16Regular": {
+          "fontSize": 16,
+          "lineHeight": 21,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem17Medium": {
+          "fontSize": 17,
+          "lineHeight": 23,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem17Regular": {
+          "fontSize": 17,
+          "lineHeight": 23,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem18Medium": {
+          "fontSize": 18,
+          "lineHeight": 24,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem18Regular": {
+          "fontSize": 18,
+          "lineHeight": 24,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem20Medium": {
+          "fontSize": 20,
+          "lineHeight": 27,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem20Regular": {
+          "fontSize": 20,
+          "lineHeight": 27,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem22Medium": {
+          "fontSize": 22,
+          "lineHeight": 29,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem22Regular": {
+          "fontSize": 22,
+          "lineHeight": 29,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem24Medium": {
+          "fontSize": 24,
+          "lineHeight": 32,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem26Medium": {
+          "fontSize": 26,
+          "lineHeight": 35,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem32Medium": {
+          "fontSize": 32,
+          "lineHeight": 42,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem32Regular": {
+          "fontSize": 32,
+          "lineHeight": 42,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontNumber24Demibold": {
+          "fontSize": 24,
+          "lineHeight": 29,
+          "fontFamily": "Mitype-DemiBold"
+        },
+        "fontNumber26Demibold": {
+          "fontSize": 26,
+          "lineHeight": 32,
+          "fontFamily": "Mitype-DemiBold"
+        },
+        "fontNumber28Demibold": {
+          "fontSize": 28,
+          "lineHeight": 35,
+          "fontFamily": "Mitype-DemiBold"
+        }
+      }
+    }
+  }
+}

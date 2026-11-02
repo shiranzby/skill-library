@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="zh-CN" data-mijia-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; img-src 'none'; font-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>米家 HyperOS 令牌预览 · 离线研究工具</title>
+<link rel="stylesheet" href="mijia-hyperos.css">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--mj-surface-page-low);color:var(--mj-content-primary-normal);font:17px/1.55 system-ui,-apple-system,"Segoe UI","Microsoft YaHei UI","Microsoft YaHei",sans-serif}button,input{font:inherit}button{cursor:pointer}button:disabled{cursor:default}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--mj-accent-blue-fill);outline-offset:4px}a{color:var(--mj-accent-blue-content);text-underline-offset:4px}button{color:inherit}h1,h2,h3,p{margin:0}h1{font-size:32px;font-weight:500;line-height:1.3;letter-spacing:-.025em}h2{font-size:24px;font-weight:500}h3{font-size:18px;font-weight:500}code{font:15px/1.45 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere}main{max-width:1320px;margin:auto;padding:36px 32px 64px}.eyebrow{color:var(--mj-accent-os-content);font-size:15px;margin-bottom:8px}.header{display:flex;justify-content:space-between;align-items:flex-start;gap:24px}.description{max-width:750px;margin-top:12px;color:var(--mj-content-tertiary-normal)}.theme-controls{display:flex;flex-shrink:0;gap:4px;padding:4px;border-radius:var(--mj-radius-segmented-container);background:var(--mj-fill-secondary)}.theme-controls button{min-height:44px;padding:7px 16px;border:0;border-radius:var(--mj-radius-segmented-item);background:transparent}.theme-controls button[aria-pressed=true]{background:var(--mj-surface-card-primary);color:var(--mj-content-primary-normal)}.notice{margin:24px 0;background:var(--mj-accent-blue-subtle);color:var(--mj-accent-blue-content);padding:14px 18px;border-radius:var(--mj-radius-notice-bar);font-size:16px}.nav{display:flex;flex-wrap:wrap;gap:8px 24px;padding-bottom:20px;border-bottom:1px solid var(--mj-divider-primary)}.nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}.section{margin-top:36px;scroll-margin-top:20px}.section-heading{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:8px}.count{color:var(--mj-content-tertiary-normal);font-size:16px}.note{color:var(--mj-content-tertiary-normal);font-size:16px;max-width:900px}.demo-layout{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}.demo-card{background:var(--mj-surface-card-translucent);border-radius:var(--mj-radius-card-large);padding:24px;min-width:0}.device-heading{display:flex;align-items:center;justify-content:space-between;gap:20px}.device-subtitle{font-size:16px;color:var(--mj-content-tertiary-normal);margin-top:4px}.switch{width:58px;height:44px;border:0;padding:4px;background:transparent;display:flex;align-items:center;flex-shrink:0}.switch-track{display:block;width:50px;height:28px;border-radius:14px;position:relative;background:var(--mj-fill-primary)}.switch[aria-checked=true] .switch-track{background:var(--mj-accent-green-fill)}.switch-thumb{display:block;position:absolute;left:4px;top:4px;width:20px;height:20px;border-radius:10px;background:var(--mj-fill-switch-normal);transition:transform .18s ease}.switch[aria-checked=true] .switch-thumb{transform:translateX(22px)}.range-label{display:flex;justify-content:space-between;align-items:baseline;margin-top:24px}.range-label output{font-size:24px;font-weight:500}.demo-range{appearance:none;width:100%;height:44px;display:block;background:transparent;margin:8px 0;cursor:pointer;--demo-level:60%}.demo-range::-webkit-slider-runnable-track{height:28px;border-radius:28px;background:linear-gradient(to right,var(--mj-accent-blue-fill) 0 var(--demo-level),var(--mj-fill-tertiary) var(--demo-level) 100%)}.demo-range::-webkit-slider-thumb{appearance:none;width:20px;height:20px;border-radius:50%;background:var(--mj-static-white);margin-top:4px}.demo-range::-moz-range-track{height:28px;border-radius:28px;background:var(--mj-fill-tertiary)}.demo-range::-moz-range-progress{height:28px;border-radius:28px;background:var(--mj-accent-blue-fill)}.demo-range::-moz-range-thumb{width:20px;height:20px;border:0;border-radius:50%;background:var(--mj-static-white)}.demo-range:disabled{cursor:default}.demo-range:disabled::-webkit-slider-runnable-track{background:var(--mj-fill-tertiary)}.demo-range:disabled::-webkit-slider-thumb{background:var(--mj-static-white70)}.demo-status{font-size:16px;color:var(--mj-content-tertiary-normal);min-height:25px}.demo-note{margin-top:12px;font-size:15px;color:var(--mj-content-tertiary-normal)}.demo-summary{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}.metric{padding-bottom:16px;border-bottom:1px solid var(--mj-divider-secondary)}.metric strong{display:block;font-size:26px;font-weight:500}.metric span{font-size:15px;color:var(--mj-content-tertiary-normal)}.reset-button{min-height:50px;margin-top:24px;padding:10px 24px;border:0;border-radius:var(--mj-radius-button-small);background:var(--mj-fill-secondary);font-weight:500}.reset-button:active{background:var(--mj-other-button-pressed)}.search-wrap{margin:20px 0 16px;display:flex;flex-wrap:wrap;align-items:center;gap:12px}.search-wrap label{font-size:16px}.search-wrap input{width:min(100%,440px);min-height:48px;border:1px solid var(--mj-divider-primary);background:var(--mj-surface-card-primary);color:inherit;padding:10px 16px;border-radius:var(--mj-radius-input)}.search-wrap input::placeholder{color:var(--mj-content-quaternary-normal)}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;list-style:none;margin:0;padding:0}.color-item{min-width:0;background:var(--mj-surface-card-primary);border-radius:var(--mj-radius-card-medium);overflow:hidden}.checker{height:92px;background-color:#fff;background-image:conic-gradient(#d6d6d6 25%,transparent 0 50%,#d6d6d6 0 75%,transparent 0);background-size:16px 16px}.swatch{width:100%;height:100%}.color-info{padding:14px 16px 16px;min-width:0}.token-name{display:block;font-size:15px;color:var(--mj-content-secondary-normal)}.color-value{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;font-size:15px}.alternate{font-size:14px;color:var(--mj-content-tertiary-normal);margin-top:4px}.empty{padding:32px 0;color:var(--mj-content-tertiary-normal)}.radius-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}.radius-item{padding:20px 16px;background:var(--mj-surface-card-primary);border-radius:var(--mj-radius-card-medium);min-width:0}.radius-shape{width:112px;max-width:100%;height:80px;background:var(--mj-accent-blue-subtle);border:1px solid var(--mj-accent-blue-fill);margin-bottom:16px}.radius-item strong{display:block;margin-top:6px;font-weight:500}.space-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1px 24px;margin-top:20px}.space-item{min-height:72px;display:grid;grid-template-columns:112px 1fr;align-items:center;gap:12px;border-bottom:1px solid var(--mj-divider-secondary);min-width:0}.space-label{display:flex;flex-direction:column;gap:3px}.space-label span{font-size:15px;color:var(--mj-content-tertiary-normal)}.space-rule{height:16px;position:relative;display:flex;align-items:center;min-width:0}.space-bar{height:8px;background:var(--mj-accent-blue-fill);max-width:100%;min-width:0}.space-zero{width:1px;height:16px;background:var(--mj-content-quaternary-normal)}.type-wrap{margin-top:20px;border-radius:var(--mj-radius-card-medium);background:var(--mj-surface-card-primary);overflow:hidden}table{border-collapse:collapse;width:100%;table-layout:fixed;text-align:left}th{font-size:15px;color:var(--mj-content-tertiary-normal);font-weight:500}th,td{padding:16px 20px;border-bottom:1px solid var(--mj-divider-secondary);vertical-align:middle}tr:last-child td{border-bottom:0}th:first-child{width:45%}th:nth-child(2){width:25%}th:nth-child(3){width:30%}.font-family{display:block;font-size:14px;margin-top:4px;color:var(--mj-content-tertiary-normal);overflow-wrap:anywhere}.type-sample{display:block;white-space:nowrap}.type-values{font-size:16px;font-variant-numeric:tabular-nums}.type-values span{display:block;color:var(--mj-content-tertiary-normal);font-size:14px}.footer{margin-top:36px;border-top:1px solid var(--mj-divider-primary);padding-top:20px;color:var(--mj-content-tertiary-normal);font-size:15px}.source-hash{display:block;margin-top:6px}.no-script{padding:20px;background:var(--mj-accent-yellow-subtle);color:var(--mj-accent-yellow-content)}[hidden]{display:none!important}@media(max-width:720px){main{padding:24px 16px 48px}.header{flex-direction:column;gap:16px}h1{font-size:28px}.theme-controls{align-self:flex-start}.demo-layout{grid-template-columns:1fr}.demo-card{padding:20px}.demo-summary{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.color-info{padding:12px}.checker{height:76px}.color-value{font-size:14px}.alternate{font-size:14px}.token-name{font-size:15px}.radius-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.radius-item .token-name{font-size:14px}.space-grid{grid-template-columns:1fr}.space-item{grid-template-columns:120px 1fr}th,td{padding:14px 10px}th:first-child{width:43%}th:nth-child(2){width:25%}th:nth-child(3){width:32%}table code{font-size:14px}.font-family{font-size:14px}.type-values{font-size:14px}.type-values span{font-size:14px}.type-sample{letter-spacing:-1px}.section{margin-top:30px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.switch-thumb{transition:none}}
+</style>
+</head>
+<body>
+<noscript><p class="no-script">本页需要JavaScript在本地显示嵌入令牌；不会访问网络。完整数据仍可直接查看同目录JSON。</p></noscript>
+<main>
+<header class="header"><div><p class="eyebrow">MIJIA / HYPEROS · APK 11.8.707 · API 10118</p><h1>令牌预览</h1><p class="description">查看颜色、圆角、间距与文字层级的真实提取值。当前页是原创研究工具，离线打开即可使用。</p></div><div class="theme-controls" role="group" aria-label="预览主题"><button type="button" data-theme="light" aria-pressed="true">浅色</button><button type="button" data-theme="dark" aria-pressed="false">深色</button></div></header>
+<p class="notice"><strong>令牌预览 / 合成示意，非官方App截图，不连接设备。</strong> 无网络请求、无账号、无硬件控制。系统字体替代受限字体，布局与交互已为Web适配。</p>
+<nav class="nav" aria-label="令牌分类"><a href="#demo">合成控件</a><a href="#colors">颜色 · 88</a><a href="#radius">圆角 · 22</a><a href="#space">间距 · 20</a><a href="#typography">字号 · 29</a></nav>
+<section class="section" id="demo" aria-labelledby="demo-title"><div class="section-heading"><h2 id="demo-title">合成控件</h2><span class="count">仅操作本页内存</span></div><p class="note">用当前主题令牌展示分组表面、强调色和控件状态。以下设备名称与数值均为合成数据。</p><div class="demo-layout"><div class="demo-card"><div class="device-heading"><div><h3>客厅灯 · 合成设备</h3><p class="device-subtitle">分组表面 / CardContainer</p></div><button class="switch" type="button" role="switch" aria-checked="true" aria-label="合成客厅灯电源" id="demo-power"><span class="switch-track" aria-hidden="true"><span class="switch-thumb"></span></span></button></div><label class="range-label" for="demo-brightness"><span>亮度</span><output id="demo-output" for="demo-brightness">60%</output></label><input class="demo-range" id="demo-brightness" type="range" min="0" max="100" step="1" value="60" aria-valuetext="60%，仅为合成数值"><p class="demo-status" id="demo-status" aria-live="polite">合成灯光已开启 · 亮度60%</p><p class="demo-note">开关50×28、轨道28、圆点20为源组件值；本页扩大了可操作命中区。</p></div><div class="demo-card"><h3>当前主题角色</h3><p class="device-subtitle" id="theme-caption">浅色 · 语义颜色随主题切换</p><div class="demo-summary"><div class="metric"><strong id="metric-fill">#0CCE94FF</strong><span>accentGreenFill · 开启</span></div><div class="metric"><strong id="metric-surface">#FFFFFFFF</strong><span>surfaceCardTranslucent · 表面</span></div></div><button type="button" class="reset-button" id="demo-reset">恢复合成初值</button><p class="demo-note">反馈仅描述本页状态，不能用于证明真实设备在线、命令成功或云端连接。</p></div></div></section>
+<section class="section" id="colors" aria-labelledby="colors-title"><div class="section-heading"><h2 id="colors-title">颜色</h2><span class="count" id="color-count" aria-live="polite">88 / 88</span></div><p class="note">颜色保留 #RRGGBBAA，透明度在末尾。棋盘仅用来显示alpha；每个色块按当前主题显示，标签同时列出另一主题值。</p><div class="search-wrap"><label for="color-search">查找颜色</label><input id="color-search" type="search" autocomplete="off" spellcheck="false" placeholder="令牌名或HEX，例如 accentGreen / #0CCE94"></div><ul class="grid" id="color-grid" aria-label="颜色令牌"></ul><p class="empty" id="color-empty" hidden>没有匹配的颜色。可尝试 surface、disabled 或另一组HEX。</p></section>
+<section class="section" id="radius" aria-labelledby="radius-title"><div class="section-heading"><h2 id="radius-title">圆角</h2><span class="count" id="radius-count">22项</span></div><p class="note">示意框112×80，直接使用令牌作为CSS圆角。999表示完全圆角，浏览器按框体几何自然约束；数值以标签为准。</p><ul class="grid radius-grid" id="radius-grid" aria-label="圆角令牌"></ul></section>
+<section class="section" id="space" aria-labelledby="space-title"><div class="section-heading"><h2 id="space-title">间距</h2><span class="count" id="space-count">20项</span></div><p class="note">色条为逻辑数值的4倍长度，便于比较。标注值没有放大；这套间距并非全部为4的倍数。</p><div class="space-grid" id="space-grid" aria-label="间距令牌"></div></section>
+<section class="section" id="typography" aria-labelledby="typography-title"><div class="section-heading"><h2 id="typography-title">字号与行高</h2><span class="count" id="typography-count">29项</span></div><p class="note">样本以原字号和绝对行高渲染。字体名称是源数据；预览统一使用本机系统字体，Mitype等未打包、未下载，因此不代表原字体字形。</p><div class="type-wrap"><table aria-label="全部字号令牌"><thead><tr><th scope="col">令牌 / 源字体</th><th scope="col">原尺寸样本</th><th scope="col">字号 / 行高</th></tr></thead><tbody id="typography-body"></tbody></table></div></section>
+<footer class="footer"><p>来源：用户提供APK的内置SDK静态提取。RN逻辑单位映射CSS px是适配起点；本工具未执行APK，也不代表官方网页主题。</p><p>全部数据嵌入本页；同目录JSON、CSS和Rust输出可独立使用。预览数据更新时需同步重新嵌入。</p><code class="source-hash">bundle SHA256: 2e210a8c0bb35039be8f01192d45b1059455fd3c352ffacf8e02a278714c6c72</code></footer>
+</main>
+<script type="application/json" id="token-data">{
+  "schemaVersion": 1,
+  "source": {
+    "apkVersion": "11.8.707",
+    "sdkApiLevel": 10118,
+    "bundleSha256": "2e210a8c0bb35039be8f01192d45b1059455fd3c352ffacf8e02a278714c6c72"
+  },
+  "units": {
+    "color": "#RRGGBBAA",
+    "dimension": "React Native logical unit; CSS px and Rust DIP are adaptation starting points",
+    "lineHeight": "absolute logical unit"
+  },
+  "groups": {
+    "color": {
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/styles/color/colorToken.js",
+      "sourceLines": [
+        320070,
+        320171
+      ],
+      "tokens": {
+        "contentPrimaryNormal": {
+          "$dynamicColor": {
+            "light": "#000000FF",
+            "dark": "#FFFFFFFF"
+          }
+        },
+        "contentPrimaryPress": {
+          "$dynamicColor": {
+            "light": "#000000B2",
+            "dark": "#FFFFFFFF"
+          }
+        },
+        "contentSecondaryNormal": {
+          "$dynamicColor": {
+            "light": "#000000CC",
+            "dark": "#FFFFFFCC"
+          }
+        },
+        "contentSecondaryPress": {
+          "$dynamicColor": {
+            "light": "#00000099",
+            "dark": "#FFFFFFFF"
+          }
+        },
+        "contentTertiaryNormal": {
+          "$dynamicColor": {
+            "light": "#00000099",
+            "dark": "#FFFFFF80"
+          }
+        },
+        "contentTertiaryPress": {
+          "$dynamicColor": {
+            "light": "#00000080",
+            "dark": "#FFFFFF99"
+          }
+        },
+        "contentQuaternaryNormal": {
+          "$dynamicColor": {
+            "light": "#00000066",
+            "dark": "#FFFFFF80"
+          }
+        },
+        "contentQuaternaryPress": {
+          "$dynamicColor": {
+            "light": "#0000004D",
+            "dark": "#FFFFFF99"
+          }
+        },
+        "contentDisabledPrimary": {
+          "$dynamicColor": {
+            "light": "#0000004D",
+            "dark": "#FFFFFF66"
+          }
+        },
+        "contentDisabledSecondary": {
+          "$dynamicColor": {
+            "light": "#00000033",
+            "dark": "#FFFFFF33"
+          }
+        },
+        "contentInverseNormal": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#FFFFFFFF"
+          }
+        },
+        "contentInverseDisabled": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#FFFFFF33"
+          }
+        },
+        "surfacePageBase": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#000000FF"
+          }
+        },
+        "surfacePageLow": {
+          "$dynamicColor": {
+            "light": "#F7F7F7FF",
+            "dark": "#000000FF"
+          }
+        },
+        "surfaceModalBase": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#242424FF"
+          }
+        },
+        "surfaceModalLow": {
+          "$dynamicColor": {
+            "light": "#F7F7F7FF",
+            "dark": "#242424FF"
+          }
+        },
+        "surfaceToast": {
+          "$dynamicColor": {
+            "light": "#FAFAFAFF",
+            "dark": "#242424FF"
+          }
+        },
+        "surfacePopover": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#2C2C2EFF"
+          }
+        },
+        "surfaceCardPrimary": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#1F1F1FFF"
+          }
+        },
+        "surfaceCardModal": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#333333FF"
+          }
+        },
+        "surfaceCardTranslucent": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#FFFFFF1F"
+          }
+        },
+        "surfaceCardSubtle": {
+          "$dynamicColor": {
+            "light": "#0000000A",
+            "dark": "#FFFFFF14"
+          }
+        },
+        "fillPrimary": {
+          "$dynamicColor": {
+            "light": "#0000001A",
+            "dark": "#FFFFFF33"
+          }
+        },
+        "fillSecondary": {
+          "$dynamicColor": {
+            "light": "#0000000F",
+            "dark": "#FFFFFF26"
+          }
+        },
+        "fillTertiary": {
+          "$dynamicColor": {
+            "light": "#0000000F",
+            "dark": "#FFFFFF1A"
+          }
+        },
+        "fillQuaternary": {
+          "$dynamicColor": {
+            "light": "#0000000A",
+            "dark": "#FFFFFF1A"
+          }
+        },
+        "fillInverse": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#FFFFFF1F"
+          }
+        },
+        "fillSwitchNormal": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#FFFFFFFF"
+          }
+        },
+        "fillSwitchDisabled": {
+          "$dynamicColor": {
+            "light": "#FFFFFFB2",
+            "dark": "#FFFFFF40"
+          }
+        },
+        "dividerPrimary": {
+          "$dynamicColor": {
+            "light": "#0000001A",
+            "dark": "#FFFFFF26"
+          }
+        },
+        "dividerSecondary": {
+          "$dynamicColor": {
+            "light": "#0000000F",
+            "dark": "#FFFFFF1A"
+          }
+        },
+        "mask": {
+          "$dynamicColor": {
+            "light": "#0000004D",
+            "dark": "#00000099"
+          }
+        },
+        "accentYellowFill": {
+          "$dynamicColor": {
+            "light": "#FFBB0FFF",
+            "dark": "#FFBF0FFF"
+          }
+        },
+        "accentYellowContent": {
+          "$dynamicColor": {
+            "light": "#CC9200FF",
+            "dark": "#FFBF0FFF"
+          }
+        },
+        "accentYellowLow": {
+          "$dynamicColor": {
+            "light": "#FFBB0F4D",
+            "dark": "#FFBF0F4D"
+          }
+        },
+        "accentYellowSubtle": {
+          "$dynamicColor": {
+            "light": "#FFBB0F1F",
+            "dark": "#FFBF0F26"
+          }
+        },
+        "accentBlueFill": {
+          "$dynamicColor": {
+            "light": "#3482FFFF",
+            "dark": "#4788FFFF"
+          }
+        },
+        "accentBlueContent": {
+          "$dynamicColor": {
+            "light": "#3482FFFF",
+            "dark": "#4788FFFF"
+          }
+        },
+        "accentBlueLow": {
+          "$dynamicColor": {
+            "light": "#3482FF4D",
+            "dark": "#4788FF4D"
+          }
+        },
+        "accentBlueSubtle": {
+          "$dynamicColor": {
+            "light": "#3482FF1A",
+            "dark": "#4788FF26"
+          }
+        },
+        "accentGreenFill": {
+          "$dynamicColor": {
+            "light": "#0CCE94FF",
+            "dark": "#00BA7CFF"
+          }
+        },
+        "accentGreenContent": {
+          "$dynamicColor": {
+            "light": "#00B884FF",
+            "dark": "#00BA7CFF"
+          }
+        },
+        "accentGreenLow": {
+          "$dynamicColor": {
+            "light": "#0CCE944D",
+            "dark": "#00BA7C4D"
+          }
+        },
+        "accentGreenSubtle": {
+          "$dynamicColor": {
+            "light": "#0CCE941A",
+            "dark": "#00BA7C26"
+          }
+        },
+        "accentOrangeFill": {
+          "$dynamicColor": {
+            "light": "#FF6A05FF",
+            "dark": "#F97A1FFF"
+          }
+        },
+        "accentOrangeContent": {
+          "$dynamicColor": {
+            "light": "#DD5900FF",
+            "dark": "#F97A1FFF"
+          }
+        },
+        "accentOrangeLow": {
+          "$dynamicColor": {
+            "light": "#FF6A054D",
+            "dark": "#F97A1F4D"
+          }
+        },
+        "accentOrangeSubtle": {
+          "$dynamicColor": {
+            "light": "#FF6A051A",
+            "dark": "#F97A1F26"
+          }
+        },
+        "accentWathetFill": {
+          "$dynamicColor": {
+            "light": "#29A9FFFF",
+            "dark": "#36ACFCFF"
+          }
+        },
+        "accentWathetContent": {
+          "$dynamicColor": {
+            "light": "#0B84D5FF",
+            "dark": "#36ACFCFF"
+          }
+        },
+        "accentWathetLow": {
+          "$dynamicColor": {
+            "light": "#29A9FF4D",
+            "dark": "#36ACFC4D"
+          }
+        },
+        "accentWathetSubtle": {
+          "$dynamicColor": {
+            "light": "#29A9FF1A",
+            "dark": "#36ACFC26"
+          }
+        },
+        "accentPurpleFill": {
+          "$dynamicColor": {
+            "light": "#7767F9FF",
+            "dark": "#8370FFFF"
+          }
+        },
+        "accentPurpleContent": {
+          "$dynamicColor": {
+            "light": "#6558D5FF",
+            "dark": "#8370FFFF"
+          }
+        },
+        "accentPurpleLow": {
+          "$dynamicColor": {
+            "light": "#7767F94D",
+            "dark": "#8370FF4D"
+          }
+        },
+        "accentPurpleSubtle": {
+          "$dynamicColor": {
+            "light": "#7767F91A",
+            "dark": "#8370FF26"
+          }
+        },
+        "accentRedFill": {
+          "$dynamicColor": {
+            "light": "#FA382EFF",
+            "dark": "#FA4238FF"
+          }
+        },
+        "accentRedContent": {
+          "$dynamicColor": {
+            "light": "#FA382EFF",
+            "dark": "#FA4238FF"
+          }
+        },
+        "accentRedLow": {
+          "$dynamicColor": {
+            "light": "#FA382E4D",
+            "dark": "#FA42384D"
+          }
+        },
+        "accentRedSubtle": {
+          "$dynamicColor": {
+            "light": "#FA382E1A",
+            "dark": "#FA423826"
+          }
+        },
+        "accentOsFill": {
+          "$dynamicColor": {
+            "light": "#8C9DB0FF",
+            "dark": "#92A1B4FF"
+          }
+        },
+        "accentOsContent": {
+          "$dynamicColor": {
+            "light": "#8C9DB0FF",
+            "dark": "#92A1B4FF"
+          }
+        },
+        "accentOsLow": {
+          "$dynamicColor": {
+            "light": "#8C9DB04D",
+            "dark": "#92A1B44D"
+          }
+        },
+        "accentOsSubtle": {
+          "$dynamicColor": {
+            "light": "#8C9DB01A",
+            "dark": "#92A1B426"
+          }
+        },
+        "accentApricotOrangeFill": {
+          "$dynamicColor": {
+            "light": "#FF9F05FF",
+            "dark": "#FFA30FFF"
+          }
+        },
+        "accentApricotOrangeContent": {
+          "$dynamicColor": {
+            "light": "#E58D00FF",
+            "dark": "#FFA30FFF"
+          }
+        },
+        "accentApricotOrangeLow": {
+          "$dynamicColor": {
+            "light": "#FF9F054D",
+            "dark": "#FFA30F4D"
+          }
+        },
+        "accentApricotOrangeSubtle": {
+          "$dynamicColor": {
+            "light": "#FF9F051A",
+            "dark": "#FFA30F26"
+          }
+        },
+        "staticBlack": {
+          "$dynamicColor": {
+            "light": "#000000FF",
+            "dark": "#000000FF"
+          }
+        },
+        "staticBlack80": {
+          "$dynamicColor": {
+            "light": "#000000CC",
+            "dark": "#000000CC"
+          }
+        },
+        "staticBlack50": {
+          "$dynamicColor": {
+            "light": "#00000080",
+            "dark": "#00000080"
+          }
+        },
+        "staticBlack40": {
+          "$dynamicColor": {
+            "light": "#00000066",
+            "dark": "#00000066"
+          }
+        },
+        "staticBlack30": {
+          "$dynamicColor": {
+            "light": "#0000004D",
+            "dark": "#0000004D"
+          }
+        },
+        "staticBlack10": {
+          "$dynamicColor": {
+            "light": "#0000001A",
+            "dark": "#0000001A"
+          }
+        },
+        "staticWhite": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#FFFFFFFF"
+          }
+        },
+        "staticWhite80": {
+          "$dynamicColor": {
+            "light": "#FFFFFFCC",
+            "dark": "#FFFFFFCC"
+          }
+        },
+        "staticWhite70": {
+          "$dynamicColor": {
+            "light": "#FFFFFFB2",
+            "dark": "#FFFFFFB2"
+          }
+        },
+        "staticWhite60": {
+          "$dynamicColor": {
+            "light": "#FFFFFF99",
+            "dark": "#FFFFFF99"
+          }
+        },
+        "staticWhite50": {
+          "$dynamicColor": {
+            "light": "#FFFFFF80",
+            "dark": "#FFFFFF80"
+          }
+        },
+        "staticWhite40": {
+          "$dynamicColor": {
+            "light": "#FFFFFF66",
+            "dark": "#FFFFFF66"
+          }
+        },
+        "staticWhite30": {
+          "$dynamicColor": {
+            "light": "#FFFFFF4D",
+            "dark": "#FFFFFF4D"
+          }
+        },
+        "staticWhite20": {
+          "$dynamicColor": {
+            "light": "#FFFFFF33",
+            "dark": "#FFFFFF33"
+          }
+        },
+        "staticWhite15": {
+          "$dynamicColor": {
+            "light": "#FFFFFF26",
+            "dark": "#FFFFFF26"
+          }
+        },
+        "staticWhite10": {
+          "$dynamicColor": {
+            "light": "#FFFFFF1A",
+            "dark": "#FFFFFF1A"
+          }
+        },
+        "otherBorder": {
+          "$dynamicColor": {
+            "light": "#FFFFFFFF",
+            "dark": "#FFFFFF00"
+          }
+        },
+        "otherButtonPressed": {
+          "$dynamicColor": {
+            "light": "#00000014",
+            "dark": "#FFFFFF14"
+          }
+        },
+        "otherListPressed": {
+          "$dynamicColor": {
+            "light": "#00000014",
+            "dark": "#FFFFFF14"
+          }
+        },
+        "otherAlertShadow": {
+          "$dynamicColor": {
+            "light": "#00000005",
+            "dark": "#00000026"
+          }
+        }
+      }
+    },
+    "radius": {
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/styles/radius/index.js",
+      "sourceLines": [
+        320877,
+        320907
+      ],
+      "tokens": {
+        "dialog": 32,
+        "drawer": 32,
+        "menuContainer": 20,
+        "menuItem": 14,
+        "floatingWindow": 32,
+        "cardExtraLarge": 24,
+        "cardLarge": 20,
+        "cardMedium": 16,
+        "cardSmall": 14,
+        "cardExtraSmall": 12,
+        "buttonLarge": 24,
+        "buttonMedium": 20,
+        "buttonSmall": 16,
+        "input": 20,
+        "noticeBar": 16,
+        "toast": 16,
+        "statusButton": 12,
+        "selectorContainer": 16,
+        "selectorItem": 8,
+        "segmentedContainer": 12,
+        "segmentedItem": 8,
+        "rounded": 999
+      }
+    },
+    "space": {
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/styles/space/index.js",
+      "sourceLines": [
+        335962,
+        335990
+      ],
+      "tokens": {
+        "spacing0": 0,
+        "spacing1": 1,
+        "spacing2": 2,
+        "spacing3": 3,
+        "spacing4": 4,
+        "spacing5": 5,
+        "spacing6": 6,
+        "spacing7": 7,
+        "spacing8": 8,
+        "spacing10": 10,
+        "spacing12": 12,
+        "spacing14": 14,
+        "spacing16": 16,
+        "spacing18": 18,
+        "spacing20": 20,
+        "spacing24": 24,
+        "spacing26": 26,
+        "spacing28": 28,
+        "spacing30": 30,
+        "spacing32": 32
+      }
+    },
+    "typography": {
+      "sourceModule": "node_modules/mhui-rn/dist/hyperOS/styles/fonts/fonts/tokenFontDefault.js",
+      "sourceLines": [
+        320933,
+        321090
+      ],
+      "tokens": {
+        "fontSystem10Medium": {
+          "fontSize": 10,
+          "lineHeight": 13,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem10Regular": {
+          "fontSize": 10,
+          "lineHeight": 13,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem11Medium": {
+          "fontSize": 11,
+          "lineHeight": 15,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem11Regular": {
+          "fontSize": 11,
+          "lineHeight": 15,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem12Medium": {
+          "fontSize": 12,
+          "lineHeight": 16,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem12Regular": {
+          "fontSize": 12,
+          "lineHeight": 16,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem13Medium": {
+          "fontSize": 13,
+          "lineHeight": 17,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem13Regular": {
+          "fontSize": 13,
+          "lineHeight": 17,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem14Medium": {
+          "fontSize": 14,
+          "lineHeight": 19,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem14Regular": {
+          "fontSize": 14,
+          "lineHeight": 19,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem15Medium": {
+          "fontSize": 15,
+          "lineHeight": 20,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem15Regular": {
+          "fontSize": 15,
+          "lineHeight": 20,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem16Medium": {
+          "fontSize": 16,
+          "lineHeight": 21,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem16Regular": {
+          "fontSize": 16,
+          "lineHeight": 21,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem17Medium": {
+          "fontSize": 17,
+          "lineHeight": 23,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem17Regular": {
+          "fontSize": 17,
+          "lineHeight": 23,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem18Medium": {
+          "fontSize": 18,
+          "lineHeight": 24,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem18Regular": {
+          "fontSize": 18,
+          "lineHeight": 24,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem20Medium": {
+          "fontSize": 20,
+          "lineHeight": 27,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem20Regular": {
+          "fontSize": 20,
+          "lineHeight": 27,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem22Medium": {
+          "fontSize": 22,
+          "lineHeight": 29,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem22Regular": {
+          "fontSize": 22,
+          "lineHeight": 29,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontSystem24Medium": {
+          "fontSize": 24,
+          "lineHeight": 32,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem26Medium": {
+          "fontSize": 26,
+          "lineHeight": 35,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem32Medium": {
+          "fontSize": 32,
+          "lineHeight": 42,
+          "fontFamily": "sans-serif-medium",
+          "fontWeight": "500"
+        },
+        "fontSystem32Regular": {
+          "fontSize": 32,
+          "lineHeight": 42,
+          "fontFamily": "sans-serif",
+          "fontWeight": "400"
+        },
+        "fontNumber24Demibold": {
+          "fontSize": 24,
+          "lineHeight": 29,
+          "fontFamily": "Mitype-DemiBold"
+        },
+        "fontNumber26Demibold": {
+          "fontSize": 26,
+          "lineHeight": 32,
+          "fontFamily": "Mitype-DemiBold"
+        },
+        "fontNumber28Demibold": {
+          "fontSize": 28,
+          "lineHeight": 35,
+          "fontFamily": "Mitype-DemiBold"
+        }
+      }
+    }
+  }
+}
+</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('token-data').textContent);
+const groups=data.groups;
+let theme='light';
+const colors=Object.entries(groups.color.tokens);
+const getColor=(name)=>groups.color.tokens[name].$dynamicColor[theme];
+function element(tag,className,text){const node=document.createElement(tag);if(className)node.className=className;if(text!==undefined)node.textContent=text;return node;}
+function renderColors(){const term=document.getElementById('color-search').value.trim().toLowerCase();const grid=document.getElementById('color-grid');const fragment=document.createDocumentFragment();let count=0;const other=theme==='light'?'dark':'light';for(const [name,token] of colors){const values=token.$dynamicColor;if(![name,values.light,values.dark].some(value=>value.toLowerCase().includes(term)))continue;count++;const item=element('li','color-item');item.dataset.token=name;const checker=element('div','checker');const swatch=element('div','swatch');swatch.style.backgroundColor=values[theme];swatch.setAttribute('aria-hidden','true');checker.append(swatch);const info=element('div','color-info');info.append(element('code','token-name',name));const row=element('div','color-value');row.append(element('span','',theme==='light'?'浅色':'深色'),element('code','',values[theme]));info.append(row,element('p','alternate',(other==='light'?'浅色 ':'深色 ')+values[other]));item.append(checker,info);fragment.append(item);}grid.replaceChildren(fragment);document.getElementById('color-count').textContent=count+' / '+colors.length;document.getElementById('color-empty').hidden=count!==0;}
+function setTheme(value){theme=value;document.documentElement.dataset.mijiaTheme=value;for(const button of document.querySelectorAll('[data-theme]'))button.setAttribute('aria-pressed',String(button.dataset.theme===value));document.getElementById('theme-caption').textContent=(value==='light'?'浅色':'深色')+' · 语义颜色随主题切换';document.getElementById('metric-fill').textContent=getColor('accentGreenFill');document.getElementById('metric-surface').textContent=getColor('surfaceCardTranslucent');renderColors();}
+for(const button of document.querySelectorAll('[data-theme]'))button.addEventListener('click',()=>setTheme(button.dataset.theme));
+document.getElementById('color-search').addEventListener('input',renderColors);
+for(const [name,value] of Object.entries(groups.radius.tokens)){const item=element('li','radius-item');const shape=element('div','radius-shape');shape.style.borderRadius=value+'px';shape.setAttribute('aria-hidden','true');item.append(shape,element('code','token-name',name),element('strong','',String(value)));document.getElementById('radius-grid').append(item);}
+for(const [name,value] of Object.entries(groups.space.tokens)){const item=element('div','space-item');const label=element('div','space-label');label.append(element('code','',name),element('span','',value+' 逻辑单位'));const rule=element('div','space-rule');rule.setAttribute('aria-hidden','true');const bar=element('span',value===0?'space-zero':'space-bar');if(value!==0)bar.style.width=value*4+'px';rule.append(bar);item.append(label,rule);document.getElementById('space-grid').append(item);}
+for(const [name,value] of Object.entries(groups.typography.tokens)){const row=element('tr','type-row');const label=element('td','');label.append(element('code','',name),element('span','font-family',value.fontFamily+(value.fontWeight?' · '+value.fontWeight:'')));const sampleCell=element('td','');const sample=element('span','type-sample',name.startsWith('fontNumber')?'28.6':'Aa');sample.style.fontSize=value.fontSize+'px';sample.style.lineHeight=value.lineHeight+'px';sample.style.fontWeight=value.fontWeight||'500';sampleCell.append(sample);const metric=element('td','type-values',value.fontSize+' / '+value.lineHeight);metric.append(element('span','','绝对逻辑单位'));row.append(label,sampleCell,metric);document.getElementById('typography-body').append(row);}
+for(const name of ['radius','space','typography'])document.getElementById(name+'-count').textContent=Object.keys(groups[name].tokens).length+'项';
+const power=document.getElementById('demo-power');const brightness=document.getElementById('demo-brightness');function updateDemo(){const on=power.getAttribute('aria-checked')==='true';brightness.disabled=!on;brightness.style.setProperty('--demo-level',brightness.value+'%');brightness.setAttribute('aria-valuetext',brightness.value+'%，仅为合成数值');document.getElementById('demo-output').value=brightness.value+'%';document.getElementById('demo-status').textContent=on?'合成灯光已开启 · 亮度'+brightness.value+'%':'合成灯光已关闭 · 当前保留亮度'+brightness.value+'%';}power.addEventListener('click',()=>{power.setAttribute('aria-checked',String(power.getAttribute('aria-checked')!=='true'));updateDemo();});brightness.addEventListener('input',updateDemo);document.getElementById('demo-reset').addEventListener('click',()=>{power.setAttribute('aria-checked','true');brightness.value='60';updateDemo();});setTheme('light');updateDemo();
+</script>
+</body>
+</html>

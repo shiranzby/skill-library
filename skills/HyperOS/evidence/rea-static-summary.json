@@ -1,0 +1,222 @@
+{
+  "date": "2026-11-02",
+  "reaPackage": "rea-agents@6.8.0",
+  "reaSourceCommit": "93b8b82db70279e40f484114cff9dc1958dc14ee",
+  "node": "24.22.1",
+  "engine": {
+    "name": "jadx-headless-mcp",
+    "version": "0.7.1",
+    "artifact_sha256": "6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75",
+    "source_revision": "5844800a486d2248fa949b74c9896285f5b54de2",
+    "worker_count": 1,
+    "heap_limit_mib": 6144
+  },
+  "artifact": {
+    "classRows": 53641,
+    "versionCode": "110817071",
+    "package": "com.xiaomi.smarthome",
+    "targetSdk": "36",
+    "resourceRows": 12296,
+    "versionName": "11.8.707",
+    "sha256": "60faf083a7f1874423b77d034d2fbd11ff7f97aafeb656f35333dbd5e498ac28",
+    "bytes": 239364085,
+    "minSdk": "24"
+  },
+  "methods": [
+    {
+      "evidenceFile": "rea-method-CardScale-getCardSize.json",
+      "evidenceSha256": "8c17a8eb708f057ee5ee1618b94f0901f5b392d53746da9d077a46b301da9713",
+      "evidenceId": "ev_0cc29fa733c6ed9b9b79904916ddf041370a04d40c2dff3e349d278ff0b18bd1",
+      "operation": "inspect_android_method",
+      "className": "com.xiaomi.smarthome.newui.v10.CardScale",
+      "method": {
+        "name": "getCardSize",
+        "reported_signature": "getCardSize(): int",
+        "overload_index": 0,
+        "is_constructor": false,
+        "dex_descriptor": "()I"
+      },
+      "representation": "java",
+      "bodyStatus": "available",
+      "sourceStatus": "complete",
+      "fellBack": false,
+      "markers": []
+    },
+    {
+      "evidenceFile": "rea-method-CardScale-getMiddleScale.json",
+      "evidenceSha256": "dbb67bbdd783600bfd40ee7b05ff4df7de57b4909ee3e2785848aa8f731c7254",
+      "evidenceId": "ev_7619845e387b7c1d07230b248f277cc6d0b0e63bb6d98f2099c50e47ad2885a0",
+      "operation": "inspect_android_method",
+      "className": "com.xiaomi.smarthome.newui.v10.CardScale",
+      "method": {
+        "name": "getMiddleScale",
+        "reported_signature": "getMiddleScale(): com.xiaomi.smarthome.newui.v10.CardScale",
+        "overload_index": 0,
+        "is_constructor": false,
+        "dex_descriptor": "()Lcom/xiaomi/smarthome/newui/v10/CardScale;"
+      },
+      "representation": "java",
+      "bodyStatus": "available",
+      "sourceStatus": "complete",
+      "fellBack": false,
+      "markers": []
+    },
+    {
+      "evidenceFile": "rea-method-CardScale-getMinScale.json",
+      "evidenceSha256": "5fce37aec39cac598e6e4d3012bfc458b7e12cc4568de9d1ddc2116824ecdf68",
+      "evidenceId": "ev_9d6c712217dd567164d992cb148e834546ca7bf48215f0585406079ce7a0dff9",
+      "operation": "inspect_android_method",
+      "className": "com.xiaomi.smarthome.newui.v10.CardScale",
+      "method": {
+        "name": "getMinScale",
+        "reported_signature": "getMinScale(): com.xiaomi.smarthome.newui.v10.CardScale",
+        "overload_index": 0,
+        "is_constructor": false,
+        "dex_descriptor": "()Lcom/xiaomi/smarthome/newui/v10/CardScale;"
+      },
+      "representation": "java",
+      "bodyStatus": "available",
+      "sourceStatus": "complete",
+      "fellBack": false,
+      "markers": []
+    },
+    {
+      "evidenceFile": "rea-method-CardScaleApi-setCardScale-invokeSuspend.json",
+      "evidenceSha256": "3dd21934b3d59eb816d67e1d679a3e4c6ca333e83797716031b6562aeeb7ae04",
+      "evidenceId": "ev_a2473457a07796a9982266ef177d995d2ffe047897699a2864aca2ee273645ed",
+      "operation": "inspect_android_method",
+      "className": "com.xiaomi.smarthome.support.CardScaleApi$setCardScale$1",
+      "method": {
+        "name": "invokeSuspend",
+        "reported_signature": "invokeSuspend(java.lang.Object): java.lang.Object",
+        "overload_index": 0,
+        "is_constructor": false,
+        "dex_descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "representation": "java",
+      "bodyStatus": "available",
+      "sourceStatus": "complete",
+      "fellBack": false,
+      "markers": []
+    },
+    {
+      "evidenceFile": "rea-method-DeviceMainGridMediumViewHolder-OooO0O0.json",
+      "evidenceSha256": "c5cef75a51db64f417ab8fa8b1b8a85476df80668ffcb42e03a26e387c12274d",
+      "evidenceId": "ev_afd86f3113ad7f9d37d1dee797054415d0991e868bd6060a225181977a24de27",
+      "operation": "inspect_android_method",
+      "className": "com.xiaomi.smarthome.newui.mainpage.DeviceMainGridMediumViewHolder",
+      "method": {
+        "name": "OooO0O0",
+        "reported_signature": "OooO0O0(): int",
+        "overload_index": 0,
+        "is_constructor": false,
+        "dex_descriptor": "()I"
+      },
+      "representation": "java",
+      "bodyStatus": "available",
+      "sourceStatus": "complete",
+      "fellBack": false,
+      "markers": []
+    },
+    {
+      "evidenceFile": "rea-method-DeviceMainGridSmallViewHolder-OooO0O0.json",
+      "evidenceSha256": "330e1b66a0f4252d9dd2a76a401eec6a380e0c9ca7c9d6e3b39415d66716f4ab",
+      "evidenceId": "ev_3d4d0a66839c86859038f31ea2ed677f3833d21565678138f38ece2aa6e1edd2",
+      "operation": "inspect_android_method",
+      "className": "com.xiaomi.smarthome.newui.mainpage.DeviceMainGridSmallViewHolder",
+      "method": {
+        "name": "OooO0O0",
+        "reported_signature": "OooO0O0(): int",
+        "overload_index": 0,
+        "is_constructor": false,
+        "dex_descriptor": "()I"
+      },
+      "representation": "java",
+      "bodyStatus": "available",
+      "sourceStatus": "complete",
+      "fellBack": false,
+      "markers": []
+    },
+    {
+      "evidenceFile": "rea-method-EditOperations-onClickCardScale-menuPop-invokeSuspend.json",
+      "evidenceSha256": "ef1eba9cf3f9f933bb2c5cf400bc91fa5fc87f466af07f8d7a72d7bfe376f7b6",
+      "evidenceId": "ev_d4383a60a005cee29b1dff7b867d8369761f33a2b6a92c113847762a82ac657d",
+      "operation": "inspect_android_method",
+      "className": "com.xiaomi.smarthome.newui.widget.EditOperations$onClickCardScale$5$menuPop$1$1",
+      "method": {
+        "name": "invokeSuspend",
+        "reported_signature": "invokeSuspend(java.lang.Object): java.lang.Object",
+        "overload_index": 0,
+        "is_constructor": false,
+        "dex_descriptor": "(Ljava/lang/Object;)Ljava/lang/Object;"
+      },
+      "representation": "java",
+      "bodyStatus": "available",
+      "sourceStatus": "complete",
+      "fellBack": false,
+      "markers": []
+    },
+    {
+      "evidenceFile": "rea-method-LargeSlideCardItem-initView.json",
+      "evidenceSha256": "2b0c25cc84ba116462a07154a65a6e23f2003f11b032cda31818b732564e4368",
+      "evidenceId": "ev_abbf63b23d3e954f73c3dd3df073ff9c402cd71092b7ddb3408bc7d41f770e3d",
+      "operation": "inspect_android_method",
+      "className": "com.xiaomi.smarthome.newui.mainpage.largenative.LargeSlideCardItem",
+      "method": {
+        "name": "initView",
+        "reported_signature": "initView(com.xiaomi.smarthome.device.api.spec.instance.Spec$SpecItem, com.xiaomi.smarthome.device.api.spec.definitions.data.ConstraintValue): void",
+        "overload_index": 0,
+        "is_constructor": false,
+        "dex_descriptor": "(Lcom/xiaomi/smarthome/device/api/spec/instance/Spec$SpecItem;Lcom/xiaomi/smarthome/device/api/spec/definitions/data/ConstraintValue;)V"
+      },
+      "representation": "java",
+      "bodyStatus": "available",
+      "sourceStatus": "complete",
+      "fellBack": false,
+      "markers": []
+    },
+    {
+      "evidenceFile": "rea-method-LargeSlideCardItem-onUpdateEnable.json",
+      "evidenceSha256": "5ec34fb21ef6a7073f720f86f9e3b67177a788851228c8a9a8f045b3a2204073",
+      "evidenceId": "ev_4d868ff30950a8904d0adf6939bef2fa9afb021ff1f8bce00b285d67637a6d09",
+      "operation": "inspect_android_method",
+      "className": "com.xiaomi.smarthome.newui.mainpage.largenative.LargeSlideCardItem",
+      "method": {
+        "name": "onUpdateEnable",
+        "reported_signature": "onUpdateEnable(com.xiaomi.smarthome.device.api.spec.instance.Spec$SpecItem, java.lang.Object, boolean): void",
+        "overload_index": 0,
+        "is_constructor": false,
+        "dex_descriptor": "(Lcom/xiaomi/smarthome/device/api/spec/instance/Spec$SpecItem;Ljava/lang/Object;Z)V"
+      },
+      "representation": "smali",
+      "bodyStatus": "available",
+      "sourceStatus": "complete",
+      "fellBack": true,
+      "markers": [
+        "java_body_unavailable"
+      ]
+    },
+    {
+      "evidenceFile": "rea-method-SpecSlideCardItem2-initView.json",
+      "evidenceSha256": "20f936b7fe2964af1caad6e2c908a8cc64a643c8a0d4065ba8a273a202bf0e66",
+      "evidenceId": "ev_24ef87b34c9ddfa4411b3ee8140a2e33530a56b6c6a99cf5b75967792799cbf5",
+      "operation": "inspect_android_method",
+      "className": "com.xiaomi.smarthome.newui.card.spec.SpecSlideCardItem2",
+      "method": {
+        "name": "initView",
+        "reported_signature": "initView(com.xiaomi.smarthome.device.api.spec.instance.Spec$SpecItem, com.xiaomi.smarthome.device.api.spec.definitions.data.ConstraintValue): void",
+        "overload_index": 0,
+        "is_constructor": false,
+        "dex_descriptor": "(Lcom/xiaomi/smarthome/device/api/spec/instance/Spec$SpecItem;Lcom/xiaomi/smarthome/device/api/spec/definitions/data/ConstraintValue;)V"
+      },
+      "representation": "java",
+      "bodyStatus": "available",
+      "sourceStatus": "complete",
+      "fellBack": false,
+      "markers": []
+    }
+  ],
+  "runtimeExecution": "not-performed",
+  "signatureVerification": "not-performed",
+  "privatePathsIncluded": false
+}

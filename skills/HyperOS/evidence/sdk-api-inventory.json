@@ -1,0 +1,3673 @@
+{
+  "source": {
+    "apkSha256": "60faf083a7f1874423b77d034d2fbd11ff7f97aafeb656f35333dbd5e498ac28",
+    "bundleSha256": "2e210a8c0bb35039be8f01192d45b1059455fd3c352ffacf8e02a278714c6c72"
+  },
+  "method": "Static call sites only; no request performed; parameterKeys are partial lexical keys, not complete schemas",
+  "callSiteCount": 651,
+  "distinctEndpoints": 117,
+  "calls": [
+    {
+      "module": "miot-sdk/native/index.js",
+      "line": 1151,
+      "callee": "modules.MIOTService.addLog"
+    },
+    {
+      "module": "miot-sdk/native/index.js",
+      "line": 1157,
+      "callee": "modules.MIOTService.addLog"
+    },
+    {
+      "module": "miot-sdk/native/index.js",
+      "line": 1169,
+      "callee": "MIOTRPC.nativeCall"
+    },
+    {
+      "module": "miot-sdk/native/index.js",
+      "line": 1180,
+      "callee": "MIOTRPC.nativeCall"
+    },
+    {
+      "module": "miot-sdk/native/android/index.js",
+      "line": 1411,
+      "callee": "MIOTService.callSmartHomeAPI"
+    },
+    {
+      "module": "miot-sdk/native/ios/index.js",
+      "line": 1540,
+      "callee": "MIOTBluetooth.openOneTimePassword"
+    },
+    {
+      "module": "miot-sdk/native/ios/index.js",
+      "line": 1544,
+      "callee": "MIOTBluetooth.openNewOneTimePassword"
+    },
+    {
+      "module": "miot-sdk/native/ios/index.js",
+      "line": 1565,
+      "callee": "MIOTService.callSmartHomeAPI"
+    },
+    {
+      "module": "miot-sdk/service/scene.js",
+      "line": 2687,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/scene/edit"
+    },
+    {
+      "module": "miot-sdk/service/scene.js",
+      "line": 2712,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/scene/get",
+      "parameterKeys": [
+        "us_id"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/scene.js",
+      "line": 2734,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/scene/start",
+      "parameterKeys": [
+        "us_id"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/scene.js",
+      "line": 2752,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/scene/delete",
+      "parameterKeys": [
+        "us_id"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/scene.js",
+      "line": 2891,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/scene/list"
+    },
+    {
+      "module": "miot-sdk/service/scene.js",
+      "line": 2973,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/scene.js",
+      "line": 2998,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/scene/history"
+    },
+    {
+      "module": "miot-sdk/service/scene.js",
+      "line": 3011,
+      "callee": "_native.default.MIOTService.editSceneRecord"
+    },
+    {
+      "module": "miot-sdk/service/scene.js",
+      "line": 3024,
+      "callee": "_native.default.MIOTService.deleteSceneRecords"
+    },
+    {
+      "module": "miot-sdk/service/scene.js",
+      "line": 3037,
+      "callee": "_native.default.MIOTService.triggerTemplatesForQualifiedDid"
+    },
+    {
+      "module": "miot-sdk/service/scene.js",
+      "line": 3050,
+      "callee": "_native.default.MIOTService.actionTemplatesForQualifiedDid"
+    },
+    {
+      "module": "miot-sdk/service/scene.js",
+      "line": 3063,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/scene/tplv2"
+    },
+    {
+      "module": "miot-sdk/service/scene.js",
+      "line": 3075,
+      "callee": "_native.default.MIOTHost.openIftttAutoPage"
+    },
+    {
+      "module": "miot-sdk/service/scene.js",
+      "line": 3080,
+      "callee": "_native.default.MIOTHost.openIftttAutoPageWithDid"
+    },
+    {
+      "module": "miot-sdk/service/scene.js",
+      "line": 3085,
+      "callee": "_native.default.MIOTHost.openTimerSettingPageWithOptions"
+    },
+    {
+      "module": "miot-sdk/service/scene.js",
+      "line": 3090,
+      "callee": "_native.default.MIOTHost.openTimerSettingPageWithOptionsV2"
+    },
+    {
+      "module": "miot-sdk/service/scene.js",
+      "line": 3095,
+      "callee": "_native.default.MIOTHost.launchCountDownWhenDevice"
+    },
+    {
+      "module": "miot-sdk/service/scene.js",
+      "line": 3101,
+      "callee": "_native.default.MIOTHost.convertDateToCron"
+    },
+    {
+      "module": "miot-sdk/service/scene.js",
+      "line": 3114,
+      "callee": "_native.default.MIOTHost.convertCronToDate"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 3624,
+      "callee": "_native.default.MIOTHost.getSafeAreaInsets"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 3730,
+      "callee": "_native.default.MIOTHost.getPhysicsDimension"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 3745,
+      "callee": "_native.default.MIOTHost.getWindowMode"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 3783,
+      "callee": "_native.default.MIOTHost.getConnectedWifi"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 3794,
+      "callee": "_native.default.MIOTHost.getAppName"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 3802,
+      "callee": "_native.default.MIOTHost.getPhoneScreenInfo"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 3816,
+      "callee": "_native.default.MIOTHost.loadCurrentCountryCode"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 3823,
+      "callee": "_native.default.MIOTHost.loadOperatorsType"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 3837,
+      "callee": "_native.default.MIOTHost.createExecutor"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 3866,
+      "callee": "_native.default.MIOTHost.executeMethod"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 3888,
+      "callee": "_native.default.MIOTHost.removeExecutor"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 3901,
+      "callee": "_native.default.MIOTHost.phoneHasNfc"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 3916,
+      "callee": "_native.default.MIOTHost.connectWifiWithSSID"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 3931,
+      "callee": "_native.default.MIOTHost.bindProcessToNetwork"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 3945,
+      "callee": "_native.default.MIOTHost.pageShouldAdapterSoftKeyboard"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 3957,
+      "callee": "_native.default.MIOTHost.checkPhoneLocationServerIsOpen"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 3978,
+      "callee": "_native.default.MIOTHost.getLocationAuthorizationStatus"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 4028,
+      "callee": "_native.default.MIOTHost.jumpToThirdpartyApplication"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 4065,
+      "callee": "_native.default.MIOTHost.checkAppIsExist"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 4077,
+      "callee": "_native.default.MIOTHost.checkAbilityOfJumpToThirdpartyApplication"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 4085,
+      "callee": "_native.default.MIOTHost.notifyMultikeyStateChanged"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 4089,
+      "callee": "_native.default.MIOTHost.setPadScrollDealStrategy"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 4101,
+      "callee": "_native.default.MIOTService.connectWifi"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 4131,
+      "callee": "_native.default.MIOTHost.copyToClipboard"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 4135,
+      "callee": "_native.default.MIOTHost.feedbackRequestForModelAlgorithm"
+    },
+    {
+      "module": "miot-sdk/Host.js",
+      "line": 4147,
+      "callee": "_native.default.MIOTHost.isSupportAccessoryFind"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4268,
+      "callee": "_native.default.MIOTHost.checkStoreSupportted"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4278,
+      "callee": "_native.default.MIOTHost.getRealWindowSize"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4298,
+      "callee": "_native.default.MIOTHost.openDeleteDevice"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4300,
+      "callee": "_native.default.MIOTHost.openDeleteDeviceWithCustomMessage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4300,
+      "callee": "_native.default.MIOTHost.openDeleteDevice"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4309,
+      "callee": "_native.default.MIOTHost.openDeleteDeviceWithCallback"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4321,
+      "callee": "_native.default.MIOTHost.openShareDevicePage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4328,
+      "callee": "_native.default.MIOTHost.keepScreenNotLock"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4333,
+      "callee": "_native.default.MIOTHost.openRoomManagementPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4338,
+      "callee": "_native.default.MIOTHost.openRoomManagementPageByDid"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4343,
+      "callee": "_native.default.MIOTHost.openVoiceCtrlDeviceAuthPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4348,
+      "callee": "_native.default.MIOTHost.openIftttAutoPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4353,
+      "callee": "_native.default.MIOTHost.openFeedbackInput"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4358,
+      "callee": "_native.default.MIOTHost.openSecuritySetting"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4364,
+      "callee": "_native.default.MIOTHost.openHelpPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4366,
+      "callee": "_native.default.MIOTHost.openFeedback"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4374,
+      "callee": "_native.default.MIOTHost.openShareListBar"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4379,
+      "callee": "_native.default.MIOTHost.openSystemShareWindow"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4384,
+      "callee": "_native.default.MIOTHost.openSystemFileWindow"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4390,
+      "callee": "_native.default.MIOTHost.openConsumesPageWithParams"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4403,
+      "callee": "_native.default.MIOTHost.openConsumesDetailPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4425,
+      "callee": "_native.default.MIOTHost.getDevicesWithModel"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4437,
+      "callee": "_native.default.MIOTHost.openBtGatewayPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4443,
+      "callee": "_native.default.MIOTHost.openBtGatewayPageWithParams"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4591,
+      "callee": "_native.default.MIOTHost.showDeclarationWithConfig"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4699,
+      "callee": "_native.default.MIOTHost.openDeclarationWithConfig"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4715,
+      "callee": "_native.default.MIOTHost.privacyAndProtocolReview"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4735,
+      "callee": "_native.default.MIOTHost.openChangeDeviceName"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4740,
+      "callee": "_native.default.MIOTHost.openAddToDesktopPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4746,
+      "callee": "_native.default.MIOTHost.openCameraMultiViewPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4759,
+      "callee": "_native.default.MIOTHost.openCloseUsedOnMiHomeConfirmDialog"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4779,
+      "callee": "_native.default.MIOTHost.openDeviceUpgradePage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4782,
+      "callee": "_native.default.MIOTHost.openDeviceUpgradePage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4790,
+      "callee": "_native.default.MIOTHost.openDoubleGraftingAuth"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4832,
+      "callee": "_native.default.MIOTHost.showToast"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4857,
+      "callee": "_native.default.MIOTHost.openDeviceUpgradeHistoryPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4866,
+      "callee": "_native.default.MIOTHost.openBleMeshDeviceUpgradePage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4871,
+      "callee": "_native.default.MIOTHost.openBleOtaDeviceUpgradePage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4876,
+      "callee": "_native.default.MIOTHost.openLightGroupUpgradePage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4881,
+      "callee": "_native.default.MIOTHost.openBleGroupUpgradePage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4894,
+      "callee": "_native.default.MIOTHost.openDeviceTimeZoneSettingPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4901,
+      "callee": "_native.default.MIOTHost.openWebPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4917,
+      "callee": "_native.default.MIOTHost.openWeChatMiniProgram"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4922,
+      "callee": "_native.default.MIOTHost.shareWxMiniProgramCardToContact"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4931,
+      "callee": "_native.default.MIOTHost.openDeviceServicePage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4941,
+      "callee": "_native.default.MIOTHost.openNetEaseMusicAuthPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4949,
+      "callee": "_native.default.MIOTHost.openShopPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4960,
+      "callee": "_native.default.MIOTHost.openShopPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4971,
+      "callee": "_native.default.MIOTHost.openProductBaikeWebPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4976,
+      "callee": "_native.default.MIOTHost.openOperationUrl"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 4984,
+      "callee": "_native.default.MIOTHost.openMeshDeviceGroupPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5002,
+      "callee": "_native.default.MIOTHost.openAddDeviceGroupPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5004,
+      "callee": "_native.default.MIOTHost.openAddDeviceGroupPageWithGroupModel"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5007,
+      "callee": "_native.default.MIOTHost.openAddDeviceGroupPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5013,
+      "callee": "_native.default.MIOTHost.openEditDeviceGroupPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5018,
+      "callee": "_native.default.MIOTHost.launchCountDownWhenDevice"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5023,
+      "callee": "_native.default.MIOTHost.openOneTimePassword"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5028,
+      "callee": "_native.default.MIOTHost.openNewOneTimePassword"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5033,
+      "callee": "_native.default.MIOTHost.openTimerSettingPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5038,
+      "callee": "_native.default.MIOTHost.openTimerSettingPageWithCustomIdentifier"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5053,
+      "callee": "_native.default.MIOTHost.openTimerSettingPageWithVariousTypeParams"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5058,
+      "callee": "_native.default.MIOTHost.openTimerSettingPageWithOptions"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5067,
+      "callee": "_native.default.MIOTHost.openPowerMultikeyPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5069,
+      "callee": "_native.default.MIOTHost.openPowerMultikeyPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5072,
+      "callee": "_native.default.MIOTHost.openPowerMultikeyPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5090,
+      "callee": "_native.default.MIOTHost.openPowerMultikeyPageV2"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5102,
+      "callee": "_native.default.MIOTHost.openAddIRController"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5110,
+      "callee": "_native.default.MIOTHost.addOrCopyIR"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5117,
+      "callee": "_native.default.MIOTHost.openDevice"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5152,
+      "callee": "_native.default.MIOTHost.openPluginPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5165,
+      "callee": "_native.default.MIOTHost.openPageWithClassName"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5172,
+      "callee": "_native.default.MIOTHost.openNewMorePage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5179,
+      "callee": "_native.default.MIOTHost.openPhoneBluSettingActivity"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5193,
+      "callee": "_native.default.MIOTHost.openXiaoAiLearnPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5198,
+      "callee": "_native.default.MIOTHost.openMicoWebPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5207,
+      "callee": "_native.default.MIOTHost.showBLESwitchGuide"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5216,
+      "callee": "_native.default.MIOTHost.dismissBLESwitchGuide"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5221,
+      "callee": "_native.default.MIOTHost.openConnectSucceedPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5226,
+      "callee": "_native.default.MIOTHost.openCurtainGroupNamePage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5231,
+      "callee": "_native.default.MIOTHost.openZigbeeConnectDeviceList"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5236,
+      "callee": "_native.default.MIOTHost.openDeviceNetworkInfoPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5241,
+      "callee": "_native.default.MIOTHost.openPhotoLibrarySettingPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5248,
+      "callee": "_native.default.MIOTHost.openMiPayPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5263,
+      "callee": "_native.default.MIOTHost.openPluginRecommendScene"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5269,
+      "callee": "_native.default.MIOTHost.refreshDeviceList"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5283,
+      "callee": "_native.default.MIOTHost.openDeviceSettingPageWithType"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5289,
+      "callee": "_native.default.MIOTHost.openPhoneLocationServerSettingPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5295,
+      "callee": "_native.default.MIOTHost.openResetAndConnectDevicePage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5301,
+      "callee": "_reactNative.NativeModules.MIOTBluetooth.goToWifiConfigStep"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5309,
+      "callee": "_native.default.MIOTHost.openVoiceCtrlDevListPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5411,
+      "callee": "_native.default.MIOTHost.openIOSDocumentFileChoosePage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5437,
+      "callee": "_native.default.MIOTHost.openFileSelectPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5476,
+      "callee": "_native.default.MIOTHost.openDirectorySelectPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5497,
+      "callee": "_native.default.MIOTHost.openNFCWriteDeviceInfoPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5502,
+      "callee": "_native.default.MIOTHost.openNFCWriteDeviceInfoPage_debugonly"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5509,
+      "callee": "_native.default.MIOTHost.openCommonDeviceSettingPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5515,
+      "callee": "_native.default.MIOTHost.getFreqCameraNeedShowRedPoint"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5527,
+      "callee": "_native.default.MIOTHost.clearFreqCameraNeedShowRedPoint"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5534,
+      "callee": "_native.default.MIOTHost.openGenerateCrontabStringPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5546,
+      "callee": "_native.default.MIOTHost.openFirmWareAutoOTAPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5553,
+      "callee": "_native.default.MIOTHost.goCustomPlugin"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5560,
+      "callee": "_native.default.MIOTHost.getNavigationBarHeight"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5578,
+      "callee": "_native.default.MIOTHost.openVirtualGroupInitPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5583,
+      "callee": "_native.default.MIOTHost.openDeviceOfflineAlert"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5588,
+      "callee": "_native.default.MIOTHost.setLockPluginInactivityMonitorEnabled"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5593,
+      "callee": "_native.default.MIOTHost.openRemoteControlDialog"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5600,
+      "callee": "_native.default.MIOTHost.openAssociatePage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5606,
+      "callee": "_native.default.MIOTHost.openChangeDeviceIconDialog"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5621,
+      "callee": "_native.default.MIOTHost.openNFCWritePageForConnectTV"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5628,
+      "callee": "_native.default.MIOTHost.openWifiChoosePage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5640,
+      "callee": "_native.default.MIOTHost.openConfigRouterSubPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5645,
+      "callee": "_native.default.MIOTHost.openSelectLocationMapDialog"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5651,
+      "callee": "_native.default.MIOTHost.openPickLivePhotoPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5665,
+      "callee": "_native.default.MIOTHost.openDeviceHubGatewayPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5670,
+      "callee": "_native.default.MIOTHost.openDeviceCallSettingPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5675,
+      "callee": "_native.default.MIOTHost.openDeviceCallSettingPageWithExtra"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5682,
+      "callee": "_native.default.MIOTHost.clickJumpByTempelateID"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5696,
+      "callee": "_native.default.MIOTHost.openMatterConnectPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5703,
+      "callee": "_native.default.MIOTHost.backToPluginPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5708,
+      "callee": "_native.default.MIOTHost.openFamilyManagerPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5713,
+      "callee": "_native.default.MIOTHost.openFamilyAlbumPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5718,
+      "callee": "_native.default.MIOTHost.requestWxDeviceVoIP"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5723,
+      "callee": "_native.default.MIOTHost.shareWxDeviceVoIP"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5728,
+      "callee": "_native.default.MIOTHost.shareWxForInviteFriends"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5740,
+      "callee": "_native.default.MIOTHost.openWeChatMinProgramForBindOrSubscribe"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5745,
+      "callee": "_native.default.MIOTHost.locateWxDevice"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5750,
+      "callee": "_native.default.MIOTHost.openVoicePrintPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5756,
+      "callee": "_native.default.MIOTHost.openIrDeviceManagerPage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5763,
+      "callee": "_native.default.MIOTHost.openAddIrDevicePage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5770,
+      "callee": "_native.default.MIOTHost.openIrDevicePage"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5776,
+      "callee": "_native.default.MIOTHost.openCarMiHomeManager"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5781,
+      "callee": "_native.default.MIOTHost.openDeviceRoamingManager"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5786,
+      "callee": "_native.default.MIOTHost.fillAutomationConfig"
+    },
+    {
+      "module": "miot-sdk/host/ui.js",
+      "line": 5791,
+      "callee": "_native.default.MIOTHost.openAutomationDetail"
+    },
+    {
+      "module": "miot-sdk/host/locale.js",
+      "line": 5941,
+      "callee": "_native.default.MIOTHost.getLocation"
+    },
+    {
+      "module": "miot-sdk/host/locale.js",
+      "line": 5966,
+      "callee": "_native.default.MIOTHost.getSystemTimezoneNameWithCallback"
+    },
+    {
+      "module": "miot-sdk/host/locale.js",
+      "line": 5980,
+      "callee": "_native.default.MIOTHost.getSystemTimeZoneOffset"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6256,
+      "callee": "_native.default.MIOTFile.readFileListFrom"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6269,
+      "callee": "_native.default.MIOTFile.isFileExists"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6282,
+      "callee": "_native.default.MIOTFile.readFile"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6295,
+      "callee": "_native.default.MIOTFile.readFileToHexString"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6308,
+      "callee": "_native.default.MIOTFile.readFileToBase64"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6321,
+      "callee": "_native.default.MIOTFile.readFileSegmentToBase64"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6341,
+      "callee": "_native.default.MIOTFile.writeFile"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6355,
+      "callee": "_native.default.MIOTFile.saveFileToNotesAppOnMIUI"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6374,
+      "callee": "_native.default.MIOTFile.writeFileThroughBase64"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6387,
+      "callee": "_native.default.MIOTFile.appendFile"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6400,
+      "callee": "_native.default.MIOTFile.appendFileThroughBase64"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6413,
+      "callee": "_native.default.MIOTFile.deleteFile"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6431,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/home/genpresignedurl"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6449,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/home/genpresignedurl_v3"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6467,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/home/genfilepresignedurl"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6480,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/home/getfileurl",
+      "parameterKeys": [
+        "obj_name"
+      ]
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6495,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/home/getfileurl_v3",
+      "parameterKeys": [
+        "obj_name"
+      ]
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6510,
+      "callee": "_native.default.MIOTFile.uploadFile"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6523,
+      "callee": "_native.default.MIOTFile.uploadFileToFDS"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6539,
+      "callee": "_native.default.MIOTFile.downloadFileWithParams"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6549,
+      "callee": "_native.default.MIOTFile.downloadFile"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6568,
+      "callee": "_native.default.MIOTHost.registerFontEnable"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6577,
+      "callee": "_native.default.MIOTHost.registerFontEnable"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6592,
+      "callee": "_native.default.MIOTFile.downloadFontFile"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6606,
+      "callee": "_native.default.MIOTFile.readFontFileList"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6627,
+      "callee": "_native.default.MIOTFile.deleteFontFile"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6640,
+      "callee": "_native.default.MIOTFile.cancelDownloadFile"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6653,
+      "callee": "_native.default.MIOTFile.dataLengthOfBase64Data"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6662,
+      "callee": "_native.default.MIOTFile.subBase64DataOfBase64Data"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6676,
+      "callee": "_native.default.MIOTFile.unzipFile"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6689,
+      "callee": "_native.default.MIOTFile.ungzipFileToString"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6702,
+      "callee": "_native.default.MIOTFile.ungzFile"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6715,
+      "callee": "_native.default.MIOTFile.ungzYunMiFile"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6728,
+      "callee": "_native.default.MIOTFile.saveImageToPhotosAlbum"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6741,
+      "callee": "_native.default.MIOTFile.saveFileToPhotosAlbum"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6754,
+      "callee": "_native.default.MIOTFile.generateImageWithWatermarkParams"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6786,
+      "callee": "_native.default.MIOTFile.saveImageToPhotosDidAlbum"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6817,
+      "callee": "_native.default.MIOTFile.saveImageToPhotosDidAlbum"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6848,
+      "callee": "_native.default.MIOTFile.saveVideoToPhotosDidAlbum"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6879,
+      "callee": "_native.default.MIOTFile.saveVideoToPhotosDidAlbum"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6903,
+      "callee": "_native.default.MIOTFile.mergeVideos"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6935,
+      "callee": "_native.default.MIOTFile.mergeVideosUseHarewareAccelerate"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 6969,
+      "callee": "_native.default.MIOTFile.mergeVideosUseHarewareAccelerateV2"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7001,
+      "callee": "_native.default.MIOTFile.mergeVideosWithFFmpeg"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7025,
+      "callee": "_native.default.MIOTFile.mergeImages"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7051,
+      "callee": "_native.default.MIOTFile.mergeVideosV2"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7076,
+      "callee": "_native.default.MIOTFile.mergeImagesV2"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7107,
+      "callee": "_native.default.MIOTFile.fetchLocalVideoFilePathFromDidAlbumByUrl"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7120,
+      "callee": "_native.default.MIOTFile.getWatermarkInfoFromAssetWithUrl"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7151,
+      "callee": "_native.default.MIOTFile.getAllSourceFromPhotosDidAlbum"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7165,
+      "callee": "_native.default.MIOTFile.getAlbums"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7184,
+      "callee": "_native.default.MIOTFile.getAlbums"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7219,
+      "callee": "_native.default.MIOTFile.getAssets"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7238,
+      "callee": "_native.default.MIOTFile.getAssets"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7262,
+      "callee": "_native.default.MIOTFile.deleteAssetsFromAlbumByUrls"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7275,
+      "callee": "_native.default.MIOTFile.screenShot"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7288,
+      "callee": "_native.default.MIOTFile.screenShotInRect"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7306,
+      "callee": "_native.default.MIOTFile.longScreenShot"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7319,
+      "callee": "_native.default.MIOTFile.amapScreenShot"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7332,
+      "callee": "_native.default.MIOTFile.getRGBAValueFromImageAtPath"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7345,
+      "callee": "_native.default.MIOTFile.mkdir"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7366,
+      "callee": "_native.default.MIOTFile.queryFile"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7381,
+      "callee": "_native.default.MIOTFile.writePdfFile"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7394,
+      "callee": "_native.default.MIOTFile.pdfToImage"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7407,
+      "callee": "_native.default.MIOTFile.readPdfMetaData"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7420,
+      "callee": "_native.default.MIOTFile.copyFile"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7433,
+      "callee": "_native.default.MIOTFile.getStorageInfo"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7446,
+      "callee": "_native.default.MIOTFile.readFolderSize"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7459,
+      "callee": "_native.default.MIOTFile.cropImage"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7472,
+      "callee": "_native.default.MIOTFile.readFileInfo"
+    },
+    {
+      "module": "miot-sdk/host/file.js",
+      "line": 7485,
+      "callee": "_native.default.MIOTFile.generateQRCodeAndSave"
+    },
+    {
+      "module": "miot-sdk/host/storage.js",
+      "line": 7547,
+      "callee": "_native.default.MIOTHost.loadInfoCallback"
+    },
+    {
+      "module": "miot-sdk/host/storage.js",
+      "line": 7578,
+      "callee": "_native.default.MIOTHost.saveInfo"
+    },
+    {
+      "module": "miot-sdk/host/crypto.js",
+      "line": 8151,
+      "callee": "_native.default.MIOTHost.generateECCCryptoObjectWithCurveType"
+    },
+    {
+      "module": "miot-sdk/host/crypto.js",
+      "line": 8180,
+      "callee": "_native.default.MIOTHost.sharedSecretFromCryptoObject"
+    },
+    {
+      "module": "miot-sdk/host/crypto.js",
+      "line": 8210,
+      "callee": "_native.default.MIOTHost.encodeMD5"
+    },
+    {
+      "module": "miot-sdk/host/crypto.js",
+      "line": 8228,
+      "callee": "_native.default.MIOTHost.encodeBase64"
+    },
+    {
+      "module": "miot-sdk/host/crypto.js",
+      "line": 8246,
+      "callee": "_native.default.MIOTHost.decodeBase64"
+    },
+    {
+      "module": "miot-sdk/host/crypto.js",
+      "line": 8264,
+      "callee": "_native.default.MIOTHost.encodeSHA1"
+    },
+    {
+      "module": "miot-sdk/host/crypto.js",
+      "line": 8282,
+      "callee": "_native.default.MIOTHost.encodeSHA2"
+    },
+    {
+      "module": "miot-sdk/host/crypto.js",
+      "line": 8305,
+      "callee": "_native.default.MIOTHost.colorsToImageBase64"
+    },
+    {
+      "module": "miot-sdk/host/crypto.js",
+      "line": 8323,
+      "callee": "_native.default.MIOTHost.pointsToImageBase64"
+    },
+    {
+      "module": "miot-sdk/host/crypto.js",
+      "line": 8341,
+      "callee": "_native.default.MIOTHost.pointsScaleToImageBase64"
+    },
+    {
+      "module": "miot-sdk/host/crypto.js",
+      "line": 8358,
+      "callee": "_native.default.MIOTHost.pointsScaleToImageBase64V2"
+    },
+    {
+      "module": "miot-sdk/host/crypto.js",
+      "line": 8371,
+      "callee": "_native.default.MIOTHost.zhuimiRobotTracesToImageBase64"
+    },
+    {
+      "module": "miot-sdk/host/crypto.js",
+      "line": 8384,
+      "callee": "_native.default.MIOTHost.zhuimiRobotTracesToImageBase64V2"
+    },
+    {
+      "module": "miot-sdk/host/crypto.js",
+      "line": 8400,
+      "callee": "_native.default.MIOTFile.createMediaWithPoints"
+    },
+    {
+      "module": "miot-sdk/host/crypto.js",
+      "line": 8413,
+      "callee": "_native.default.MIOTHost.ijaiBeautifyMap"
+    },
+    {
+      "module": "miot-sdk/Package.js",
+      "line": 8662,
+      "callee": "_native.default.MIOTService.addLog"
+    },
+    {
+      "module": "miot-sdk/Package.js",
+      "line": 8685,
+      "callee": "_native.default.MIOTService.addLog"
+    },
+    {
+      "module": "miot-sdk/Package.js",
+      "line": 9296,
+      "callee": "_native.default.MIOTHost.closeCurrentPage",
+      "parameterKeys": [
+        "animated"
+      ]
+    },
+    {
+      "module": "miot-sdk/Package.js",
+      "line": 9366,
+      "callee": "_native.default.MIOTHost.closeCurrentPage",
+      "parameterKeys": [
+        "animated"
+      ]
+    },
+    {
+      "module": "miot-sdk/Package.js",
+      "line": 9587,
+      "callee": "_native.default.MIOTHost.closeCurrentPage"
+    },
+    {
+      "module": "miot-sdk/Service.js",
+      "line": 10126,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/Service.js",
+      "line": 10134,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/Service.js",
+      "line": 10149,
+      "callee": "_native.default.MIOTService.callSmartHomeCameraAPI"
+    },
+    {
+      "module": "miot-sdk/Service.js",
+      "line": 10168,
+      "callee": "_native.default.MIOTService.callSmartHomeCameraAPIWithStringParam"
+    },
+    {
+      "module": "miot-sdk/Service.js",
+      "line": 10230,
+      "callee": "_native.default.MIOTService.getServerName"
+    },
+    {
+      "module": "miot-sdk/Service.js",
+      "line": 10241,
+      "callee": "_native.default.MIOTHost.getCurrentCountryInfoCallback"
+    },
+    {
+      "module": "miot-sdk/Service.js",
+      "line": 10263,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/device/get_utc_time",
+      "parameterKeys": []
+    },
+    {
+      "module": "miot-sdk/Service.js",
+      "line": 10275,
+      "callee": "_native.default.MIOTService.getServiceTokenWithSid"
+    },
+    {
+      "module": "miot-sdk/Service.js",
+      "line": 10286,
+      "callee": "_native.default.MIOTHost.getServiceTokenWithSid"
+    },
+    {
+      "module": "miot-sdk/Service.js",
+      "line": 10297,
+      "callee": "_native.default.MIOTService.revokePrivacyLicense"
+    },
+    {
+      "module": "miot-sdk/Service.js",
+      "line": 10308,
+      "callee": "_native.default.MIOTService.deleteDevice"
+    },
+    {
+      "module": "miot-sdk/Service.js",
+      "line": 10323,
+      "callee": "_native.default.MIOTHost.applyForDeviceIDAndToken"
+    },
+    {
+      "module": "miot-sdk/Service.js",
+      "line": 10338,
+      "callee": "_native.default.MIOTService.callSpecificAPI"
+    },
+    {
+      "module": "miot-sdk/Service.js",
+      "line": 10349,
+      "callee": "_native.default.MIOTService.callSmartChatAPI"
+    },
+    {
+      "module": "miot-sdk/Service.js",
+      "line": 10361,
+      "callee": "_native.default.MIOTService.openSSE"
+    },
+    {
+      "module": "miot-sdk/Service.js",
+      "line": 10372,
+      "callee": "_native.default.MIOTService.cancelSSE"
+    },
+    {
+      "module": "miot-sdk/Service.js",
+      "line": 10380,
+      "callee": "_native.default.MIOTService.fetchMultilingualResources"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 10800,
+      "callee": "_native.default.MIOTService.loadAccountInfo"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 10820,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/home/profiles",
+      "parameterKeys": [
+        "uids"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 10835,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 10847,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "parameterKeys": [
+        "did"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 10862,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/home/checkversion",
+      "parameterKeys": [
+        "did",
+        "pid"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 10904,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/plugin/get_protocol"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 10917,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11002,
+      "callee": "_native.default.MIOTHost.getAvailableFirmwareForDids"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11007,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/home/multi_checkversion",
+      "parameterKeys": [
+        "dids"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11016,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/home/latest_version",
+      "parameterKeys": [
+        "model"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11031,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/device/latest_ver",
+      "parameterKeys": [
+        "did"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11059,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/device/multi_check_device_version",
+      "parameterKeys": [
+        "app_level",
+        "platform",
+        "check_reqs"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11125,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/device/check_device_version_v2"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11187,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/home/devupgrade"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11232,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/device/get_auto_upgrade_config"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11277,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/device/get_firmware_history"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11303,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/device/multi_check_device_version",
+      "parameterKeys": [
+        "app_level",
+        "platform",
+        "check_reqs"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11363,
+      "callee": "_native.default.MIOTService.addLog"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11387,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/device/event",
+      "parameterKeys": [
+        "did",
+        "datas"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11403,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/device/set_extra_data"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11416,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/device/range_get_extra_data"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11429,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/device/del_extra_data"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11442,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/device/get_extra_data",
+      "parameterKeys": [
+        "did",
+        "keys"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11458,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/user/statistics"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11476,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "parameterKeys": [
+        "did"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11491,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/api/aivs"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11504,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/device/getsetting"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11517,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/device/getsettingv2"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11530,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/device/setsetting"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11543,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/device/delsetting"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11556,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11569,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11582,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/user/get_user_device_data"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11595,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11608,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/user/get_user_device_log"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11621,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11634,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11647,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11660,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11673,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/home/getmapfileurl"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11686,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/home/getrobomapurl"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11699,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11720,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/home/device_list"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11740,
+      "callee": "_native.default.MIOTRPC.nativeCall"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11753,
+      "callee": "_native.default.MIOTRPC.nativeCall"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11766,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/home/getcountry"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11779,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/device/blelockbindinfo"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11797,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/device/batch_set_props"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11810,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/device/set_props"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11823,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/device/batchdevicedatas"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11836,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/device/getThirdConfig"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11849,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/third/synccall"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11864,
+      "callee": "_native.default.MIOTRPC.nativeCall"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11894,
+      "callee": "_native.default.MIOTRPC.nativeCall"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11950,
+      "callee": "_native.default.MIOTHost.getMiWatchConfigWithCallback"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11963,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "parameterKeys": [
+        "did"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11978,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/home/get_interim_file_url"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 11991,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/home/getfileurl"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12004,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/user/getuserdevicedatatab"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12017,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/home/range_get_open_config"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12030,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/nfckey/bind_nfc_card"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12043,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/nfckey/get_nfc_card"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12056,
+      "callee": "_native.default.MIOTRPC.nativeCall"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12069,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/scene/idfy_get"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12082,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/scene/idfy_edit"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12095,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/home/range_get_open_config"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12108,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/user/create_member",
+      "parameterKeys": [
+        "type",
+        "info"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12124,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/user/update_member",
+      "parameterKeys": [
+        "type",
+        "member_id",
+        "info"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12141,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/user/remove_member",
+      "parameterKeys": [
+        "type",
+        "member_id"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12157,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/user/get_member",
+      "parameterKeys": [
+        "type"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12172,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12185,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12198,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/user/get_device_data_raw"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12211,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/nfckey/create_se_session"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12224,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/nfckey/replace_se_isdkey"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12237,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/nfckey/reset_lock_primarykey"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12250,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/nfckey/handle_se_response"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12263,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/device/bledevice_info"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12275,
+      "callee": "_native.default.MIOTService.reportEvent"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12282,
+      "callee": "_native.default.MIOTService.addStat"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12289,
+      "callee": "_native.default.MIOTService.reportMJFStatLog"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12295,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/device/deviceinfo",
+      "parameterKeys": [
+        "get_sub_relation",
+        "dids"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12321,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/groupv2/create",
+      "parameterKeys": [
+        "name",
+        "member_dids",
+        "member_tags"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12338,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/groupv2/query_status",
+      "parameterKeys": [
+        "group_did"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12353,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/groupv2/query_tags",
+      "parameterKeys": [
+        "group_did"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12368,
+      "callee": "_native.default.MIOTService.getVirtualDeviceCombineStatus"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12381,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/user/set_common_config"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12394,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/user/get_common_config"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12408,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/device/multi_check_device_version",
+      "parameterKeys": []
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12423,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/device/auto_upgrade_list",
+      "parameterKeys": [
+        "dids"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12471,
+      "callee": "_native.default.MIOTHost.openFirmwareAutoUpgradeSwitch"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12483,
+      "callee": "_native.default.MIOTService.setHomepageSettings"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12489,
+      "callee": "_native.default.MIOTService.getHomepageSettings"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12506,
+      "callee": "_native.default.MIOTService.getCustomPluginInfo"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12519,
+      "callee": "_native.default.MIOTService.getTvList"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12538,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/user/get_privacy_changes"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12550,
+      "callee": "_native.default.MIOTService.setSTDGuideSettings"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12556,
+      "callee": "_native.default.MIOTService.getSTDGuideSettings"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12569,
+      "callee": "_native.default.MIOTService.requestAuthForAlexaVoiceService"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12591,
+      "callee": "_native.default.MIOTService.getHomeList"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12610,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12627,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12642,
+      "callee": "_native.default.MIOTDevice.currentDevice.model.startsWith"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12654,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/home/standard_consumable_items",
+      "parameterKeys": [
+        "dids"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12668,
+      "callee": "_native.default.MIOTService.activeABTestByPath"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12674,
+      "callee": "_native.default.MIOTService.getABTestConfigByPath"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12687,
+      "callee": "_native.default.MIOTService.getABTestConfigByDidAndPath"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12700,
+      "callee": "_native.default.MIOTService.getDeviceIcon"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12712,
+      "callee": "_native.default.MIOTService.updatePluginPageRef"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12717,
+      "callee": "_native.default.MIOTService.reportEventRefChannel"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12728,
+      "callee": "_native.default.MIOTService.recordEvent"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12734,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/product/get_brand_details",
+      "parameterKeys": [
+        "brand_ids"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12749,
+      "callee": "_native.default.MIOTService.queryCloudStatus"
+    },
+    {
+      "module": "miot-sdk/service/smarthome.js",
+      "line": 12762,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "parameterKeys": [
+        "model"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/security.js",
+      "line": 12840,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/security.js",
+      "line": 12847,
+      "callee": "_native.default.MIOTRPC.nativeCall"
+    },
+    {
+      "module": "miot-sdk/service/security.js",
+      "line": 13013,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/home/profile",
+      "parameterKeys": [
+        "id"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/security.js",
+      "line": 13058,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/device/blelockbindinfo",
+      "parameterKeys": [
+        "did"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/storage.js",
+      "line": 13126,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "parameterKeys": [
+        "component_id",
+        "keys"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/storage.js",
+      "line": 13146,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "parameterKeys": [
+        "model",
+        "keys"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/storage.js",
+      "line": 13174,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/storage.js",
+      "line": 13192,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/storage.js",
+      "line": 13211,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/storage.js",
+      "line": 13228,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "parameterKeys": [
+        "model",
+        "keys"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/storage.js",
+      "line": 13246,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "parameterKeys": [
+        "model",
+        "keys"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/storage.js",
+      "line": 13409,
+      "callee": "_native.default.MIOTService.callMiCloudAPI"
+    },
+    {
+      "module": "miot-sdk/service/storage.js",
+      "line": 13484,
+      "callee": "_native.default.MIOTFile.readFileInfo"
+    },
+    {
+      "module": "miot-sdk/service/storage.js",
+      "line": 13508,
+      "callee": "_native.default.MIOTFile.readFileInfo"
+    },
+    {
+      "module": "miot-sdk/service/storage.js",
+      "line": 13548,
+      "callee": "_native.default.MIOTFile.uploadFileToMiCloud",
+      "parameterKeys": [
+        "uploadUrl",
+        "method",
+        "headers",
+        "file"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/storage.js",
+      "line": 13616,
+      "callee": "_native.default.MIOTFile.deleteFile"
+    },
+    {
+      "module": "miot-sdk/service/storage.js",
+      "line": 13655,
+      "callee": "_native.default.MIOTFile.downloadFile"
+    },
+    {
+      "module": "miot-sdk/service/storage.js",
+      "line": 13664,
+      "callee": "_native.default.MIOTFile.mergeFiles"
+    },
+    {
+      "module": "miot-sdk/service/spec.js",
+      "line": 21867,
+      "callee": "_native.default.MIOTService.addLog"
+    },
+    {
+      "module": "miot-sdk/service/spec.js",
+      "line": 21994,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/miotspec/prop/get",
+      "parameterKeys": [
+        "params",
+        "datasource"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/spec.js",
+      "line": 22013,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/miotspec/prop/set",
+      "parameterKeys": [
+        "params"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/spec.js",
+      "line": 22032,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/miotspec/action",
+      "parameterKeys": [
+        "params"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/spec.js",
+      "line": 22047,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/miotspec/prop_changed"
+    },
+    {
+      "module": "miot-sdk/service/spec.js",
+      "line": 22060,
+      "callee": "_native.default.MIOTSpec.getSpecString"
+    },
+    {
+      "module": "miot-sdk/service/spec.js",
+      "line": 22073,
+      "callee": "_native.default.MIOTSpec.getCurrentSpecValueWithDid"
+    },
+    {
+      "module": "miot-sdk/service/spec.js",
+      "line": 22080,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/miotspec-v3/get_property_report_config",
+      "parameterKeys": [
+        "params",
+        "version"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/spec.js",
+      "line": 22257,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/miotspec-v3/set_property_report_config",
+      "parameterKeys": [
+        "params",
+        "version"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22502,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/irdevice/controllers"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22515,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/ircode/categories"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22528,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/ircode/area/area_id"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22541,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/ircode/area/lineups"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22554,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/ircode/area/province/cities"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22567,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/ircode/area/provinces/china"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22580,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/ircode/area/city/areas"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22593,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/ircode/iptv/brands"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22606,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/ircode/category/brands"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22619,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/irdevice/controller/add"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22632,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/irdevice/controller/keys/set"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22645,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/irdevice/send_key"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22658,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/irdevice/controller/del"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22671,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/irdevice/controller/update"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22684,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/irdevice/controller/keys"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22697,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/irdevice/controller/key/update"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22710,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/irdevice/controller/key/del"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22723,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/irdevice/controller/key/click"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22736,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/ircode/controller/functions"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22749,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/ircode/controller/keys"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22762,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/irdevice/controller/info"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22775,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/ircode/brand"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22789,
+      "callee": "_native.default.MIOTHost.canOpenIrController"
+    },
+    {
+      "module": "miot-sdk/service/ircontroller.js",
+      "line": 22800,
+      "callee": "_native.default.MIOTHost.getIrDeviceList"
+    },
+    {
+      "module": "miot-sdk/ui/CommonSetting/CommonSetting.js",
+      "line": 24702,
+      "callee": "_Service.default.callSmartHomeAPI",
+      "endpoint": "/v2/home/device_support_split",
+      "parameterKeys": [
+        "dids"
+      ]
+    },
+    {
+      "module": "miot-sdk/ui/CommonSetting/CommonSetting.js",
+      "line": 25079,
+      "callee": "_Service.default.callSmartHomeAPI",
+      "endpoint": "/v2/home/device_split_merge",
+      "parameterKeys": [
+        "did",
+        "pattern"
+      ]
+    },
+    {
+      "module": "miot-sdk/device/gateway.js",
+      "line": 43283,
+      "callee": "_native.default.MIOTDevice.loadSubDevices"
+    },
+    {
+      "module": "miot-sdk/device/gateway.js",
+      "line": 43299,
+      "callee": "_native.default.MIOTDevice.loadSubDevices"
+    },
+    {
+      "module": "miot-sdk/device/gateway.js",
+      "line": 43326,
+      "callee": "_native.default.MIOTDevice.getLinkedBTDevices"
+    },
+    {
+      "module": "miot-sdk/utils/sizes.js",
+      "line": 46513,
+      "callee": "_native.default.MIOTHost.getPhoneScreenInfo"
+    },
+    {
+      "module": "miot-sdk/utils/protocol-helper.js",
+      "line": 52521,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/plugin/fetch_plugin",
+      "parameterKeys": [
+        "latest_req"
+      ]
+    },
+    {
+      "module": "miot-sdk/utils/protocol-helper.js",
+      "line": 52933,
+      "callee": "_native.default.MIOTHost.showDeclarationWithConfig"
+    },
+    {
+      "module": "miot-sdk/service/Account.js",
+      "line": 54938,
+      "callee": "_native.default.MIOTService.loadAccountInfo"
+    },
+    {
+      "module": "miot-sdk/service/Account.js",
+      "line": 54960,
+      "callee": "_native.default.MIOTService.loadAccountInfo"
+    },
+    {
+      "module": "miot-sdk/service/Account.js",
+      "line": 54982,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/home/profiles",
+      "parameterKeys": [
+        "uids"
+      ]
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55119,
+      "callee": "_native.default.MIOTBluetooth.checkBluetoothPermission"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55162,
+      "callee": "_native.default.MIOTBluetooth.isBluetoothOpen"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55168,
+      "callee": "_native.default.MIOTBluetooth.getBluetoothStateCallback"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55191,
+      "callee": "_native.default.MIOTBluetooth.startLeScan"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55194,
+      "callee": "_native.default.MIOTBluetooth.startLeScan"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55197,
+      "callee": "_native.default.MIOTBluetooth.startLeScan"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55201,
+      "callee": "_native.default.MIOTBluetooth.stopScan"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55210,
+      "callee": "_native.default.MIOTBluetooth.retrievePeripheralsWithIdentifiers"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55229,
+      "callee": "_native.default.MIOTBluetooth.retrievePeripheralsWithServices"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55253,
+      "callee": "_native.default.MIOTBluetooth.openBluetooth"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55259,
+      "callee": "_native.default.MIOTBluetooth.isBleGatewayConnected"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55263,
+      "callee": "_native.default.MIOTHost.isBtGateWaySubDeviceWithMac"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55282,
+      "callee": "_native.default.MIOTBluetooth.isBleOrMeshGatewayConnected"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55303,
+      "callee": "_native.default.MIOTHost.getBtGateWaySubDeviceRSSIWithMac"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55314,
+      "callee": "_native.default.MIOTBluetooth.bindDevice"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55319,
+      "callee": "_native.default.MIOTBluetooth.unBindDevice"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55325,
+      "callee": "_native.default.MIOTBluetooth.setAlertConfigs"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55336,
+      "callee": "_native.default.MIOTBluetooth.isBluetoothHalfOpen"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55345,
+      "callee": "_native.default.MIOTBluetooth.createBond"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55349,
+      "callee": "_native.default.MIOTBluetooth.removeBond"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55351,
+      "callee": "_native.default.MIOTBluetooth.disconnectDeviceWithDelay"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55356,
+      "callee": "_native.default.MIOTBluetooth.checkLockSecureRisk"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55366,
+      "callee": "_native.default.MIOTBluetooth.checkShareCodeStatus"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55377,
+      "callee": "_native.default.MIOTBluetooth.gotoShareCodeVerifyPage"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55388,
+      "callee": "_native.default.MIOTBluetooth.verifyLockPassword"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55398,
+      "callee": "_native.default.MIOTBluetooth.verifyLockOOB"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55408,
+      "callee": "_native.default.MIOTBluetooth.changeLockPassword"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55418,
+      "callee": "_native.default.MIOTBluetooth.rollbackLockPassword"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55425,
+      "callee": "_native.default.MIOTBluetooth.encryptLockMessage"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55435,
+      "callee": "_native.default.MIOTBluetooth.createDigitalKey"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55440,
+      "callee": "_native.default.MIOTBluetooth.showUWBUserAgreement"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/index.js",
+      "line": 55445,
+      "callee": "_native.default.MIOTBluetooth.getUWBUserAgreementStatus"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/BluetoothDevice.js",
+      "line": 55555,
+      "callee": "_native.default.MIOTService.addLog"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/BluetoothDevice.js",
+      "line": 55756,
+      "callee": "_native.default.MIOTBluetooth.connect"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/BluetoothDevice.js",
+      "line": 55768,
+      "callee": "_native.default.MIOTBluetooth.readRSSI"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/BluetoothDevice.js",
+      "line": 55792,
+      "callee": "_native.default.MIOTBluetooth.disconnectDeviceWithDelay"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/BluetoothDevice.js",
+      "line": 55802,
+      "callee": "_native.default.MIOTBluetooth.maximumWriteValueLengthForType"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/BluetoothDevice.js",
+      "line": 55824,
+      "callee": "_native.default.MIOTBluetooth.readReliableMTU"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/BluetoothDevice.js",
+      "line": 55875,
+      "callee": "_native.default.MIOTDevice.getVersion"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/BluetoothDevice.js",
+      "line": 55885,
+      "callee": "_native.default.MIOTBluetooth.readHexStringWithCallback"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/BluetoothDevice.js",
+      "line": 55900,
+      "callee": "_native.default.MIOTBluetooth.getVersion"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/BluetoothDevice.js",
+      "line": 56035,
+      "callee": "_native.default.MIOTBluetooth.discoverServices"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/CoreBluetooth.js",
+      "line": 56558,
+      "callee": "_native.default.MIOTBluetooth.readHexStringWithCallback"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/CoreBluetooth.js",
+      "line": 56582,
+      "callee": "_native.default.MIOTBluetooth.writeHexStringWithCallback"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/CoreBluetooth.js",
+      "line": 56606,
+      "callee": "_native.default.MIOTBluetooth.writeHexStringWithCallback"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/CoreBluetooth.js",
+      "line": 56631,
+      "callee": "_native.default.MIOTBluetooth.setNotifyWithCallback"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/CoreBluetooth.js",
+      "line": 56635,
+      "callee": "_native.default.MIOTBluetooth.setIndicationWithCallback"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/CoreBluetooth.js",
+      "line": 56654,
+      "callee": "_native.default.MIOTBluetooth.setNotifyWithCallback"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/CoreBluetooth.js",
+      "line": 56712,
+      "callee": "_native.default.MIOTBluetooth.discoverCharacteristics"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 57618,
+      "callee": "_native.default.MIOTDevice.getFreqFlag"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 57631,
+      "callee": "_native.default.MIOTDevice.getFreqCameraFlag"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 57644,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "parameterKeys": [
+        "devList"
+      ]
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 57673,
+      "callee": "_native.default.MIOTDevice.loadSubDevices"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 57696,
+      "callee": "_native.default.MIOTDevice.getLinkedBTDevices"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 57713,
+      "callee": "_native.default.MIOTHost.loadRealDeviceConfig"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 57741,
+      "callee": "_native.default.MIOTDevice.reportDeviceGPSInfo"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 57765,
+      "callee": "_native.default.MIOTDevice.sendWakeUpCommandToDevice"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 57813,
+      "callee": "_native.default.MIOTDevice.getDeviceTimeZone"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 57828,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/v2/device/get_extra_data",
+      "parameterKeys": [
+        "did",
+        "keys",
+        "immutable"
+      ]
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 57848,
+      "callee": "_native.default.MIOTDevice.changeDeviceName"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 57871,
+      "callee": "_native.default.MIOTDevice.getCurrentDeviceValue"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 57894,
+      "callee": "_native.default.MIOTDevice.requestAuthorizedDeviceListData"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 57956,
+      "callee": "_native.default.MIOTService.addLog"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 57958,
+      "callee": "_native.default.MIOTService.addLog"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 57967,
+      "callee": "_native.default.MIOTDevice.getRoomInfoForCurrentHome"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 57980,
+      "callee": "_native.default.MIOTDevice.getCurrentSelectHomeInfo"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 57998,
+      "callee": "_native.default.MIOTDevice.getRoomLocation"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 58017,
+      "callee": "_native.default.MIOTDevice.getAllDevicesOfBelongedCompanies"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 58033,
+      "callee": "_native.default.MIOTDevice.getNativePrivacyConfirmationVersion"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 58066,
+      "callee": "_native.default.MIOTDevice.setNativePrivacyConfirmationVersion"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 58074,
+      "callee": "_native.default.MIOTDevice.setPrivacyConfirmation"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 58093,
+      "callee": "_native.default.MIOTDevice.getHomeDeviceList"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 58113,
+      "callee": "_native.default.MIOTDevice.getHomeMemberList"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 58126,
+      "callee": "_native.default.MIOTDevice.setCommonUseDeviceSwitch"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 58139,
+      "callee": "_native.default.MIOTDevice.hasSetDeviceCall"
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 58148,
+      "callee": "_native.default.MIOTDevice.isBelongToCarRoom",
+      "parameterKeys": [
+        "did"
+      ]
+    },
+    {
+      "module": "miot-sdk/device/BasicDevice.js",
+      "line": 58163,
+      "callee": "_native.default.MIOTDevice.getAllDeviceList"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 58736,
+      "callee": "_native.default.MIOTDevice.readDeviceNetWorkInfo"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 58740,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/device/devicerssi",
+      "parameterKeys": [
+        "dids",
+        "type"
+      ]
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 58826,
+      "callee": "_native.default.MIOTDevice.callMethod"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 58843,
+      "callee": "_native.default.MIOTDevice.callMethodFromCloud"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 58851,
+      "callee": "_native.default.MIOTDevice.callMethodForceWay"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 58869,
+      "callee": "_native.default.MIOTDevice.callMethodFromLocal"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 58877,
+      "callee": "_native.default.MIOTDevice.callMethodForceWay"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 58892,
+      "callee": "_native.default.MIOTDevice.sendKeyFramePayLoad"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 58900,
+      "callee": "_native.default.MIOTDevice.sendKeyFramePayLoad"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 58925,
+      "callee": "_native.default.MIOTDevice.localPingWithCallback"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 58927,
+      "callee": "_native.default.MIOTHost.localPingWithCallback"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 58966,
+      "callee": "_native.default.MIOTDevice.subscribeMessages"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 58999,
+      "callee": "_native.default.MIOTDevice.subscribeMessages"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 59024,
+      "callee": "_native.default.MIOTDevice.subscribeMessages"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 59343,
+      "callee": "_native.default.MIOTDevice.getVersion"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 59364,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/home/devupgrade",
+      "parameterKeys": [
+        "did",
+        "pid"
+      ]
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 59394,
+      "callee": "_native.default.MIOTHost.setFirmwareUpdateErrDic"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 59409,
+      "callee": "_native.default.MIOTHost.firmwareNotCheckUpdate"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 59494,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/device/multi_check_device_version",
+      "parameterKeys": [
+        "app_level",
+        "platform",
+        "check_reqs"
+      ]
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 59568,
+      "callee": "_native.default.MIOTHost.isHomeKitDevice"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 59590,
+      "callee": "_native.default.MIOTHost.isHomeKitConnected"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 59612,
+      "callee": "_native.default.MIOTHost.isNewLockHomeKitBinded"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 59634,
+      "callee": "_native.default.MIOTHost.addNewLockToHomeKit"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 59656,
+      "callee": "_native.default.MIOTHost.removeNewLockFromHomeKit"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 59679,
+      "callee": "_native.default.MIOTHost.addToHomeKit"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 59692,
+      "callee": "_native.default.MIOTDevice.requestAuthorizedDeviceListData"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 59725,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "endpoint": "/home/virtualdevicectr",
+      "parameterKeys": [
+        "type",
+        "masterDid"
+      ]
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 59747,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/groupv2/query_status",
+      "parameterKeys": [
+        "group_did"
+      ]
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 59772,
+      "callee": "_native.default.MIOTDevice.getRecommendScenes"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 59784,
+      "callee": "_native.default.MIOTDevice.getRecommendScenes"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 59805,
+      "callee": "_native.default.MIOTHost.updateHomeKitAuthorizationData"
+    },
+    {
+      "module": "miot-sdk/device/WifiDevice.js",
+      "line": 59818,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/device/deviceinfo",
+      "parameterKeys": [
+        "dids",
+        "get_online_status",
+        "get_ssid",
+        "get_first_bind_time",
+        "get_multi_device_online_status"
+      ]
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/LockDevice.js",
+      "line": 59881,
+      "callee": "_native.default.MIOTBluetooth.toggleLockXiaoMiBLE"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/LockDevice.js",
+      "line": 59900,
+      "callee": "_native.default.MIOTBluetooth.isShareSecureKeyValid"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/LockDevice.js",
+      "line": 59919,
+      "callee": "_native.default.MIOTBluetooth.oneTimePassword"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/LockDevice.js",
+      "line": 59940,
+      "callee": "_native.default.MIOTBluetooth.initOneTimeContextBySelf"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/LockDevice.js",
+      "line": 59963,
+      "callee": "_native.default.MIOTBluetooth.generateOneTimePwdBySelf"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/LockDevice.js",
+      "line": 59981,
+      "callee": "_native.default.MIOTBluetooth.encryptMessageXiaoMiBLE"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/LockDevice.js",
+      "line": 60000,
+      "callee": "_native.default.MIOTBluetooth.decryptMessageXiaoMiBLE"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/LockDevice.js",
+      "line": 60019,
+      "callee": "_native.default.MIOTBluetooth.miotBleEncrypt"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/LockDevice.js",
+      "line": 60037,
+      "callee": "_native.default.MIOTBluetooth.miotBleDecrypt"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/LockDevice.js",
+      "line": 60050,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/share/get_ble_lock_info"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/LockDevice.js",
+      "line": 60063,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/share/del_ble_lock_share"
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/LockDevice.js",
+      "line": 60081,
+      "callee": "_native.default.MIOTBluetooth.wechatUnlock"
+    },
+    {
+      "module": "miot-sdk/decorator/ReportDecorator.js",
+      "line": 61441,
+      "callee": "_native.default.MIOTService.reportEvent"
+    },
+    {
+      "module": "miot-sdk/decorator/ReportDecorator.js",
+      "line": 61447,
+      "callee": "_native.default.MIOTService.reportEvent"
+    },
+    {
+      "module": "miot-sdk/device/interconnection.js",
+      "line": 63332,
+      "callee": "_native.default.MIOTHost.getDevicesWithModel"
+    },
+    {
+      "module": "miot-sdk/device/interconnection.js",
+      "line": 63419,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/device/blt_get_beaconkey",
+      "parameterKeys": [
+        "pdid",
+        "did",
+        "_t"
+      ]
+    },
+    {
+      "module": "miot-sdk/device/bluetooth/blespec.js",
+      "line": 64836,
+      "callee": "_native.default.MIOTBluetooth.doSpecOperation"
+    },
+    {
+      "module": "miot-sdk/service/permission.js",
+      "line": 78790,
+      "callee": "_native.default.MIOTRPC.nativeCall",
+      "parameterKeys": [
+        "name",
+        "lang",
+        "result_level",
+        "version"
+      ]
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 80859,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 80910,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 80940,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 80964,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 80986,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 81010,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 81035,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 81060,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 81081,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 81126,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 81151,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 81172,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 81192,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 81212,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 81225,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 81237,
+      "callee": "_native.default.MIOTHost.openBatchConvertScene"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 81247,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 81292,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 81341,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 81374,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 81404,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 81449,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 81774,
+      "callee": "_native.default.MIOTHost.isBatchConvertSceneVisisbleWith"
+    },
+    {
+      "module": "miot-sdk/service/sceneV2.js",
+      "line": 81782,
+      "callee": "_native.default.MIOTHost.isBatchConvertSceneVisisble"
+    },
+    {
+      "module": "miot-sdk/hooks/useMultiKeySplitInfo.js",
+      "line": 92968,
+      "callee": "_miot.Service.callSmartHomeAPI",
+      "endpoint": "/v2/home/device_support_split",
+      "parameterKeys": [
+        "dids"
+      ]
+    },
+    {
+      "module": "miot-sdk/hooks/useMultiKeySplitInfo.js",
+      "line": 92988,
+      "callee": "_miot.Service.callSmartHomeAPI",
+      "endpoint": "/v2/home/device_split_merge",
+      "parameterKeys": [
+        "did",
+        "pattern"
+      ]
+    },
+    {
+      "module": "miot-sdk/utils/get-custom-settings.js",
+      "line": 94780,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/plugin/get_customize_service",
+      "parameterKeys": [
+        "plugin_id",
+        "plugin_version"
+      ]
+    },
+    {
+      "module": "miot-sdk/utils/get-promotions.js",
+      "line": 96401,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/plugin/get_operate_configuration",
+      "parameterKeys": []
+    },
+    {
+      "module": "miot-sdk/hooks/useMemberSetInfo.js",
+      "line": 97782,
+      "callee": "_Service.default.callSmartHomeAPI",
+      "endpoint": "/v2/device/multi_button_template",
+      "parameterKeys": [
+        "model"
+      ]
+    },
+    {
+      "module": "miot-sdk/utils/plugin-info.js",
+      "line": 98341,
+      "callee": "_native.default.MIOTRPC.standardCall",
+      "endpoint": "/v2/plugin/fetch_plugin",
+      "parameterKeys": [
+        "latest_req",
+        "stand_plugins"
+      ]
+    },
+    {
+      "module": "miot-sdk/hooks/useDeviceService.js",
+      "line": 98745,
+      "callee": "_Service.default.callSmartHomeAPI",
+      "endpoint": "/v2/product/get_product_brands",
+      "parameterKeys": []
+    },
+    {
+      "module": "miot-sdk/ui/CommonSetting/CloudStorage.js",
+      "line": 125625,
+      "callee": "_native.default.MIOTHost.notifyCameraStorageChangeStateChanged",
+      "parameterKeys": [
+        "did",
+        "cameraStorageNoticeFlag"
+      ]
+    },
+    {
+      "module": "miot-sdk/hooks/useSwitchInfo.js",
+      "line": 127380,
+      "callee": "_Service.default.callSmartHomeAPI",
+      "endpoint": "/v2/device/update_membership",
+      "parameterKeys": [
+        "did",
+        "update_fields"
+      ]
+    },
+    {
+      "module": "miot-sdk/hooks/useSwitchInfo.js",
+      "line": 127397,
+      "callee": "_Service.default.callSmartHomeAPI",
+      "endpoint": "/device/deviceinfo",
+      "parameterKeys": [
+        "get_sub_relation",
+        "dids"
+      ]
+    },
+    {
+      "module": "miot-sdk/hooks/useSwitchDeviceList.js",
+      "line": 132855,
+      "callee": "_Service.default.callSmartHomeAPI",
+      "endpoint": "/device/deviceinfo",
+      "parameterKeys": [
+        "get_sub_relation",
+        "dids"
+      ]
+    },
+    {
+      "module": "miot-sdk/event/PackageEvent.js",
+      "line": 134408,
+      "callee": "_native.default.MIOTHost.closeCurrentPage",
+      "parameterKeys": [
+        "animated"
+      ]
+    },
+    {
+      "module": "miot-sdk/hooks/useSwitchInfoWithIcon.js",
+      "line": 140456,
+      "callee": "_Service.default.callSmartHomeAPI",
+      "endpoint": "/v2/device/update_membership",
+      "parameterKeys": [
+        "did",
+        "update_fields"
+      ]
+    },
+    {
+      "module": "miot-sdk/hooks/useSwitchInfoWithIcon.js",
+      "line": 140501,
+      "callee": "_Service.default.callSmartHomeAPI",
+      "endpoint": "/device/deviceinfo",
+      "parameterKeys": [
+        "get_sub_relation",
+        "dids"
+      ]
+    },
+    {
+      "module": "miot-sdk/ui/SwitchIfttt/AutomationControl/utils.js",
+      "line": 141368,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/ui/SwitchIfttt/AutomationControl/utils.js",
+      "line": 141389,
+      "callee": "_native.default.MIOTRPC.standardCall"
+    },
+    {
+      "module": "miot-sdk/ui/SwitchIfttt/AutomationControl/components/BaseSwitchComponent.js",
+      "line": 142113,
+      "callee": "_Service.default.callSmartHomeAPI",
+      "endpoint": "/v2/device/switch_subclass",
+      "parameterKeys": []
+    },
+    {
+      "module": "miot-sdk/ui/SwitchIfttt/AutomationControl/components/BaseSwitchComponent.js",
+      "line": 142169,
+      "callee": "_Service.default.callSmartHomeAPI",
+      "endpoint": "/v2/device/update_membership",
+      "parameterKeys": [
+        "did",
+        "update_fields"
+      ]
+    },
+    {
+      "module": "node_modules/mhui-rn/dist/native/mihome.js",
+      "line": 291621,
+      "callee": "MIOTHost.isNavigationBarShow"
+    },
+    {
+      "module": "node_modules/mhui-rn/dist/native/mihome.js",
+      "line": 291633,
+      "callee": "MIOTHost.getWindowMode"
+    },
+    {
+      "module": "node_modules/mhui-rn/dist/native/mihome.js",
+      "line": 291645,
+      "callee": "MIOTHost.pageShouldAdapterSoftKeyboard"
+    },
+    {
+      "module": "node_modules/mhui-rn/dist/native/mihome.js",
+      "line": 291657,
+      "callee": "MIOTHost.showToast"
+    },
+    {
+      "module": "node_modules/mhui-rn/dist/components/navigationBar/NavigationBar.js",
+      "line": 294737,
+      "callee": "MIOTService.callSmartHomeAPI",
+      "endpoint": "/v2/product/get_brand_details"
+    },
+    {
+      "module": "node_modules/mhui-rn/dist/hyperOS/components/navigationBar/NavigationBar.js",
+      "line": 336201,
+      "callee": "MIOTService.callSmartHomeAPI",
+      "endpoint": "/v2/product/get_brand_details"
+    }
+  ]
+}

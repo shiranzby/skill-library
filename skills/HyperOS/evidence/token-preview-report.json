@@ -1,0 +1,100 @@
+{
+  "browser": "Chromium 1248 / headless",
+  "final": true,
+  "results": [
+    {
+      "width": 1440,
+      "counts": {
+        "color": 88,
+        "radius": 22,
+        "space": 20,
+        "typography": 29
+      },
+      "embeddedJsonMatches": true,
+      "dark": {
+        "mode": "dark",
+        "background": "rgb(0, 0, 0)",
+        "green": "#00BA7CFF"
+      },
+      "cssColorMismatches": [],
+      "searchMatches": 4,
+      "emptyState": true,
+      "switchDisablesSlider": true,
+      "keyboardSlider": true,
+      "reset": true,
+      "overflow": {
+        "document": 0,
+        "elements": []
+      },
+      "errors": [],
+      "networkRequests": [],
+      "localRequests": [
+        "token-explorer.html",
+        "mijia-hyperos.css"
+      ]
+    },
+    {
+      "width": 380,
+      "counts": {
+        "color": 88,
+        "radius": 22,
+        "space": 20,
+        "typography": 29
+      },
+      "embeddedJsonMatches": true,
+      "dark": {
+        "mode": "dark",
+        "background": "rgb(0, 0, 0)",
+        "green": "#00BA7CFF"
+      },
+      "cssColorMismatches": [],
+      "searchMatches": 4,
+      "emptyState": true,
+      "switchDisablesSlider": true,
+      "keyboardSlider": true,
+      "reset": true,
+      "overflow": {
+        "document": 0,
+        "elements": []
+      },
+      "errors": [],
+      "networkRequests": [],
+      "localRequests": [
+        "token-explorer.html",
+        "mijia-hyperos.css"
+      ]
+    },
+    {
+      "width": 320,
+      "counts": {
+        "color": 88,
+        "radius": 22,
+        "space": 20,
+        "typography": 29
+      },
+      "embeddedJsonMatches": true,
+      "dark": {
+        "mode": "dark",
+        "background": "rgb(0, 0, 0)",
+        "green": "#00BA7CFF"
+      },
+      "cssColorMismatches": [],
+      "searchMatches": 4,
+      "emptyState": true,
+      "switchDisablesSlider": true,
+      "keyboardSlider": true,
+      "reset": true,
+      "overflow": {
+        "document": 0,
+        "elements": []
+      },
+      "errors": [],
+      "networkRequests": [],
+      "localRequests": [
+        "token-explorer.html",
+        "mijia-hyperos.css"
+      ]
+    }
+  ],
+  "scope": "原创令牌预览；非原米家APK运行；无设备/账号请求"
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "HyperOS 设计与工程"
+  short_description: "依据 HyperOS 令牌与米家证据实现卡片、组件、主题、跨端适配及接线"
+  default_prompt: "使用 $hyperos，依据对应版本的设计令牌、组件和 API 证据完成米家风格设计、实现与验证。"
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-02",
+  "counts": {
+    "androidConfigurationRecords": 7475,
+    "xmlFilesWithDesignValues": 5569,
+    "metroModules": 5084,
+    "analyzedSdkModules": 785,
+    "styleCandidates": 5098,
+    "colorPairs": 88,
+    "radii": 22,
+    "spacing": 20,
+    "typography": 29,
+    "sdkCallSites": 651,
+    "distinctStaticEndpoints": 117
+  },
+  "files": {
+    "android-resources.json.gz": {
+      "bytes": 119761,
+      "sha256": "f5930647d1843e6f8d9b30e72b6d9742366af3c4a6e8508b027a751828871b98"
+    },
+    "android-xml-design.json.gz": {
+      "bytes": 304160,
+      "sha256": "74f2a0714a7f22cc7c8ee590b428795f930de34e1879aa723b81f3bcb24730e9"
+    },
+    "bundle-design-values.json.gz": {
+      "bytes": 94452,
+      "sha256": "6d039aa32ba3db07eae0b69a667cbe506462db659b343d434e79d268c00ff630"
+    },
+    "bundle-modules.json.gz": {
+      "bytes": 65035,
+      "sha256": "15888c0bc173a3ce8d1dc9207e63d9ba81736193a8e15662e467cfecdfa970d1"
+    },
+    "extraction-summary.json": {
+      "bytes": 20820,
+      "sha256": "2a8e70a89ada6cdd77207f192532f7c3152f8e93c5cda0d8e7ce99392879c4a9"
+    },
+    "rea-static-summary.json": {
+      "bytes": 9331,
+      "sha256": "ec2c61fc46bc329da1b3c2e10c18a4aa3bfef776f45e2a34798701f7c8f89356"
+    },
+    "sdk-api-inventory.json": {
+      "bytes": 103452,
+      "sha256": "1f5485ae46e8e2420ad374fd825a0b2f45ba0cdf6221d63d8339d9bb0ddf9f8f"
+    },
+    "token-preview-report.json": {
+      "bytes": 2224,
+      "sha256": "90056226ce9e7801f22575ec9065308335232bd160a7ae4a61e69ee658641ab2"
+    }
+  }
+}

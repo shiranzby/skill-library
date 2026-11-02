@@ -1,0 +1,1114 @@
+{
+  "source": {
+    "package": "com.xiaomi.smarthome",
+    "versionName": "11.8.707",
+    "versionCode": "110817071",
+    "minSdk": "24",
+    "targetSdk": "36",
+    "sha256": "60faf083a7f1874423b77d034d2fbd11ff7f97aafeb656f35333dbd5e498ac28",
+    "bytes": 239364085,
+    "extractor": "androguard 4.1.4"
+  },
+  "archiveEntries": 12296,
+  "resourcesByType": {
+    "color": 2468,
+    "dimen": 3350,
+    "integer": 96,
+    "bool": 44,
+    "fraction": 4,
+    "style": 1513
+  },
+  "xmlFilesWithDesignValues": 5569,
+  "xmlFailures": [],
+  "metroModules": 5084,
+  "fonts": [
+    {
+      "path": "assets/fonts/Avenir-Bold.ttf",
+      "bytes": 94656
+    },
+    {
+      "path": "assets/fonts/Avenir.ttf",
+      "bytes": 138892
+    },
+    {
+      "path": "assets/fonts/D-DIN.otf",
+      "bytes": 59860
+    },
+    {
+      "path": "assets/fonts/D-DINCondensed-Bold.otf",
+      "bytes": 58452
+    },
+    {
+      "path": "assets/fonts/D-DINCondensed.otf",
+      "bytes": 60500
+    },
+    {
+      "path": "assets/fonts/D-DINExp-Bold.otf",
+      "bytes": 57340
+    },
+    {
+      "path": "assets/fonts/DIN-Light.otf",
+      "bytes": 27580
+    },
+    {
+      "path": "assets/fonts/DIN-Regular.ttf",
+      "bytes": 27228
+    },
+    {
+      "path": "assets/fonts/DINCond-Medium.otf",
+      "bytes": 30536
+    },
+    {
+      "path": "assets/fonts/DINCond-Regular.otf",
+      "bytes": 30716
+    },
+    {
+      "path": "assets/fonts/DINOffc-CondMedi.ttf",
+      "bytes": 73916
+    },
+    {
+      "path": "assets/fonts/DS-Digital.ttf",
+      "bytes": 24448
+    },
+    {
+      "path": "assets/fonts/FounderLantingFiberBlackSimplified.ttf",
+      "bytes": 24656
+    },
+    {
+      "path": "assets/fonts/GillSansStd.otf",
+      "bytes": 31480
+    },
+    {
+      "path": "assets/fonts/KLight.ttf",
+      "bytes": 11368
+    },
+    {
+      "path": "assets/fonts/KMedium.ttf",
+      "bytes": 11544
+    },
+    {
+      "path": "assets/fonts/MI-LANTING--GBK1-Light.ttf",
+      "bytes": 875556
+    },
+    {
+      "path": "assets/fonts/MI-LANTING--GBK1-Thin.ttf",
+      "bytes": 11888
+    },
+    {
+      "path": "assets/fonts/MIUI EX Light.ttf",
+      "bytes": 14224
+    },
+    {
+      "path": "assets/fonts/Mitype-Bold.otf",
+      "bytes": 4912
+    },
+    {
+      "path": "assets/fonts/Mitype-Bold.ttf",
+      "bytes": 2460
+    },
+    {
+      "path": "assets/fonts/Mitype-DemiBold.otf",
+      "bytes": 4956
+    },
+    {
+      "path": "assets/fonts/Mitype-DemiBold.ttf",
+      "bytes": 2532
+    },
+    {
+      "path": "assets/fonts/Mitype-Heavy.otf",
+      "bytes": 4880
+    },
+    {
+      "path": "assets/fonts/Mitype-Light.otf",
+      "bytes": 4920
+    },
+    {
+      "path": "assets/fonts/Mitype-Medium.otf",
+      "bytes": 4852
+    },
+    {
+      "path": "assets/fonts/Mitype-Normal.otf",
+      "bytes": 4920
+    },
+    {
+      "path": "assets/fonts/Mitype-Regular.otf",
+      "bytes": 4900
+    },
+    {
+      "path": "assets/fonts/Mitype-SemiBold.otf",
+      "bytes": 4968
+    },
+    {
+      "path": "assets/fonts/Mitype2018-10.otf",
+      "bytes": 4436
+    },
+    {
+      "path": "assets/fonts/Mitype2018-100.otf",
+      "bytes": 4460
+    },
+    {
+      "path": "assets/fonts/Mitype2018-20.otf",
+      "bytes": 4452
+    },
+    {
+      "path": "assets/fonts/Mitype2018-30.otf",
+      "bytes": 4440
+    },
+    {
+      "path": "assets/fonts/Mitype2018-35.otf",
+      "bytes": 4428
+    },
+    {
+      "path": "assets/fonts/Mitype2018-40.otf",
+      "bytes": 4428
+    },
+    {
+      "path": "assets/fonts/Mitype2018-50.otf",
+      "bytes": 4420
+    },
+    {
+      "path": "assets/fonts/Mitype2018-60.otf",
+      "bytes": 4420
+    },
+    {
+      "path": "assets/fonts/Mitype2018-70.otf",
+      "bytes": 4424
+    },
+    {
+      "path": "assets/fonts/Mitype2018-80.otf",
+      "bytes": 4428
+    },
+    {
+      "path": "assets/fonts/Mitype2018-90.otf",
+      "bytes": 4444
+    },
+    {
+      "path": "assets/fonts/MiuiEx-Regular.ttf",
+      "bytes": 14332
+    },
+    {
+      "path": "assets/fonts/latoBold.ttf",
+      "bytes": 23188
+    },
+    {
+      "path": "assets/fonts/misymbol_vf.ttf",
+      "bytes": 122084
+    },
+    {
+      "path": "assets/typeface/DIN-Medium.otf",
+      "bytes": 27828
+    },
+    {
+      "path": "r/f/din.otf",
+      "bytes": 27476
+    },
+    {
+      "path": "r/f/misans_medium.ttf",
+      "bytes": 8103840
+    },
+    {
+      "path": "r/f/misans_regular.ttf",
+      "bytes": 8122324
+    }
+  ],
+  "configs": {
+    "assets/plugin_rn_sdk/project.json": {
+      "name": "miot",
+      "version": "1.1.18",
+      "platform": "android",
+      "is_sdk_bundle": true,
+      "sdk_api_level": 10118,
+      "min_native_api_level": 10118,
+      "build_time": 1787551251000
+    },
+    "assets/plugin_rn_sdk/raw/miotsdk_package.json": {
+      "name": "miot",
+      "version": "1.11.8",
+      "api_level": 10118,
+      "min_native_api_level": {
+        "android": 10118,
+        "ios": 10118
+      }
+    },
+    "assets/room_background_config.json": {
+      "home_background_style": {
+        "styles": [
+          "style_1"
+        ],
+        "backgroundNames": [
+          "sky_daylight",
+          "sky_sunset",
+          "plant_green",
+          "shadow_yellow",
+          "shadow_coffee"
+        ],
+        "exclude": [
+          "style_1_homepage"
+        ],
+        "homeStyleConfig": {
+          "style_1": {
+            "homeStylePreview": "favorites",
+            "items": [
+              {
+                "roomNameKey": "allroom",
+                "backgroundName": "favorites"
+              }
+            ]
+          }
+        }
+      },
+      "scene_style_config": {
+        "style": "style_1",
+        "key_name_map": {
+          "#F8F0EB": "diningroom",
+          "#EBEBF8": "babyroom",
+          "#E6F0FA": "bathroom",
+          "#E6F0F0": "bedroom",
+          "#F8E8E6": "kitchen",
+          "#EBF0F8": "favorites"
+        }
+      }
+    }
+  },
+  "cardCapabilitySchema": {
+    "air-condition-outlet": {
+      "requires": [
+        0,
+        2
+      ],
+      "specs": [
+        {
+          "skey": "air-conditioner",
+          "pkey": "on"
+        },
+        {
+          "skey": "air-conditioner",
+          "pkey": "mode"
+        },
+        {
+          "skey": "air-conditioner",
+          "pkey": "target-temperature"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    },
+    "air-conditioner": {
+      "requires": [
+        0,
+        1,
+        2
+      ],
+      "specs": [
+        {
+          "skey": "air-conditioner",
+          "pkey": "on"
+        },
+        {
+          "skey": "air-conditioner",
+          "pkey": "mode"
+        },
+        {
+          "skey": "air-conditioner",
+          "pkey": "target-temperature"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    },
+    "air-fresh": {
+      "requires": [
+        0,
+        1
+      ],
+      "specs": [
+        {
+          "skey": "air-fresh",
+          "pkey": "on"
+        },
+        {
+          "skey": "air-fresh",
+          "pkey": "mode"
+        },
+        {
+          "skey": "environment",
+          "pkey": "pm2.5-density"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    },
+    "air-fryer": {
+      "requires": [
+        0
+      ],
+      "specs": [
+        {
+          "skey": "air-fryer",
+          "pkey": "status"
+        },
+        {
+          "skey": "air-fryer",
+          "pkey": "target-time"
+        },
+        {
+          "skey": "air-fryer",
+          "pkey": "left-time"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    },
+    "air-purifier": {
+      "requires": [
+        0,
+        1
+      ],
+      "specs": [
+        {
+          "skey": "air-purifier",
+          "pkey": "on"
+        },
+        {
+          "skey": "air-purifier",
+          "pkey": "mode"
+        },
+        {
+          "skey": "environment",
+          "pkey": "pm2.5-density"
+        },
+        {
+          "skey": "environment",
+          "pkey": "air-quality"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs",
+        "whiteList"
+      ]
+    },
+    "airer": {
+      "requires": [
+        1
+      ],
+      "specs": [
+        {
+          "skey": "light",
+          "pkey": "on"
+        },
+        {
+          "skey": "airer",
+          "pkey": "motor-control"
+        },
+        {
+          "skey": "airer",
+          "pkey": "current-position"
+        },
+        {
+          "skey": "airer",
+          "pkey": "status"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    },
+    "bath-heater": {
+      "requires": [
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ],
+      "specs": [
+        {
+          "skey": "light",
+          "pkey": "on"
+        },
+        {
+          "skey": "ptc-bath-heater",
+          "pkey": "ventilation"
+        },
+        {
+          "skey": "ptc-bath-heater",
+          "pkey": "heating"
+        },
+        {
+          "skey": "ptc-bath-heater",
+          "pkey": "target-temperature"
+        },
+        {
+          "skey": "ptc-bath-heater",
+          "pkey": "mode",
+          "vDescriptions": [
+            "ventilation",
+            "idle"
+          ]
+        },
+        {
+          "skey": "ptc-bath-heater",
+          "pkey": "mode",
+          "vDescriptions": [
+            "heat",
+            "idle"
+          ]
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    },
+    "control-panel": {
+      "requires": [
+        0
+      ],
+      "specs": [
+        {
+          "skey": "switch",
+          "pkey": "on"
+        },
+        {
+          "skey": "switch",
+          "pkey": "mode"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    },
+    "cooker": {
+      "requires": [
+        0
+      ],
+      "specs": [
+        {
+          "skey": "cooker",
+          "pkey": "status"
+        },
+        {
+          "skey": "cooker",
+          "pkey": "target-time"
+        },
+        {
+          "skey": "cooker",
+          "pkey": "left-time"
+        },
+        {
+          "skey": "cooker",
+          "pkey": "reservation-complete-time"
+        },
+        {
+          "skey": "cooker",
+          "pkey": "reservation-left-time"
+        },
+        {
+          "skey": "cooker",
+          "pkey": "keep-warm-time"
+        },
+        {
+          "skey": "cooker",
+          "pkey": "has-keeping-warm-time"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs",
+        "whiteList"
+      ]
+    },
+    "curtain": {
+      "requires": [
+        0
+      ],
+      "specs": [
+        {
+          "skey": "curtain",
+          "pkey": "motor-control"
+        },
+        {
+          "skey": "curtain",
+          "pkey": "current-position"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    },
+    "dishwasher": {
+      "requires": [
+        0
+      ],
+      "specs": [
+        {
+          "skey": "dishwasher",
+          "pkey": "status"
+        },
+        {
+          "skey": "dishwasher",
+          "pkey": "target-time"
+        },
+        {
+          "skey": "dishwasher",
+          "pkey": "left-time"
+        },
+        {
+          "skey": "dishwasher",
+          "pkey": "reservation-complete-time"
+        },
+        {
+          "skey": "dishwasher",
+          "pkey": "reservation-left-time"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs",
+        "whiteList"
+      ]
+    },
+    "fan": {
+      "requires": [
+        0,
+        1,
+        [
+          2,
+          3
+        ]
+      ],
+      "specs": [
+        {
+          "skey": "fan",
+          "pkey": "on"
+        },
+        {
+          "skey": "fan",
+          "pkey": "mode"
+        },
+        {
+          "skey": "fan",
+          "pkey": "fan-level",
+          "description": "Gear Fan Level"
+        },
+        {
+          "skey": "fan",
+          "pkey": "fan-level",
+          "description": "Stepless Fan Level"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs",
+        "whiteList"
+      ]
+    },
+    "fridge": {
+      "requires": [
+        0,
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "specs": [
+        {
+          "skey": "fridge",
+          "pkey": "mode"
+        },
+        {
+          "sDescription": "Refrigerating Chamber",
+          "skey": "fridge-chamber",
+          "pkey": "target-temperature"
+        },
+        {
+          "sDescription": "Freezing Chamber",
+          "skey": "fridge-chamber",
+          "pkey": "target-temperature"
+        },
+        {
+          "sDescription": "Change Chamber",
+          "skey": "fridge-chamber",
+          "pkey": "target-temperature"
+        },
+        {
+          "sDescription": "Change Cabin",
+          "skey": "fridge-chamber",
+          "pkey": "target-temperature"
+        },
+        {
+          "sDescription": "Maternal-infant Chamber",
+          "skey": "fridge-chamber",
+          "pkey": "target-temperature"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    },
+    "gas-sensor": {
+      "requires": [
+        0
+      ],
+      "specs": [
+        {
+          "skey": "gas-sensor",
+          "pkey": "status"
+        },
+        {
+          "skey": "gas-sensor",
+          "pkey": "fault"
+        }
+      ],
+      "keys": [
+        "requires",
+        "specs"
+      ]
+    },
+    "heater": {
+      "requires": [
+        0,
+        1
+      ],
+      "specs": [
+        {
+          "skey": "heater",
+          "pkey": "on"
+        },
+        {
+          "skey": "heater",
+          "pkey": "target-temperature"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    },
+    "kettle": {
+      "requires": [
+        0
+      ],
+      "specs": [
+        {
+          "skey": "kettle",
+          "pkey": "status"
+        },
+        {
+          "skey": "kettle",
+          "pkey": "temperature"
+        },
+        {
+          "skey": "kettle",
+          "pkey": "target-temperature"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    },
+    "light": {
+      "requires": [
+        0,
+        [
+          1,
+          2
+        ]
+      ],
+      "specs": [
+        {
+          "skey": "light",
+          "pkey": "on"
+        },
+        {
+          "skey": "light",
+          "pkey": "brightness"
+        },
+        {
+          "skey": "light",
+          "pkey": "color-temperature"
+        }
+      ],
+      "keys": [
+        "requires",
+        "specs",
+        "whiteList"
+      ]
+    },
+    "magnet-sensor": {
+      "requires": [
+        0
+      ],
+      "specs": [
+        {
+          "skey": "magnet-sensor",
+          "pkey": "contact-state"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    },
+    "microwave-oven": {
+      "requires": [
+        0
+      ],
+      "specs": [
+        {
+          "skey": "microwave-oven",
+          "pkey": "status"
+        },
+        {
+          "skey": "microwave-oven",
+          "pkey": "target-time"
+        },
+        {
+          "skey": "microwave-oven",
+          "pkey": "left-time"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    },
+    "motion-sensor": {
+      "requires": [
+        0,
+        1
+      ],
+      "specs": [
+        {
+          "skey": "motion-sensor",
+          "pkey": "no-motion-duration"
+        },
+        {
+          "skey": "motion-sensor",
+          "ekey": "motion-detected"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    },
+    "occupancy-sensor": {
+      "requires": [
+        0
+      ],
+      "specs": [
+        {
+          "skey": "occupancy-sensor",
+          "pkey": "occupancy-status"
+        },
+        {
+          "skey": "occupancy-sensor",
+          "pkey": "has-someone-duration"
+        },
+        {
+          "skey": "occupancy-sensor",
+          "pkey": "no-one-duration"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    },
+    "outlet": {
+      "requires": [
+        0
+      ],
+      "specs": [
+        {
+          "skey": "switch",
+          "pkey": "on"
+        }
+      ],
+      "keys": [
+        "requires",
+        "specs"
+      ]
+    },
+    "oven": {
+      "requires": [
+        0
+      ],
+      "specs": [
+        {
+          "skey": "oven",
+          "pkey": "status"
+        },
+        {
+          "skey": "oven",
+          "pkey": "cook-time"
+        },
+        {
+          "skey": "oven",
+          "pkey": "left-time"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs",
+        "whiteList"
+      ]
+    },
+    "smoke-sensor": {
+      "requires": [
+        1
+      ],
+      "specs": [
+        {
+          "skey": "smoke-sensor",
+          "pkey": "fault"
+        },
+        {
+          "skey": "smoke-sensor",
+          "pkey": "status"
+        },
+        {
+          "skey": "smoke-sensor",
+          "ekey": "high-concentration-of-smoke-detected"
+        },
+        {
+          "skey": "battery",
+          "pkey": "battery-level"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    },
+    "submersion-sensor": {
+      "requires": [
+        0
+      ],
+      "specs": [
+        {
+          "skey": "submersion-sensor",
+          "pkey": "submersion-state"
+        },
+        {
+          "skey": "battery",
+          "pkey": "battery-level"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    },
+    "switch": {
+      "requires": [
+        0
+      ],
+      "specs": [
+        {
+          "skey": "switch",
+          "pkey": "on"
+        },
+        {
+          "skey": "switch",
+          "pkey": "mode"
+        }
+      ],
+      "keys": [
+        "requires",
+        "specs"
+      ]
+    },
+    "temperature-humidity-sensor": {
+      "requires": [
+        0,
+        1
+      ],
+      "specs": [
+        {
+          "skey": "temperature-humidity-sensor",
+          "pkey": "temperature"
+        },
+        {
+          "skey": "temperature-humidity-sensor",
+          "pkey": "relative-humidity"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    },
+    "vacuum": {
+      "requires": [
+        0,
+        1,
+        [
+          2,
+          3
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "specs": [
+        {
+          "skey": "vacuum",
+          "pkey": "status"
+        },
+        {
+          "skey": "vacuum",
+          "akey": "start-sweep"
+        },
+        {
+          "skey": "vacuum",
+          "akey": "stop-sweeping"
+        },
+        {
+          "skey": "vacuum",
+          "akey": "pause-sweeping"
+        },
+        {
+          "skey": "vacuum",
+          "akey": "continue-sweep"
+        },
+        {
+          "skey": "vacuum",
+          "akey": "stop-and-gocharge"
+        },
+        {
+          "skey": "battery",
+          "akey": "start-charge"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    },
+    "washer": {
+      "requires": [
+        0,
+        2,
+        3
+      ],
+      "specs": [
+        {
+          "skey": "washer",
+          "pkey": "status"
+        },
+        {
+          "skey": "washer",
+          "pkey": "left-time"
+        },
+        {
+          "skey": "washer",
+          "akey": "start-wash"
+        },
+        {
+          "skey": "washer",
+          "akey": "pause"
+        },
+        {
+          "skey": "washer",
+          "akey": "stop-washing"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    },
+    "water-heater": {
+      "requires": [
+        0,
+        1
+      ],
+      "specs": [
+        {
+          "skey": "water-heater",
+          "pkey": "on"
+        },
+        {
+          "skey": "water-heater",
+          "pkey": "target-temperature"
+        },
+        {
+          "skey": "water-heater",
+          "pkey": "status"
+        },
+        {
+          "skey": "water-heater",
+          "pkey": "hot-water-recirculation"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    },
+    "water-purifier": {
+      "requires": [
+        0
+      ],
+      "specs": [
+        {
+          "skey": "tds-sensor",
+          "pkey": "tds-out"
+        }
+      ],
+      "keys": [
+        "blackList",
+        "requires",
+        "specs"
+      ]
+    }
+  }
+}
