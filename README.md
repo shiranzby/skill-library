@@ -10,6 +10,7 @@
 | --- | --- | --- |
 | 设计 | [Apple HIG](skills/apple-hig-engineering/SKILL.md) | iPhone、iPad、Mac；另含电视、手表、空间设备分流。173页文本快照及逐页原创提炼 |
 | 设计 | [WinUI 3 / Fluent](skills/winui3-product-engineering/SKILL.md) | Windows桌面系统工具、平板触控、窗口化与分屏；区分真实XAML与其它栈仿Fluent |
+| 设计与工程 | [Shiran Web Standards](skills/shiran-web-standards/SKILL.md) | 现代 Web 控制台、工具台、监控大屏、SaaS 与 Cloudflare Workers/Pages/D1/KV/R2 全栈标准（含苹方字体、5 套皮肤、自定义下拉框、弹窗四大铁律与零额度演示规范） |
 | 设计与工程 | [HyperOS](skills/HyperOS/SKILL.md) | 系统公开规范、页面/动效/屏幕适配、米家159项令牌及离线实验；保留系统全量资料缺口 |
 | 设计与工程 | [Swiss](skills/swiss-product-engineering/SKILL.md) | 用户选择瑞士国际主义时使用；工程验收方法可按需复用 |
 | 功能与协议 | [米家 Mijia](skills/Mijia/SKILL.md) | 设备控制、自动化、添加/配网、家庭共享/OTA；38项功能域与分层证据，不等于全部已实现 |
