@@ -1,6 +1,6 @@
 # 设计令牌规范（Design Tokens & Theming）
 
-基于对 40+ Cloudflare Workers/Pages 生产 Web 应用及 `shiran-theme-toggle` 的实测审查，所有 Web 项目统一采用**三层语义令牌**与**单一主题状态源**。
+基于对 `bilisum.cc.cd`、`musictag.cc.cd`、`shytts.cc.cd`、`shyrun.cc.cd`、`cron.shyapi.de5.net`、`1.shydev.cc.cd` 及 `shiran-theme-toggle` 的实测审查，所有 Web 项目统一采用**三层语义令牌**与**单一主题状态源**。
 
 ---
 
@@ -147,10 +147,15 @@ html[data-theme="emerald"] { --bg: #eff8f4; --brand: #059669; --brand-2: #10b981
 </script>
 ```
 
-### 3.2 接入自有日夜切换组件（`shiran-theme-toggle`）四条边界
+### 3.2 接入自有日夜切换组件（`shiran-theme-toggle`）选型与四条边界
 
-当项目需要标志性的太阳/月亮/云朵胶囊日夜切换动效时，直接复用 `shiran-theme-toggle` 组件库（接入前先读其 `AI-INTEGRATION.md` 与 `SOUL.md`）：
-1. **唯一写入者**：若宿主已有主题 store（或 `data-theme` 控制器），只接入 `components/theme-button.js` 监听 `change` 的 `event.detail` 与 `event.point`，禁止两个控制器同时改 DOM。
-2. **长文页面必须声明 `pageSize: 'long'`**：不盲目对超长文档触发整页 View Transition 或收集 `*`，给固定侧边栏/抽屉标记 `data-theme-static`。
-3. **点击坐标来源**：直接读取本次 `change` 事件携带的 `event.point`（视口 CSS 坐标），不靠晚到的全局 `click` 猜测。
-4. **降低动态效果尊重**：检测 `prefers-reduced-motion: reduce` 时降级为即时换色。
+当项目需要日夜主题切换时，**严禁自行随便手搓一个粗糙的切换按钮或纯文字/普通图标开关**，必须复用自有仓库 `F:\WorkSpace\Myproject\06-监控与效率应用\日夜主题切换\shiran-theme-toggle`（GitHub：`https://github.com/shiranzby/Day-night-toggle-button`）：
+
+- **版本选型铁律**：
+  1. **默认使用第四版（`v4.0/index.html`）**：当用户未明确指定版本时，默认采用 **v4.0**，保留其太阳/月亮/云朵胶囊与全屏揭示动效的最佳观感。
+  2. **长页面/卡顿场景改用第五版（`v5.0/`）**：当页面内容过长、节点繁多导致 v4.0 动画卡顿时，改用性能优化的 **v5.0**（先读仓库 `AI-INTEGRATION.md` 与 `SOUL.md`，使用 `components/theme-button.js`、`components/theme-controller.js` 与 `adapters/flow-wave.js`）。
+- **接入四条边界（v5.0 / 宿主已有 store 时）**：
+  1. **唯一写入者**：若宿主已有主题 store（或 `data-theme` 控制器），只接入 `components/theme-button.js` 监听 `change` 的 `event.detail` 与 `event.point`，禁止两个控制器同时改 DOM。
+  2. **长文页面必须声明 `pageSize: 'long'`**：不盲目对超长文档触发整页 View Transition 或收集 `*`，给固定侧边栏/抽屉标记 `data-theme-static`。
+  3. **点击坐标来源**：直接读取本次 `change` 事件携带的 `event.point`（视口 CSS 坐标），不靠晚到的全局 `click` 猜测。
+  4. **降低动态效果尊重**：检测 `prefers-reduced-motion: reduce` 时降级为即时换色。

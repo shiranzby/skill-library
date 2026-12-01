@@ -55,9 +55,9 @@ function syncHorizontalSlider(container, slider, activeSel, instant = false) {
 
 ---
 
-## 2. 统一自定义美化下拉框（替代原生 `<select>`）
+## 2. 统一自定义美化选择框（严禁使用原生 `<select>` 展开样式）
 
-浏览器原生 `<select>` 展开菜单在 Windows/macOS 上风格各异且无法适配暗黑/多配色主题。统一用轻量无依赖的 `.cselect` 渐进增强所有 `<select>`，保留原生 `value` 与 `change` 事件兼容：
+浏览器原生 `<select>` 展开菜单在 Windows/macOS 上风格割裂，无法适配暗黑/多配色主题与设计圆角/阴影规范，**所有页面与弹窗中的下拉选择框严禁直接使用原生 `<select>` 样式**。统一用轻量无依赖的 `.cselect` 渐进增强所有 `<select>`，使其完全符合当前设计风格，同时保留原生 `value` 与 `change` 事件兼容：
 
 ```css
 .cselect-native { position: absolute !important; opacity: 0 !important; pointer-events: none !important; width: 0 !important; height: 0 !important; }
