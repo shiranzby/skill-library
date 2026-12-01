@@ -39,15 +39,16 @@ export async function hashPassword(password: string, salt: string): Promise<stri
 1. **显示与偏好（Display / Preferences）**：
    - 按业务实体/类别分组的字段显隐复选框（全局默认 + 单项覆盖）；
    - 一键预设（全部开启 / 仅看核心）。
-2. **外观与站点品牌（Appearance & Branding）**：
-   - 站点品牌名称、副标题/Slogan、Logo 强调色（实时预览）；
-   - 默认视图版本（设计版 / 卡片版 / 列表版）、默认打开子标签、默认图表时间跨度；
-   - 多套配色主题卡片（点击即时预览）+ 隐私脱敏模式开关；
+2. **外观与站点品牌（Appearance & Branding · 必选能力）**：
+   - **品牌名称与 Logo 可更换**：支持自定义站点品牌名称、副标题/Slogan、Logo（支持图片 URL / 内联 SVG / 预设图标 + 强调色），保存后实时同步侧边栏、登录页、页面 `<title>` 与 Favicon；
+   - **多样化结构级风格（`data-skin` × `data-mode`）**：提供 `linear`（工程台）/ `bento`（Apple 便当盒毛玻璃）/ `radar`（指挥大屏网格）/ `stripe`（现代清爽台）/ `salt`（SaltUI 极净分层）5 套结构级风格卡片实时切换预览（禁止只改主题色的敷衍皮肤），并与日夜切换（`shiran-theme-toggle`）正交协同；
+   - 默认视图版本、默认打开子标签、默认图表时间跨度、隐私脱敏模式开关；
    - **数据备份区**：一键导出脱敏配置 JSON + 业务汇总 CSV。
 3. **账户密码与登录鉴权（Auth & Security）**：
    - 开启/关闭登录鉴权开关、修改管理员用户名与密码（需校验当前密码）；
    - 会话免登录有效期（天）、一键注销其他设备会话、外部 Cron Token 状态指示。
-4. **通知推送与告警（Notifications & Alerts）**：
+4. **通知推送与告警（Notifications & Alerts · 监控/定时/状态类项目必选）**：
+   - 凡涉及定时任务、状态监控、异常告警、阈值预警或异步任务完成的控制台，必须内置完整通知设计；
    - 顶部精简复选框控制触发时机（定时汇总、异常告警、阈值预警），去掉花哨 Emoji；
    - 单一下拉/切换选择推送渠道（SMTP 邮箱、Telegram、Bark、企业微信、钉钉、飞书、PushPlus、ServerChan、自定义 Webhook）；
    - **可编辑消息模板 + 点击插入变量标签**（如 `{名称}` `{时间}` `{状态}` `{关键指标}`）+ **实时发送预览面板** + 一键测试推送。

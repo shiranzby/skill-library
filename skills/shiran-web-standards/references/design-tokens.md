@@ -13,120 +13,201 @@
 
 ---
 
-## 2. 通用 CSS 令牌与多套商业皮肤模板
+## 2. 多样化结构级 UI 风格体系（对标 `music.shyapi.de5.net`：`data-skin` × `data-mode` 双维正交）
 
-直接复制作为全局样式起点，通过 `html[data-theme="..."]` 一键切换日夜与多套配色：
+> **禁止只换主色调的敷衍皮肤**：严禁使用仅改 `--bg` / `--brand` 的低质单调皮肤（如旧版「清雅云白 / 深邃极夜 / 碧海青岚 / 暖砂琥珀 / 翡翠森语」）。所有需要多风格或高质感界面的项目，必须采用 **结构级 `data-skin`（5 套完整视觉语言）× `data-mode="light|dark"`（由 `shiran-theme-toggle` 驱动）** 双维正交架构：不同风格在**背景纹理（网格/光晕）、毛玻璃模糊（`--card-blur`）、圆角阶梯、投影层次、边框对比度与强调色**上具有鲜明差异。
+
+### 2.1 五套标准 UI 风格定位与选型指南
+
+| `data-skin` | 风格名称 | 视觉特征（结构级差异） | 适用场景 |
+| --- | --- | --- | --- |
+| `linear` | **Linear 工程台** | 顶部微弱径向光晕、`9px/12px` 利落圆角、极细 `1px` 边框、内高光微投影、无毛玻璃 | 研发控制台、API 管理、高密度工具台 |
+| `bento` | **Apple Music 便当盒** | 三点彩色氛围径向渐变 + **毛玻璃半透明卡片（`blur(18-20px)`）**、`14px/20px` 大圆角、莓红强调色 | 媒体工作台、个人仪表盘、现代消费级面板 |
+| `radar` | **可观测指挥大屏** | **工程经纬网格线背景** + 雷达光斑、`6px/8px` 硬朗小圆角、青蓝霓虹描边与发光边框 | 节点监控、流量观测、设备运维大屏 |
+| `stripe` | **Stripe 现代清爽台** | 极净中性灰/炭黑基底、清晰中性灰边框、靛蓝商务主色、`10px/14px` 稳重圆角 | SaaS 后台、财务/账单/订阅与配置管理 |
+| `salt` | **SaltUI 极净分层（默认推荐）** | **无脏投影（`--shadow: none`）**，纯靠背景明度差分层、`14px` 圆角容器、湖蓝高亮与柔和细分割线 | 长期高频使用的桌面/Web 控制台（耐看零视觉疲劳） |
+
+### 2.2 完整 CSS 令牌模板（直接复制，5 套风格 × 浅色/深色双模）
 
 ```css
 :root {
-  /* 布局尺寸 */
+  /* 布局尺寸与层级 */
   --sidebar-w: 236px;
   --sidebar-rail-w: 66px;
   --topbar-h: 58px;
+  --z-topbar: 25; --z-sb-mask: 35; --z-sidebar: 40;
+  --z-popover: 60; --z-select-menu: 85; --z-modal: 100; --z-tooltip: 120; --z-toast: 140;
 
-  /* 圆角阶梯 */
-  --r-xs: 6px;
-  --r-sm: 8px;
-  --r-md: 11px;
-  --r-lg: 14px;
-  --r-pill: 999px;
-
-  /* 标准层级 (z-index 阶梯，禁止随意写 99999) */
-  --z-topbar: 25;
-  --z-sb-mask: 35;
-  --z-sidebar: 40;
-  --z-popover: 60;
-  --z-select-menu: 85;
-  --z-modal: 100;
-  --z-tooltip: 120;
-  --z-toast: 140;
-
-  /* 动效曲线（跨项目高频验证） */
-  --ease-spring: cubic-bezier(.34, 1.38, .64, 1); /* 滑块/胶囊切换 */
-  --ease-out: cubic-bezier(.16, 1, .3, 1);         /* 弹窗/菜单入场 */
-  --ease-rail: cubic-bezier(.22, 1, .36, 1);       /* 侧边栏展开收缩 */
-
-  /* 字体与数字对齐（苹方优先） */
+  /* 动效曲线与字体（苹方优先 + 等宽数字） */
+  --ease-spring: cubic-bezier(.34, 1.38, .64, 1);
+  --ease-out: cubic-bezier(.16, 1, .3, 1);
+  --ease-rail: cubic-bezier(.22, 1, .36, 1);
   --font-sans: "PingFang SC", "苹方-简", "Hiragino Sans GB", -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
-  --font-mono: "SF Mono", ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
-
-  /* 默认主题：清雅云白 (cloud) */
-  --bg: #f3f5fa;
-  --surface: #ffffff;
-  --surface-2: #f8fafc;
-  --soft: #eef2f7;
-  --input-bg: #ffffff;
-  --sidebar-bg: #ffffff;
-  --topbar-bg: rgba(255, 255, 255, .86);
-
-  --ink: #0f172a;
-  --ink-2: #334155;
-  --muted: #64748b;
-  --muted-2: #94a3b8;
-
-  --line: #e2e8f0;
-  --line-strong: #cbd5e1;
-
-  --brand: #2563eb;
-  --brand-2: #4f46e5;
-  --brand-soft: #eff6ff;
-  --brand-line: rgba(37, 99, 235, .28);
-
-  --green: #16a34a; --green-bg: #dcfce7; --green-ink: #15803d;
-  --amber: #d97706; --amber-bg: #fef3c7; --amber-ink: #b45309;
-  --red: #dc2626;   --red-bg: #fee2e2;   --red-ink: #b91c1c;
-  --purple: #7c3aed;--purple-bg: #ede9fe;--purple-ink: #6d28d9;
-  --cyan: #0891b2;  --cyan-bg: #cffafe;  --cyan-ink: #0e7490;
-
-  --shadow-xs: 0 1px 2px rgba(15, 23, 42, .04);
-  --shadow-sm: 0 2px 8px -2px rgba(15, 23, 42, .06);
-  --shadow-md: 0 8px 24px -6px rgba(15, 23, 42, .10);
-  --shadow-lg: 0 18px 42px -12px rgba(15, 23, 42, .18);
+  --font-mono: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
-/* 深邃极夜 (midnight / dark) */
-html[data-theme="midnight"],
-html[data-theme="dark"] {
-  --bg: #0b1120;
-  --surface: #111a2e;
-  --surface-2: #16223a;
-  --soft: #1e2d4a;
-  --input-bg: #0f172a;
-  --sidebar-bg: #0f172a;
-  --topbar-bg: rgba(15, 23, 42, .84);
-
-  --ink: #f1f5f9;
-  --ink-2: #cbd5e1;
-  --muted: #94a3b8;
-  --muted-2: #64748b;
-
-  --line: rgba(148, 163, 184, .16);
-  --line-strong: rgba(148, 163, 184, .28);
-
-  --brand: #3b82f6;
-  --brand-2: #6366f1;
-  --brand-soft: rgba(59, 130, 246, .16);
-  --brand-line: rgba(59, 130, 246, .36);
-
-  --green-bg: rgba(22, 163, 74, .18); --green-ink: #4ade80;
-  --amber-bg: rgba(217, 119, 6, .18); --amber-ink: #fbbf24;
-  --red-bg: rgba(220, 38, 38, .20);   --red-ink: #f87171;
-  --purple-bg: rgba(124, 58, 237, .2);--purple-ink: #c4b5fd;
-  --cyan-bg: rgba(8, 145, 178, .2);   --cyan-ink: #67e8f9;
-
-  --shadow-sm: 0 2px 10px rgba(0, 0, 0, .35);
-  --shadow-md: 0 10px 28px rgba(0, 0, 0, .48);
-  --shadow-lg: 0 20px 48px rgba(0, 0, 0, .62);
+/* ==================== A · Linear 工程台 ==================== */
+html[data-skin="linear"][data-mode="light"] {
+  --bg: #f7f8fa; --bg-mesh: radial-gradient(900px 360px at 50% -10%, rgba(99,102,241,.07), transparent 65%);
+  --surface: #ffffff; --surface-2: #f1f3f6; --surface-glass: rgba(255,255,255,.88);
+  --ink: #111318; --ink-2: #334155; --muted: #646a73; --muted-2: #94a3b8;
+  --line: rgba(17,19,24,.09); --line-strong: rgba(17,19,24,.16);
+  --brand: #5e6ad2; --brand-ink: #ffffff; --brand-soft: rgba(94,106,210,.11);
+  --green: #0d9468; --green-bg: rgba(13,148,104,.11); --green-ink: #0d9468;
+  --amber: #c27803; --amber-bg: rgba(194,120,3,.11);  --amber-ink: #c27803;
+  --red: #dc2626;   --red-bg: rgba(220,38,38,.10);    --red-ink: #dc2626;
+  --radius: 9px; --radius-lg: 12px;
+  --shadow-sm: 0 1px 2px rgba(17,19,24,.04), 0 4px 12px rgba(17,19,24,.03);
+  --card-blur: none;
+}
+html[data-skin="linear"][data-mode="dark"] {
+  --bg: #0c0d10; --bg-mesh: radial-gradient(900px 420px at 50% -10%, rgba(120,119,198,.15), transparent 65%);
+  --surface: #13151a; --surface-2: #1a1d24; --surface-glass: rgba(19,21,26,.85);
+  --ink: #ededef; --ink-2: #cbd5e1; --muted: #8a8f98; --muted-2: #64748b;
+  --line: rgba(255,255,255,.08); --line-strong: rgba(255,255,255,.15);
+  --brand: #6e7bf2; --brand-ink: #ffffff; --brand-soft: rgba(110,123,242,.15);
+  --green-bg: rgba(52,211,153,.13); --green-ink: #34d399;
+  --amber-bg: rgba(251,191,36,.13); --amber-ink: #fbbf24;
+  --red-bg: rgba(248,113,113,.13);  --red-ink: #f87171;
+  --radius: 9px; --radius-lg: 12px;
+  --shadow-sm: 0 1px 0 rgba(255,255,255,.04) inset, 0 8px 24px rgba(0,0,0,.35);
+  --card-blur: none;
 }
 
-/* 可选扩展皮肤：碧海青岚 (ocean) / 暖砂琥珀 (warm) / 翡翠森语 (emerald) */
-html[data-theme="ocean"]   { --bg: #edf6fc; --brand: #0284c7; --brand-2: #0ea5e9; --brand-soft: #e0f2fe; }
-html[data-theme="warm"]    { --bg: #f8f5ef; --surface: #fffdf9; --brand: #d97706; --brand-2: #ea580c; --brand-soft: #fef3c7; }
-html[data-theme="emerald"] { --bg: #eff8f4; --brand: #059669; --brand-2: #10b981; --brand-soft: #d1fae5; }
+/* ==================== B · Apple Music 便当盒 ==================== */
+html[data-skin="bento"][data-mode="light"] {
+  --bg: #f2f3f8;
+  --bg-mesh: radial-gradient(640px 420px at 10% 8%, rgba(250,45,72,.13), transparent 60%), radial-gradient(640px 420px at 90% 10%, rgba(45,212,191,.15), transparent 60%), radial-gradient(700px 480px at 50% 92%, rgba(99,102,241,.12), transparent 65%);
+  --surface: rgba(255,255,255,.80); --surface-2: rgba(255,255,255,.94); --surface-glass: rgba(255,255,255,.76);
+  --ink: #111827; --ink-2: #334155; --muted: #64748b; --muted-2: #94a3b8;
+  --line: rgba(15,23,42,.08); --line-strong: rgba(15,23,42,.14);
+  --brand: #fa2d48; --brand-ink: #ffffff; --brand-soft: rgba(250,45,72,.11);
+  --green-bg: rgba(16,185,129,.12); --green-ink: #059669;
+  --amber-bg: rgba(245,158,11,.13); --amber-ink: #d97706;
+  --red-bg: rgba(225,29,72,.11);    --red-ink: #e11d48;
+  --radius: 14px; --radius-lg: 20px;
+  --shadow-sm: 0 10px 30px rgba(15,23,42,.06), 0 1px 0 rgba(255,255,255,.9) inset;
+  --card-blur: blur(18px);
+}
+html[data-skin="bento"][data-mode="dark"] {
+  --bg: #111116;
+  --bg-mesh: radial-gradient(640px 420px at 10% 8%, rgba(250,45,72,.18), transparent 60%), radial-gradient(640px 420px at 90% 12%, rgba(45,212,191,.14), transparent 60%), radial-gradient(700px 480px at 50% 92%, rgba(129,140,248,.16), transparent 65%);
+  --surface: rgba(28,28,36,.74); --surface-2: rgba(40,40,52,.86); --surface-glass: rgba(24,24,32,.78);
+  --ink: #f5f5f7; --ink-2: #d4d4d8; --muted: #a1a1aa; --muted-2: #71717a;
+  --line: rgba(255,255,255,.09); --line-strong: rgba(255,255,255,.16);
+  --brand: #ff375f; --brand-ink: #ffffff; --brand-soft: rgba(255,55,95,.16);
+  --green-bg: rgba(48,209,88,.14);  --green-ink: #30d158;
+  --amber-bg: rgba(255,214,10,.14); --amber-ink: #ffd60a;
+  --red-bg: rgba(255,69,58,.15);    --red-ink: #ff453a;
+  --radius: 14px; --radius-lg: 20px;
+  --shadow-sm: 0 12px 32px rgba(0,0,0,.42), 0 1px 0 rgba(255,255,255,.08) inset;
+  --card-blur: blur(20px);
+}
 
-/* 数值排版必须开启等宽数字，防止刷新时左右抖动 */
+/* ==================== C · 可观测指挥大屏 Radar ==================== */
+html[data-skin="radar"][data-mode="light"] {
+  --bg: #f0f5fa;
+  --bg-mesh: linear-gradient(rgba(2,132,199,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(2,132,199,.05) 1px, transparent 1px), radial-gradient(900px 420px at 85% 0%, rgba(14,165,233,.12), transparent 60%);
+  --surface: #ffffff; --surface-2: #f1f6fb; --surface-glass: rgba(255,255,255,.92);
+  --ink: #0c1a2e; --ink-2: #334155; --muted: #536b88; --muted-2: #7c92b0;
+  --line: rgba(2,132,199,.18); --line-strong: rgba(2,132,199,.34);
+  --brand: #0284c7; --brand-ink: #ffffff; --brand-soft: rgba(2,132,199,.10);
+  --green-bg: rgba(5,150,105,.12);  --green-ink: #059669;
+  --amber-bg: rgba(217,119,6,.12);  --amber-ink: #d97706;
+  --red-bg: rgba(225,29,72,.12);    --red-ink: #e11d48;
+  --radius: 6px; --radius-lg: 8px;
+  --shadow-sm: 0 2px 10px rgba(12,26,46,.05);
+  --card-blur: none;
+}
+html[data-skin="radar"][data-mode="dark"] {
+  --bg: #070b14;
+  --bg-mesh: linear-gradient(rgba(56,189,248,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(56,189,248,.035) 1px, transparent 1px), radial-gradient(900px 480px at 80% 0%, rgba(14,165,233,.16), transparent 60%);
+  --surface: #0d1424; --surface-2: #121c30; --surface-glass: rgba(13,20,36,.88);
+  --ink: #e2e8f0; --ink-2: #cbd5e1; --muted: #7c92b0; --muted-2: #536b88;
+  --line: rgba(56,189,248,.18); --line-strong: rgba(56,189,248,.36);
+  --brand: #38bdf8; --brand-ink: #04101d; --brand-soft: rgba(56,189,248,.14);
+  --green-bg: rgba(34,211,238,.12); --green-ink: #22d3ee;
+  --amber-bg: rgba(245,158,11,.14); --amber-ink: #f59e0b;
+  --red-bg: rgba(251,113,133,.14);  --red-ink: #fb7185;
+  --radius: 6px; --radius-lg: 8px;
+  --shadow-sm: 0 0 0 1px rgba(56,189,248,.08), 0 12px 28px rgba(0,0,0,.45);
+  --card-blur: none;
+}
+
+/* ==================== D · Stripe 现代清爽台 ==================== */
+html[data-skin="stripe"][data-mode="light"] {
+  --bg: #fafafa; --bg-mesh: radial-gradient(900px 360px at 50% 0%, rgba(79,70,229,.06), transparent 65%);
+  --surface: #ffffff; --surface-2: #f4f4f5; --surface-glass: rgba(255,255,255,.92);
+  --ink: #18181b; --ink-2: #3f3f46; --muted: #71717a; --muted-2: #a1a1aa;
+  --line: #e4e4e7; --line-strong: #d4d4d8;
+  --brand: #4f46e5; --brand-ink: #ffffff; --brand-soft: #eef2ff;
+  --green-bg: #dcfce7; --green-ink: #15803d;
+  --amber-bg: #fef3c7; --amber-ink: #b45309;
+  --red-bg: #ffe4e6;   --red-ink: #be123c;
+  --radius: 10px; --radius-lg: 14px;
+  --shadow-sm: 0 1px 2px rgba(0,0,0,.04), 0 4px 14px rgba(0,0,0,.03);
+  --card-blur: none;
+}
+html[data-skin="stripe"][data-mode="dark"] {
+  --bg: #111113; --bg-mesh: radial-gradient(900px 360px at 50% 0%, rgba(129,140,248,.10), transparent 65%);
+  --surface: #18181b; --surface-2: #222227; --surface-glass: rgba(24,24,27,.9);
+  --ink: #f4f4f5; --ink-2: #d4d4d8; --muted: #a1a1aa; --muted-2: #71717a;
+  --line: #27272a; --line-strong: #3f3f46;
+  --brand: #818cf8; --brand-ink: #0f1021; --brand-soft: rgba(129,140,248,.16);
+  --green-bg: rgba(74,222,128,.13); --green-ink: #4ade80;
+  --amber-bg: rgba(251,191,36,.13); --amber-ink: #fbbf24;
+  --red-bg: rgba(251,113,133,.13);  --red-ink: #fb7185;
+  --radius: 10px; --radius-lg: 14px;
+  --shadow-sm: 0 2px 10px rgba(0,0,0,.35);
+  --card-blur: none;
+}
+
+/* ==================== E · SaltUI 极净分层（无脏阴影，纯明度分层） ==================== */
+html[data-skin="salt"][data-mode="light"] {
+  --bg: #f7f7f7; --bg-mesh: none;
+  --surface: #ffffff; --surface-2: #f0f2f5; --surface-glass: rgba(247,247,247,.88);
+  --ink: #1a1c1e; --ink-2: #3f444c; --muted: #6c727a; --muted-2: #9aa0a8;
+  --line: rgba(0,0,0,.065); --line-strong: rgba(0,0,0,.12);
+  --brand: #1478f0; --brand-ink: #ffffff; --brand-soft: rgba(20,120,240,.10);
+  --green-bg: rgba(22,163,74,.10);  --green-ink: #16a34a;
+  --amber-bg: rgba(217,119,6,.11);  --amber-ink: #d97706;
+  --red-bg: rgba(220,38,38,.10);    --red-ink: #dc2626;
+  --radius: 10px; --radius-lg: 14px;
+  --shadow-sm: none;
+  --card-blur: none;
+}
+html[data-skin="salt"][data-mode="dark"] {
+  --bg: #0c0c0c; --bg-mesh: none;
+  --surface: #1a1a1a; --surface-2: #242426; --surface-glass: rgba(12,12,12,.88);
+  --ink: #f0f2f5; --ink-2: #cbd5e1; --muted: #8e949c; --muted-2: #636870;
+  --line: rgba(255,255,255,.07); --line-strong: rgba(255,255,255,.14);
+  --brand: #45a2ff; --brand-ink: #071320; --brand-soft: rgba(69,162,255,.15);
+  --green-bg: rgba(74,222,128,.13); --green-ink: #4ade80;
+  --amber-bg: rgba(251,191,36,.13); --amber-ink: #fbbf24;
+  --red-bg: rgba(248,113,113,.14);  --red-ink: #f87171;
+  --radius: 10px; --radius-lg: 14px;
+  --shadow-sm: none;
+  --card-blur: none;
+}
+
+/* 卡片与网格背景应用令牌（radar 自动铺 28px 工程网格） */
+body { background-color: var(--bg); background-image: var(--bg-mesh); color: var(--ink); font-family: var(--font-sans); }
+html[data-skin="radar"] body { background-size: 28px 28px, 28px 28px, 100% 100%; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); backdrop-filter: var(--card-blur); }
 .num, .mono { font-variant-numeric: tabular-nums; }
 .mono { font-family: var(--font-mono); }
+```
+
+### 2.3 给 AI 的 UI 风格与品牌设计直抄提示词（Prompt）
+
+新建或重构 Web 控制台时，可直接附带以下提示词（或由 Agent 直接按此执行）：
+
+```text
+请严格遵循 shiran-web-standards 设计规范开发本 Web 控制台：
+1. 风格架构：采用对标 music.shyapi.de5.net 的「data-skin（linear / bento / radar / stripe / salt）× data-mode（light / dark）」双维正交令牌体系，禁止只改几个色值的单调皮肤。5 套风格必须在背景纹理（mesh/网格）、圆角阶梯、投影与毛玻璃（--card-blur）上有真实结构差异，且设置页支持实时点击切换预览。
+2. 日夜切换：未明确指定时默认接入 shiran-theme-toggle 第四版（v4.0）；页面过长会卡顿时接入优化的第五版（v5.0），严禁自行手搓粗糙切换按钮。
+3. 控件统一：严禁使用浏览器原生 <select> 展开菜单，全站统一使用符合当前皮肤圆角与表面色的自定义美化选择框（.cselect）。
+4. 品牌与通知：设置中心「外观与品牌」必须支持自定义更换品牌名称、副标题与 Logo（SVG/图片URL/强调色）；凡涉及状态监控、定时任务或告警的控制台，必须配备多渠道通知推送（含可编辑变量模板、实时预览与一键测试）。
 ```
 
 ---
@@ -138,11 +219,16 @@ html[data-theme="emerald"] { --bg: #eff8f4; --brand: #059669; --brand-2: #10b981
 ```html
 <script>
 (() => {
-  const key = 'app_theme_v1';
-  let t = '';
-  try { t = localStorage.getItem(key) || ''; } catch {}
-  if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'midnight' : 'cloud';
-  document.documentElement.dataset.theme = t;
+  let skin = 'salt', mode = '';
+  try {
+    skin = localStorage.getItem('app_skin_v1') || 'salt';
+    mode = localStorage.getItem('app_mode_v1') || '';
+  } catch {}
+  if (mode !== 'light' && mode !== 'dark') {
+    mode = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  document.documentElement.dataset.skin = skin;
+  document.documentElement.dataset.mode = mode;
 })();
 </script>
 ```
